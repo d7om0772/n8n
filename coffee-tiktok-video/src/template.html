@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+__FONTS__
+html,body{margin:0;padding:0;background:#000}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;
+  background:linear-gradient(180deg,#FCF7EE 0%,#F7EDDD 55%,#F2E4CE 100%);
+  font-family:'Tajawal',sans-serif;color:#3B2A1E}
+.L{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.sc{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 960px}
+.t{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;line-height:1.2;white-space:nowrap}
+.logo{position:absolute;left:0;top:0;transform-origin:0 0}
+.logo svg{width:100%;height:100%;display:block}
+.pill{display:inline-block;background:#F4DFC6;color:#8A5631;font-weight:700;font-size:46px;padding:14px 40px 18px;border-radius:60px}
+.chip{position:absolute;top:0;width:290px;height:112px;margin-left:-145px;background:#FFFBF4;border-radius:56px;
+  box-shadow:0 6px 0 #EADBC4;display:flex;align-items:center;justify-content:center;gap:16px;font-weight:800;font-size:56px}
+.chip i{display:inline-block;width:26px;height:26px;border-radius:50%}
+.lab{position:absolute;right:450px;text-align:right;white-space:nowrap}
+.lab b{display:block;font-size:92px;font-weight:900;line-height:1.1}
+.lab span{display:block;font-size:44px;font-weight:700;color:#9A7A5E;margin-top:6px}
+.btn{position:absolute;left:540px;top:0;transform-origin:0 68px}
+.btn div{position:relative;left:-50%;display:flex;align-items:center;gap:22px;background:#5E8C5A;color:#fff;font-weight:800;font-size:66px;
+  padding:26px 64px 32px;border-radius:80px;box-shadow:0 10px 0 #46703F;white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="st">
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="bean" viewBox="-20 -26 40 52" overflow="visible">
+      <ellipse cx="0" cy="0" rx="18" ry="24" fill="currentColor"/>
+      <path d="M2,-21 C-9,-8 9,8 -2,21" stroke="#FBF1E2" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <radialGradient id="glow"><stop offset="0" stop-color="#FFE3BE" stop-opacity=".95"/><stop offset="1" stop-color="#FFE3BE" stop-opacity="0"/></radialGradient>
+    <path id="pin" d="M0,0 C-7,-16 -30,-34 -30,-58 A30,30 0 1 1 30,-58 C30,-34 7,-16 0,0Z"/>
+  </defs>
+</svg>
+
+<!-- background decor -->
+<svg class="L" id="bg" viewBox="0 0 1080 1920"></svg>
+
+<!-- ============ SCENE 1 ============ -->
+<div class="sc" id="s1">
+  <svg class="L" viewBox="0 0 1080 1920">
+    <circle id="s1glow" cx="0" cy="0" r="460" fill="url(#glow)"/>
+    <g id="s1burst"></g>
+    <path id="s1swoosh" d="M330,1460 C450,1440 640,1440 760,1462" stroke="#E8914A" stroke-width="12" fill="none" stroke-linecap="round"/>
+  </svg>
+  <div class="logo" id="logo1" style="width:620px;height:546px"><div id="logo1r" style="width:100%;height:100%;transform-origin:39.4% 47.3%">__LOGO__</div></div>
+  <div class="t" id="s1pill" style="top:1075px"><span class="pill">متجر متخصص في محاصيل القهوة</span></div>
+  <div class="t" id="s1a" style="top:1185px;font-size:124px">حكاية قهوتك</div>
+  <div class="t" id="s1b" style="top:1330px;font-size:124px;color:#C26A2C">تبدأ من حبّة</div>
+</div>
+
+<!-- ============ SCENE 2 ============ -->
+<div class="sc" id="s2">
+  <div class="t" id="s2t" style="top:370px;font-size:98px">من أشهر مزارع البُن</div>
+  <svg class="L" viewBox="0 0 1080 1920">
+    <g id="s2card"><rect x="40" y="580" width="1000" height="550" rx="44" fill="#FFFBF4" stroke="#EADBC4" stroke-width="4"/></g>
+    <g transform="translate(60 610)">
+      <g id="s2band">
+        <rect id="s2bandr" x="0" y="0" width="960" height="0" fill="#9DBF8F" opacity=".22"/>
+        <line id="s2l1" x1="0" x2="960" stroke="#7FA37A" stroke-width="3.5" stroke-dasharray="14 12"/>
+        <line id="s2l2" x1="0" x2="960" stroke="#7FA37A" stroke-width="3.5" stroke-dasharray="14 12"/>
+        <g id="s2bandlab"><rect x="-120" y="-30" width="240" height="60" rx="30" fill="#7FA37A"/>
+          <text x="0" y="13" text-anchor="middle" font-family="Tajawal" font-weight="800" font-size="38" fill="#fff">حزام البُن</text></g>
+      </g>
+      <g id="s2dots"></g>
+    </g>
+    <g id="s2arrows"></g>
+    <g transform="translate(60 610)"><g id="s2pins"></g></g>
+  </svg>
+  <div id="s2chips" style="position:absolute;left:0;top:1180px;width:1080px">
+    <div class="chip" id="ch_eth" style="left:870px"><i style="background:#E8914A"></i>إثيوبيا</div>
+    <div class="chip" id="ch_yem" style="left:540px"><i style="background:#5E8C5A"></i>اليمن</div>
+    <div class="chip" id="ch_col" style="left:210px"><i style="background:#B5562E"></i>كولومبيا</div>
+  </div>
+</div>
+
+<!-- ============ SCENE 3 ============ -->
+<div class="sc" id="s3">
+  <div class="t" id="s3t" style="top:320px;font-size:98px">رحلة الحبّة</div>
+  <svg class="L" viewBox="0 0 1080 1920" id="s3svg">
+    <g id="r1"><rect x="70" y="-140" width="940" height="280" rx="48" fill="#FFFBF4" stroke="#EADBC4" stroke-width="4" class="card"/>
+      <circle cx="790" cy="0" r="118" fill="#E4EEDC"/>
+      <g transform="translate(790 0)">
+        <ellipse cx="0" cy="88" rx="62" ry="14" fill="#CDAA83"/>
+        <path id="g_stem" d="M0,88 C2,40 -8,0 6,-70" stroke="#4F7A35" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path id="g_leaf1" d="M2,10 C-30,-8 -58,6 -66,26 C-40,34 -14,28 2,10Z" fill="#6E9B4E"/>
+        <path id="g_leaf2" d="M4,-20 C34,-44 62,-34 72,-14 C46,-2 20,-6 4,-20Z" fill="#6E9B4E"/>
+        <circle id="g_c1" cx="-24" cy="-44" r="18"/><circle id="g_c2" cx="4" cy="-70" r="18"/><circle id="g_c3" cx="28" cy="-42" r="18"/>
+      </g>
+      <circle cx="922" cy="-92" r="34" fill="#E8914A"/><text x="922" y="-78" text-anchor="middle" font-family="Tajawal" font-weight="900" font-size="44" fill="#fff">١</text>
+    </g>
+    <g id="r2"><rect x="70" y="-140" width="940" height="280" rx="48" fill="#FFFBF4" stroke="#EADBC4" stroke-width="4" class="card"/>
+      <circle cx="790" cy="0" r="118" fill="#FBE5CF"/>
+      <g transform="translate(790 10)">
+        <path d="M-62,4 C-62,-86 62,-86 62,4" stroke="#B57A45" stroke-width="11" fill="none" stroke-linecap="round"/>
+        <circle id="h_c1" cx="0" cy="0" r="19" fill="#B3141C"/><circle id="h_c2" cx="0" cy="0" r="19" fill="#B3141C"/><circle id="h_c3" cx="0" cy="0" r="19" fill="#B3141C"/>
+        <g id="h_basket">
+          <path d="M-74,6 L74,6 L58,82 Q56,90 48,90 L-48,90 Q-56,90 -58,82 Z" fill="#C98E55"/>
+          <path d="M-68,32 L68,32 M-63,58 L63,58" stroke="#A8713F" stroke-width="7" stroke-linecap="round"/>
+          <rect x="-80" y="-2" width="160" height="18" rx="9" fill="#B57A45"/>
+        </g>
+      </g>
+      <circle cx="922" cy="-92" r="34" fill="#E8914A"/><text x="922" y="-78" text-anchor="middle" font-family="Tajawal" font-weight="900" font-size="44" fill="#fff">٢</text>
+    </g>
+    <g id="r3"><rect x="70" y="-140" width="940" height="280" rx="48" fill="#FFFBF4" stroke="#EADBC4" stroke-width="4" class="card"/>
+      <circle cx="790" cy="0" r="118" fill="#EFE3D3"/>
+      <g transform="translate(790 0)">
+        <g id="s_tray"><rect x="-92" y="38" width="184" height="36" rx="18" fill="#B9895B"/><rect x="-92" y="38" width="184" height="12" rx="6" fill="#CFA176"/></g>
+        <g id="s_beans"></g>
+        <g id="s_check"><circle cx="0" cy="0" r="30" fill="#5E8C5A"/><path d="M-13,1 L-3,11 L14,-9" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+      </g>
+      <circle cx="922" cy="-92" r="34" fill="#E8914A"/><text x="922" y="-78" text-anchor="middle" font-family="Tajawal" font-weight="900" font-size="44" fill="#fff">٣</text>
+    </g>
+    <g id="arr1"><line x1="790" x2="790" stroke="#E8914A" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16"/><path d="M-16,-10 L0,8 L16,-10" stroke="#E8914A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="arr2"><line x1="790" x2="790" stroke="#E8914A" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16"/><path d="M-16,-10 L0,8 L16,-10" stroke="#E8914A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </svg>
+  <div class="lab" id="l1"><b>النضج</b><span>ثمار حمراء ناضجة</span></div>
+  <div class="lab" id="l2"><b>القطف</b><span>من المزرعة مباشرة</span></div>
+  <div class="lab" id="l3"><b>الفرز</b><span>بعناية حبّة حبّة</span></div>
+</div>
+
+<!-- ============ SCENE 4 ============ -->
+<div class="sc" id="s4">
+  <div class="t" id="s4a" style="top:370px;font-size:108px">محاصيل متنوّعة</div>
+  <div class="t" id="s4b" style="top:375px;font-size:88px">جودة تستحق كل <span style="color:#C26A2C">فنجان</span></div>
+  <svg class="L" viewBox="0 0 1080 1920">
+    <g id="bagL"></g><g id="bagR"></g><g id="bagM"></g>
+    <g id="s4pile"></g>
+    <g id="seal">
+      <path id="sealp" fill="#E8914A"/>
+      <circle r="64" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="7 8" opacity=".9"/>
+      <path d="M0,-44 L8,-28 L26,-26 L13,-14 L16,4 L0,-5 L-16,4 L-13,-14 L-26,-26 L-8,-28Z" fill="#fff" transform="translate(0 4) scale(.8)"/>
+      <text x="0" y="44" text-anchor="middle" font-family="Tajawal" font-weight="900" font-size="40" fill="#fff">جودة</text>
+    </g>
+    <g id="spark"></g>
+  </svg>
+</div>
+
+<!-- ============ SCENE 5 ============ -->
+<div class="sc" id="s5">
+  <svg class="L" viewBox="0 0 1080 1920">
+    <g id="s5fall"></g>
+    <circle id="s5disc" cx="540" cy="640" r="300" fill="#F3DFC6"/>
+    <circle id="s5ring" cx="540" cy="640" r="338" fill="none" stroke="#D9B98F" stroke-width="5" stroke-dasharray="4 18" stroke-linecap="round"/>
+  </svg>
+  <div class="logo" id="logo5" style="width:470px;height:414px">__LOGO__</div>
+  <div class="t" id="s5a" style="top:985px;font-size:122px">اطلب محصولك</div>
+  <div class="t" id="s5b" style="top:1135px;font-size:122px;color:#C26A2C">المفضّل الآن</div>
+  <div id="s5rip" style="position:absolute;left:540px;top:1395px;width:0;height:0">
+    <div style="position:absolute;left:-250px;top:-70px;width:500px;height:140px;border-radius:80px;border:6px solid #5E8C5A"></div></div>
+  <div class="btn" id="s5btn" style="top:1325px"><div>
+    <svg width="64" height="64" viewBox="0 0 64 64"><path d="M14,22 L50,22 L46,56 L18,56Z" fill="#fff"/><path d="M23,24 C23,8 41,8 41,24" stroke="#fff" stroke-width="5" fill="none"/></svg>
+    <span>تسوّق الآن</span>
+    <svg id="s5arrow" width="60" height="44" viewBox="0 0 60 44"><path d="M54,22 L8,22 M24,6 L8,22 L24,38" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div></div>
+  <div class="t" id="s5c" style="top:1520px;font-size:46px;font-weight:700;color:#9A7A5E">الرابط في البايو</div>
+</div>
+
+<!-- watermark -->
+<div class="logo" id="wm" style="width:118px;height:104px">__LOGO__</div>
+</div>
+
+<script>
+const MAP = __MAP__;
+const NS='http://www.w3.org/2000/svg';
+const $=id=>document.getElementById(id);
+const C=x=>Math.max(0,Math.min(1,x));
+const P=(t,a,b)=>C((t-a)/(b-a));
+const L=(a,b,x)=>a+(b-a)*x;
+const eo=x=>1-Math.pow(1-x,3);
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const eb=x=>{if(x<=0)return 0;if(x>=1)return 1;const c1=1.5,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
+function sg(el,x,y,s=1,r=0,o=1){el=typeof el=='string'?$(el):el;el.setAttribute('transform',`translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${r.toFixed(2)}) scale(${s.toFixed(4)})`);el.setAttribute('opacity',o.toFixed(3));}
+function sh(el,x,y,s=1,r=0,o=1){el=typeof el=='string'?$(el):el;el.style.transform=`translate(${x.toFixed(2)}px,${y.toFixed(2)}px) rotate(${r.toFixed(2)}deg) scale(${s.toFixed(4)})`;el.style.opacity=o.toFixed(3);}
+function mk(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+function bean(parent,color){const g=mk('g',{},parent);const u=mk('use',{href:'#bean',x:-20,y:-26,width:40,height:52},g);u.style.color=color;return g;}
+// text reveal: slide up + fade
+function txt(id,t,a,out=1e9,dy=46){const i=eo(P(t,a,a+.42)),o=eio(P(t,out,out+.25));sh(id,0,(1-i)*dy-o*40,1,0,i*(1-o));}
+// scene envelope
+function scene(id,t,a,b,first=false,last=false){const el=$(id);
+  const vis=t>=a-.001&&t<=b+.001; el.style.display=vis?'block':'none'; if(!vis)return;
+  const i=first?1:eo(P(t,a,a+.38)), o=last?0:eio(P(t,b-.32,b));
+  el.style.opacity=(i*(1-o)).toFixed(3);
+  el.style.transform=`translateY(${((1-i)*90-o*90).toFixed(1)}px) scale(${(0.965+0.035*i-0.03*o).toFixed(4)})`;
+}
+// seeded random
+let seed=7;const R=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646;};
+
+/* ---------- build background ---------- */
+const BG=[];
+const bgCols=['#D9BC98','#B9D0AC','#F0C9A0','#E5D3BA'];
+for(let k=0;k<18;k++){
+  const isBean=k%3!=2;
+  const g=isBean?bean($('bg'),bgCols[k%4]):mk('circle',{r:8+R()*10,fill:bgCols[(k+1)%4]},$('bg'));
+  BG.push({g,x:R()*1080,y:R()*1920,s:.7+R()*.9,r:R()*360,ph:R()*6.28,sp:.25+R()*.4,dir:R()<.5?-1:1,o:.35+R()*.25});
+}
+/* scene 1 burst */
+const BURST=[[150,300],[930,270],[95,840],[985,820],[170,1620],[900,1640],[560,170],[60,560],[1020,560],[330,1780],[760,1790],[260,140]];
+const BU=BURST.map((p,i)=>({g:bean($('s1burst'),['#8A5A33','#B07B4F','#C9A27E','#6E4A2E'][i%4]),tx:p[0],ty:p[1],r0:R()*360,rs:(R()-.5)*120,s:1.1+R()*.9,d:.1+i*.04}));
+/* scene 2 dots */
+const DOTS=MAP.dots.map(([x,y])=>{const c=mk('circle',{cx:x,cy:y,r:5.4,fill:'#D8C3A5'},$('s2dots'));const inBand=y>MAP.tropics[0]&&y<MAP.tropics[1];return {c,x,y,d:Math.hypot(x-480,y-244)/560,inBand};});
+const PINS=[['eth','#E8914A',5.74],['yem','#5E8C5A',6.52],['col','#B5562E',7.10]].map(([k,col,tt])=>{
+  const g=mk('g',{},$('s2pins'));const ring=mk('circle',{r:10,fill:'none',stroke:col,'stroke-width':5},g);
+  const pg=mk('g',{},g);mk('use',{href:'#pin',fill:col},pg);mk('circle',{cx:0,cy:-58,r:18,fill:'#FFFBF4'},pg);
+  const b=bean(pg,col);b.setAttribute('transform','translate(0 -58) scale(.55)');
+  return {k,col,tt,g,ring,pg,x:MAP.pins[k][0],y:MAP.pins[k][1]};});
+// arrows from pins to chips
+const AR=PINS.map(p=>{const sx=60+p.x, sy=610+p.y+6; const ex={eth:870,yem:540,col:210}[p.k], ey=1170;
+  const d=`M${sx},${sy} C${sx},${sy+200} ${ex},${ey-170} ${ex},${ey}`;
+  const mask=mk('mask',{id:'m_'+p.k,maskUnits:'userSpaceOnUse',x:0,y:0,width:1080,height:1920},$('s2arrows'));
+  const mp=mk('path',{d,stroke:'#fff','stroke-width':14,fill:'none'},mask);
+  const path=mk('path',{d,stroke:p.col,'stroke-width':7,fill:'none','stroke-linecap':'round','stroke-dasharray':'2 15',mask:'url(#m_'+p.k+')'},$('s2arrows'));
+  const len=mp.getTotalLength();mp.setAttribute('stroke-dasharray',len);
+  return {p,mp,path,len};});
+/* scene 3 sort beans */
+const SB=[[-58,-62,40],[18,-84,-35],[62,-34,70],[-22,-22,-55],[-4,-58,12]].map((s,i)=>({g:bean($('s_beans'),['#8A5A33','#6E4A2E','#9C6B42','#7B5236','#8A5A33'][i]),sx:s[0],sy:s[1],sr:s[2],ex:-68+i*34,ey:12}));
+/* scene 4 bags */
+function makeBag(id,col,dark,label){const g=$(id);
+  mk('path',{d:'M-112,-150 L112,-150 L124,150 Q124,168 106,168 L-106,168 Q-124,168 -124,150 Z',fill:col},g);
+  mk('path',{d:'M-112,-150 L112,-150 L112,-176 L98,-188 L84,-176 L70,-188 L56,-176 L42,-188 L28,-176 L14,-188 L0,-176 L-14,-188 L-28,-176 L-42,-188 L-56,-176 L-70,-188 L-84,-176 L-98,-188 L-112,-176Z',fill:dark},g);
+  mk('rect',{x:-112,y:-152,width:224,height:14,fill:dark,opacity:.6},g);
+  mk('rect',{x:-80,y:-70,width:160,height:170,rx:20,fill:'#FFF9F0'},g);
+  const b=bean(g,dark);b.setAttribute('transform','translate(0 -18) scale(1.05)');
+  const tx=mk('text',{x:0,y:72,'text-anchor':'middle','font-family':'Tajawal','font-weight':900,'font-size':40,fill:'#3B2A1E'},g);tx.textContent=label;
+}
+makeBag('bagL','#D6B185','#A97E52','كولومبي');makeBag('bagM','#8DB083','#5E8C5A','يمني');makeBag('bagR','#EDAA6A','#C9783A','إثيوبي');
+const PILE=[];for(let k=0;k<16;k++){PILE.push({g:bean($('s4pile'),['#8A5A33','#6E4A2E','#9C6B42','#7B5236'][k%4]),x:200+k*45+(R()-.5)*30,y:1360+(R()-.5)*60+(k%2)*26,r:R()*360,s:1.1+R()*.5,d:12.0+((k*7)%16)*.035});}
+// seal scallop
+(function(){let d='';const n=20;for(let i=0;i<=n*2;i++){const a=i/(n*2)*Math.PI*2,r=i%2?86:76;d+=(i?'L':'M')+(Math.cos(a)*r).toFixed(1)+','+(Math.sin(a)*r).toFixed(1);}$('sealp').setAttribute('d',d+'Z');})();
+const SPK=[[-120,-60],[110,-120],[130,60],[-90,110]].map(([x,y])=>{const g=mk('path',{d:'M0,-18 Q2,-2 18,0 Q2,2 0,18 Q-2,2 -18,0 Q-2,-2 0,-18Z',fill:'#E8914A'},$('spark'));return {g,x,y};});
+/* scene 5 falling beans */
+const FALL=[];for(let k=0;k<12;k++){FALL.push({g:bean($('s5fall'),bgCols[k%4]),x:60+R()*960,y0:R()*1920,sp:70+R()*80,r:R()*360,rs:(R()-.5)*60,s:.8+R()*.8});}
+
+/* ================== RENDER ================== */
+function render(t){
+  // background drift
+  for(const b of BG){sg(b.g,b.x+14*Math.sin(t*b.sp+b.ph),b.y+22*Math.cos(t*b.sp*.8+b.ph)-t*6,b.s,b.r+t*12*b.dir,b.o);}
+
+  /* ---- Scene 1: 0 – 3.35 ---- */
+  scene('s1',t,0,3.35,true);
+  if(t<=3.36){
+    const x=P(t,0,1.95), e=.5*eio(x)+.5*eo(x);
+    const s=Math.exp(L(Math.log(4.6),0,e));
+    const W=620,H=546,fx=.394*W,fy=.473*H;
+    const Fx=L(540,230+fx,e), Fy=L(960,400+fy,e);
+    const lx=Fx-fx*s, ly=Fy-fy*s + (e>0.99?6*Math.sin((t-1.95)*2.2):0);
+    sh('logo1',lx,ly,s,0,1);
+    $('logo1r').style.transform=`rotate(${(L(-12,0,e)+1.4*Math.sin(t*2.4)).toFixed(2)}deg)`;
+    sg('s1glow',540,673,L(1.6,1,e)*(1+.03*Math.sin(t*3)),0,L(.4,1,e));
+    for(const b of BU){const q=eo(P(t,b.d+.05,b.d+1.3));const ox=Fx,oy=Fy;
+      sg(b.g,L(ox,b.tx,q)+8*Math.sin(t*1.3+b.r0),L(oy,b.ty,q)+10*Math.cos(t*1.1+b.r0),b.s*L(.2,1,q),b.r0+b.rs*t,q>0?L(1,.55,P(t,1.2,2.2)):0);}
+    txt('s1pill',t,1.08);txt('s1a',t,1.32);txt('s1b',t,1.6);
+    const sw=$('s1swoosh');const sl=sw.getTotalLength?460:460;sw.setAttribute('stroke-dasharray',sl);sw.setAttribute('stroke-dashoffset',(sl*(1-eio(P(t,1.95,2.45)))).toFixed(1));
+  }
+
+  /* ---- Scene 2: 3.2 – 8.05 ---- */
+  scene('s2',t,3.2,8.05);
+  if(t>=3.2&&t<=8.06){
+    txt('s2t',t,3.4);
+    const ci=eb(P(t,3.25,3.75));sg('s2card',540*(1-ci),855*(1-ci),ci,0,ci>0?1:0);
+    $('s2card').setAttribute('transform',`translate(${540*(1-ci)} ${855*(1-ci)}) scale(${ci.toFixed(4)})`);
+    const be=eio(P(t,4.0,4.6));
+    for(const d of DOTS){const q=eo(P(t,3.45+d.d*.55,3.75+d.d*.55));d.c.setAttribute('r',(5.4*q).toFixed(2));
+      d.c.setAttribute('fill',d.inBand&&be>.5?'#BFD2B0':'#D8C3A5');}
+    const [ty1,ty2]=MAP.tropics;const mid=(ty1+ty2)/2,hh=(ty2-ty1)/2*be;
+    const r=$('s2bandr');r.setAttribute('y',mid-hh);r.setAttribute('height',2*hh);
+    for(const [id,y] of [['s2l1',mid-hh],['s2l2',mid+hh]]){const l=$(id);l.setAttribute('y1',y);l.setAttribute('y2',y);l.setAttribute('stroke-dashoffset',(-t*30).toFixed(1));l.setAttribute('opacity',be);}
+    const lb=eb(P(t,4.45,4.85));sg('s2bandlab',400,ty2-40,lb,0,lb>0?1:0);
+    for(const p of PINS){const q=P(t,p.tt,p.tt+.42);const y=-140*(1-eb(q));
+      sg(p.pg,0,y,.78,0,q>0?Math.min(1,q*4):0);p.g.setAttribute('transform',`translate(${p.x} ${p.y})`);
+      const rp=t>p.tt+.35?((t-p.tt-.35)%1.1)/1.1:-1;p.ring.setAttribute('r',rp<0?0:8+42*eo(rp));p.ring.setAttribute('opacity',rp<0?0:.6*(1-rp));
+      const ci=eb(P(t,p.tt+.15,p.tt+.55));const ch=$('ch_'+p.k);ch.style.transform=`scale(${ci.toFixed(4)})`;ch.style.opacity=ci>0?1:0;}
+    for(const a of AR){const q=eio(P(t,a.p.tt+.12,a.p.tt+.55));a.mp.setAttribute('stroke-dashoffset',(a.len*(1-q)).toFixed(1));a.path.setAttribute('stroke-dashoffset',(-t*28).toFixed(1));}
+  }
+
+  /* ---- Scene 3: 7.9 – 11.6 ---- */
+  scene('s3',t,7.9,11.6);
+  if(t>=7.9&&t<=11.61){
+    txt('s3t',t,8.0);
+    const rows=[[640,8.18],[985,9.05],[1330,9.62]];
+    rows.forEach(([cy,a],i)=>{const q=eo(P(t,a,a+.4));const nxt=rows[i+1];const dim=nxt?L(1,.55,eio(P(t,nxt[1],nxt[1]+.3))):1;
+      sg('r'+(i+1),(1-q)*120,cy,1,0,q*dim);
+      const lab=$('l'+(i+1));lab.style.top=(cy-82)+'px';sh(lab,(1-q)*120,0,1,0,q*dim);
+      const card=$('r'+(i+1)).querySelector('.card');const act=q>0&&dim>.99;card.setAttribute('stroke',act?'#E8914A':'#EADBC4');card.setAttribute('stroke-width',act?6:4);});
+    // arrows between rows
+    [['arr1',640,985,8.95],['arr2',985,1330,9.5]].forEach(([id,y1,y2,a])=>{const q=eio(P(t,a,a+.3));const g=$(id);
+      const ln=g.querySelector('line');const ya=y1+128,yb=y2-128;ln.setAttribute('y1',ya);ln.setAttribute('y2',L(ya,yb-6,q));ln.setAttribute('stroke-dashoffset',(-t*30).toFixed(1));
+      g.querySelector('path').setAttribute('transform',`translate(790 ${L(ya,yb,q)})`);g.setAttribute('opacity',q>0?1:0);});
+    // growth
+    const st=$('g_stem');st.setAttribute('stroke-dasharray',190);st.setAttribute('stroke-dashoffset',(190*(1-eo(P(t,8.3,8.75)))).toFixed(1));
+    [['g_leaf1',8.5,2,10],['g_leaf2',8.6,4,-20]].forEach(([id,a,ox,oy])=>{const q=eb(P(t,a,a+.35));$(id).setAttribute('transform',`translate(${ox} ${oy}) scale(${q.toFixed(3)}) translate(${-ox} ${-oy})`);});
+    const ripe=P(t,8.95,9.35);
+    const col=`rgb(${Math.round(L(141,179,ripe))},${Math.round(L(184,20,ripe))},${Math.round(L(107,28,ripe))})`;
+    ['g_c1','g_c2','g_c3'].forEach((id,i)=>{const q=eb(P(t,8.7+i*.08,9.0+i*.08));const c=$(id);const cx=+c.getAttribute('cx'),cy=+c.getAttribute('cy');
+      c.setAttribute('r',(18*q).toFixed(2));c.setAttribute('fill',col);});
+    // harvest
+    [['h_c1',9.18,-30],['h_c2',9.33,4],['h_c3',9.48,34]].forEach(([id,a,x])=>{const q=P(t,a,a+.32);const c=$(id);
+      c.setAttribute('cx',x);c.setAttribute('cy',L(-120,0,eb(q)));c.setAttribute('opacity',q>0?1:0);});
+    const sq=Math.max(...[9.5,9.65,9.8].map(a=>{const k=P(t,a,a+.22);return k>0&&k<1?Math.sin(k*Math.PI):0;}));
+    $('h_basket').setAttribute('transform',`translate(0 ${(4*sq).toFixed(2)}) scale(${(1+.04*sq).toFixed(3)},${(1-.04*sq).toFixed(3)})`);
+    // sorting
+    const shake=(t>9.75&&t<10.6)?5*Math.sin(t*38)*Math.sin(P(t,9.75,10.6)*Math.PI):0;
+    $('s_tray').setAttribute('transform',`translate(${shake.toFixed(2)} 0)`);
+    SB.forEach((b,i)=>{const ap=eb(P(t,9.65+i*.04,9.95+i*.04));const q=eio(P(t,9.95+i*.13,10.4+i*.13));
+      sg(b.g,L(b.sx,b.ex,q)+shake*(1-q),L(b.sy,b.ey,q),L(.9,.95,q)*ap,L(b.sr,0,q),ap>0?1:0);});
+    const ck=eb(P(t,10.85,11.15));sg('s_check',72,-74,ck,0,ck>0?1:0);
+  }
+
+  /* ---- Scene 4: 11.45 – 14.6 ---- */
+  scene('s4',t,11.45,14.6);
+  if(t>=11.45&&t<=14.61){
+    txt('s4a',t,11.68,12.8);txt('s4b',t,12.92);
+    [['bagL',250,1070,1,11.55,0],['bagR',830,1070,1,11.68,2],['bagM',540,1030,1.14,11.81,4]].forEach(([id,x,y,s,a,ph])=>{
+      const q=eb(P(t,a,a+.55));sg(id,x,L(y+760,y,q)+7*Math.sin(t*2.2+ph),s,(1-q)*8*(ph-2)/2,q>0?1:0);});
+    for(const b of PILE){const q=P(t,b.d,b.d+.4);const yy=L(b.y-420,b.y,eb(q));sg(b.g,b.x,yy,b.s,b.r+(1-q)*140,q>0?1:0);}
+    const sq=P(t,12.98,13.36);const ss=sq>0?L(1.9,1,eb(sq)):0;sg('seal',672,815,ss,L(-30,-12,eo(sq))+2*Math.sin(t*2),sq>0?Math.min(1,sq*3):0);
+    SPK.forEach((s,i)=>{const q=P(t,13.25+i*.08,13.85+i*.08);const k=Math.sin(q*Math.PI);sg(s.g,672+s.x,815+s.y,k,q*90,k);});
+  }
+
+  /* ---- Scene 5: 14.45 – end ---- */
+  scene('s5',t,14.45,99,false,true);
+  if(t>=14.45){
+    const q=eb(P(t,14.5,15.05));
+    const s=470/620; const flo=8*Math.sin((t-14.5)*2);
+    sh('logo5',540-235*L(.4,1,q),640-207*L(.4,1,q)+flo,L(.4,1,q),0,Math.min(1,q*3));
+    const d=eb(P(t,14.45,14.95));sg('s5disc',540*(1-d),(640+flo*.5)*(1-d),d,0,1);
+    $('s5disc').setAttribute('transform',`translate(${540*(1-d)} ${640*(1-d)+flo*.5}) scale(${d.toFixed(4)})`);
+    $('s5ring').setAttribute('transform',`rotate(${(t*14).toFixed(2)} 540 640)`);$('s5ring').setAttribute('opacity',eo(P(t,14.7,15.2)));
+    txt('s5a',t,14.78);txt('s5b',t,15.08);
+    const bq=eb(P(t,15.5,15.95));const pulse=t>16?1+.035*Math.sin((t-16)*5.2):1;
+    sh('s5btn',0,0,bq*pulse,0,bq>0?1:0);
+    $('s5arrow').style.transform=`translateX(${(t>16?-8*Math.abs(Math.sin((t-16)*3.2)):0).toFixed(2)}px)`;
+    const rp=t>16.2?((t-16.2)%1.25)/1.25:-1;const rip=$('s5rip');rip.style.opacity=rp<0?0:(.55*(1-rp)).toFixed(3);rip.style.transform=`scale(${rp<0?1:(1+.35*eo(rp)).toFixed(4)})`;
+    txt('s5c',t,16.15);
+    for(const f of FALL){const y=((f.y0+t*f.sp)%2040)-60;sg(f.g,f.x+12*Math.sin(t+f.r),y,f.s,f.r+f.rs*t,.35*eo(P(t,14.5,15.2)));}
+  }
+
+  /* watermark */
+  const wi=eo(P(t,3.45,3.85)),wo=eio(P(t,14.3,14.6));
+  sh('wm',925,175,1,0,wi*(1-wo));
+}
+window.render=render;
+</script>
+</body>
+</html>

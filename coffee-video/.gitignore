@@ -1,0 +1,7 @@
+build/seg_*.mp4
+build/segs.txt
+build/video.mp4
+build/stills/
+build/mix.wav
+build/mix_norm.wav
+__pycache__/

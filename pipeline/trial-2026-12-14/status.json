@@ -6,12 +6,37 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
-   "script": {},
+   "stage": "scripted",
+   "slug": "windows-errors-dism-sfc",
+   "title": "الويندوز يطلع لك أخطاء غريبة؟ أمرين بالترتيب الصح قبل الفورمات",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 8.1,
+    "demand": 9,
+    "timing": 7,
+    "motion": 8,
+    "why": "صيغة مشكلة + أوامر + احفظه منتشرة بالسعودي هالأسبوع: @cazasouq جاب 62,334 مشاهدة و3,291 حفظ (5.3%) يوم 12/12، و@misahatech جاب 10,176 مشاهدة و349 حفظ يوم 11/12. زاويتنا: الترتيب الرسمي من Microsoft (DISM قبل SFC) ووش تعني رسالة النتيجة. ما سبق نشرها.",
+    "evidence": [
+     "https://www.tiktok.com/@cazasouq/video/7718494360404364564",
+     "https://www.tiktok.com/@misahatech/video/7718101829359291668"
+    ],
+    "source": "https://support.microsoft.com/en-us/topic/use-the-system-file-checker-tool-to-repair-missing-or-corrupted-system-files-79aa86cb-ca52-166a-92a3-966e85d4094e",
+    "facts_to_verify": [
+     "Microsoft توصي بتشغيل DISM قبل SFC",
+     "نص الأمرين: DISM.exe /Online /Cleanup-image /Restorehealth ثم sfc /scannow",
+     "يحتاجون Command Prompt كمسؤول",
+     "DISM يستخدم Windows Update كمصدر افتراضي (يحتاج نت)",
+     "العملية ممكن تاخذ كم دقيقة (بدون رقم محدد)",
+     "رسائل نتيجة sfc الأربع ووش توصي Microsoft في كل وحدة",
+     "المقال ينطبق على Windows 10 و 11",
+     "(اختياري) SFC يتعامل مع ملفات النظام المحمية بس"
+    ]
+   },
+   "script": {
+    "hook": "الويندوز يطلع لك أخطاء غريبة؟",
+    "words": 106,
+    "est_seconds": 48.2
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -28,7 +53,18 @@
    "posts": {}
   }
  ],
- "log": [],
- "updated_at": "2026-12-13T11:17:18+03:00",
+ "log": [
+  {
+   "at": "2026-12-13T11:53:03+03:00",
+   "agent": "idea-researcher",
+   "msg": "clip1: windows-errors-dism-sfc (مشكلة وحل، 8.1). الرصد: تيك توك بحثين + 9 منافسين + حسابنا، ويوتيوب 40 نتيجة عن طريق call-actor (سيرفر youtube_scraper ما اتصل: 404)، وبحث أخبار. البنك فيه 18 فكرة احتياط"
+  },
+  {
+   "at": "2026-12-13T11:53:47+03:00",
+   "agent": "script-writer",
+   "msg": "clip1 script+voice كتبت: 106 كلمة، 48 ث"
+  }
+ ],
+ "updated_at": "2026-12-13T11:53:47+03:00",
  "trial": true
 }

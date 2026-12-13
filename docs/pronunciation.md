@@ -33,3 +33,4 @@ RTX, GTX, GPU, CPU, RAM, SSD, NVMe, DDR4, DDR5, FPS, Hz, VRAM, BIOS, XMP, EXPO, 
 
 ## تعديلات اكتشفها الفريق
 (يضيف المنتج هنا أي كلمة احتاجت كتابة خاصة)
+- 2026-12-13 (trial-2026-12-14/clip1, gemini-3.8-flash-tts): بدون تعديل وطلعت صح من أول محاولة (تفريغ whisper بدون تلقين): DISM (تنطق "دزم")، SFC، Command Prompt، Windows Update، Microsoft (تنطق "مايكروسوفت")، و"SFC سلاش scannow" (تنطق "SFC slash scan now"). ملاحظة: "بدونها الأوامر" تنسمع "بدون هالأوامر"؛ المعنى واضح من السياق، بس لو تبي وضوح أكثر اكتب "بدون صلاحية المسؤول".

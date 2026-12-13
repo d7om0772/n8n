@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "windows-errors-dism-sfc",
    "title": "الويندوز يطلع لك أخطاء غريبة؟ أمرين بالترتيب الصح قبل الفورمات",
    "pillar": "مشكلة وحل",
@@ -43,7 +43,17 @@
     "caption_source": "المصدر: Microsoft Support"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 49.17,
+    "voice_s": 46.51,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 1,
+    "shots": 9,
+    "check_pass": true,
+    "loudness_lufs": -13.6,
+    "true_peak_dbfs": -1.3,
+    "file": "pipeline/trial-2026-12-14/clip1/final.mp4"
    },
    "qa": {
     "status": "pending",
@@ -70,8 +80,13 @@
    "at": "2026-12-13T11:56:15+03:00",
    "agent": "fact-checker",
    "msg": "clip1 معتمد، 4 تعديلات: الأمر الكامل DISM.exe /Online /Cleanup-image /Restorehealth على الشاشة وتوجيه الصوت له، وحذف استنتاج 'المشكلة في مكان ثاني'، وحذف توصية الريستارت (ما لها مصدر رسمي). 107 كلمة. المصادر: Microsoft Support و Microsoft Learn"
+  },
+  {
+   "at": "2026-12-13T12:17:45+03:00",
+   "agent": "producer",
+   "msg": "clip1 انتج: صوت Puck (gemini-3.8-flash-tts، محاولة وحدة، 46.5 ث، بدون تعديل نطق) + فيديو glass فاتح 9 لقطات 49.17 ث 1080x1920 30fps. أمر DISM كامل بخط JetBrains Mono على سطرين داخل لوحة تيرمنال مع مسافة قبل كل /. check pass (0 violations)، LUFS -13.6، peak -1.3. بدون شعارات وبدون موسيقى."
   }
  ],
- "updated_at": "2026-12-13T11:56:32+03:00",
+ "updated_at": "2026-12-13T12:17:45+03:00",
  "trial": true
 }

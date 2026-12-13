@@ -26,7 +26,16 @@
       "mcp__tiktok_scraper",
       "mcp__youtube_scraper",
       "mcp__Cloudinary__sign-upload",
-      "mcp__Cloudinary__get-asset-details"
+      "mcp__Cloudinary__get-asset-details",
+      "ToolSearch",
+      "mcp__tiktok_scraper__xtdata--tiktok-scraper",
+      "mcp__tiktok_scraper__call-actor",
+      "mcp__tiktok_scraper__get-actor-run",
+      "mcp__tiktok_scraper__get-dataset-items",
+      "mcp__tiktok_scraper__fetch-actor-details",
+      "mcp__youtube_scraper__streamers--youtube-scraper",
+      "mcp__youtube_scraper__get-actor-run",
+      "mcp__youtube_scraper__get-dataset-items"
     ],
     "deny": [
       "mcp__schedulin__delete_post",
@@ -45,13 +54,21 @@
       {
         "matcher": "mcp__.*[Ss]chedulin.*",
         "hooks": [
-          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/publish_guard.py\"", "timeout": 30 }
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/publish_guard.py\"",
+            "timeout": 30
+          }
         ]
       },
       {
         "matcher": "Bash",
         "hooks": [
-          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/secret_guard.py\"", "timeout": 10 }
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/secret_guard.py\"",
+            "timeout": 10
+          }
         ]
       }
     ],
@@ -59,7 +76,11 @@
       {
         "matcher": "mcp__.*[Ss]chedulin.*create_post",
         "hooks": [
-          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/post_ledger.py\"", "timeout": 30 }
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/post_ledger.py\"",
+            "timeout": 30
+          }
         ]
       }
     ]

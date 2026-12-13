@@ -1,12 +1,12 @@
 {
  "publish_date": "trial-2026-12-14",
  "timezone": "Asia/Riyadh",
- "batch_state": "planning",
+ "batch_state": "checked",
  "clips": [
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "windows-errors-dism-sfc",
    "title": "الويندوز يطلع لك أخطاء غريبة؟ أمرين بالترتيب الصح قبل الفورمات",
    "pillar": "مشكلة وحل",
@@ -38,7 +38,9 @@
     "est_seconds": 48.2
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 4,
+    "caption_source": "المصدر: Microsoft Support"
    },
    "production": {
     "status": "pending"
@@ -63,8 +65,13 @@
    "at": "2026-12-13T11:53:47+03:00",
    "agent": "script-writer",
    "msg": "clip1 script+voice كتبت: 106 كلمة، 48 ث"
+  },
+  {
+   "at": "2026-12-13T11:56:15+03:00",
+   "agent": "fact-checker",
+   "msg": "clip1 معتمد، 4 تعديلات: الأمر الكامل DISM.exe /Online /Cleanup-image /Restorehealth على الشاشة وتوجيه الصوت له، وحذف استنتاج 'المشكلة في مكان ثاني'، وحذف توصية الريستارت (ما لها مصدر رسمي). 107 كلمة. المصادر: Microsoft Support و Microsoft Learn"
   }
  ],
- "updated_at": "2026-12-13T11:53:47+03:00",
+ "updated_at": "2026-12-13T11:56:32+03:00",
  "trial": true
 }

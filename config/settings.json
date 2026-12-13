@@ -1,0 +1,109 @@
+{
+  "_note": "إعدادات فريق تيربو. عدّل القيم هنا بس، وكل الوكلاء والسكربتات تقرأ منها.",
+  "timezone": "Asia/Riyadh",
+  "videos_per_day": 3,
+  "max_videos_per_day_hard_cap": 3,
+  "publish_times": [
+    "17:00",
+    "20:00",
+    "23:00"
+  ],
+  "accounts": {
+    "tiktok": {
+      "id": "90b9cfda-a33e-41d9-ae57-60ca73a8f0db",
+      "username": ".torbo"
+    },
+    "instagram": {
+      "id": "295b2580-150e-46cf-8931-ca5f754f06f8",
+      "username": "torbo_2026",
+      "placement": "reels"
+    }
+  },
+  "allowed_account_ids": [
+    "90b9cfda-a33e-41d9-ae57-60ca73a8f0db",
+    "295b2580-150e-46cf-8931-ca5f754f06f8"
+  ],
+  "voice": {
+    "provider": "gemini",
+    "voice_name": "Puck",
+    "models": [
+      "gemini-3.8-flash-tts",
+      "gemini-2.5-flash-preview-tts",
+      "gemini-3.1-flash-tts-preview"
+    ],
+    "api_key_env": [
+      "GEMINI_API_KEY",
+      "GOOGLE_API_KEY"
+    ],
+    "style_prompt": "",
+    "tempo": 1.0,
+    "_style_note": "Gemini TTS reads any instruction text aloud and these models reject systemInstruction, so send the spoken text only. Dialect comes from the wording itself (voice.txt).",
+    "words_per_second": 2.2
+  },
+  "video": {
+    "skill": "glass-motion-skill",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_s": [
+      40,
+      55
+    ],
+    "max_duration_s": 60,
+    "min_duration_s": 25,
+    "template": "templates/torbo-glass.html",
+    "safe_zones_px": {
+      "top": 230,
+      "bottom": 380,
+      "right": 130
+    }
+  },
+  "publishing": {
+    "auto_publish": true,
+    "pause_file": "PAUSE",
+    "ai_generated_label": true,
+    "tiktok_privacy": "PUBLIC_TO_EVERYONE",
+    "media_host": "cloudinary",
+    "cloudinary_folder": "torbo"
+  },
+  "qa": {
+    "max_fix_rounds": 1,
+    "loudness_lufs": [
+      -18,
+      -12
+    ]
+  },
+  "ideas": {
+    "min_bank_size": 15
+  },
+  "git": {
+    "branch": "claude/zealous-sagan-5sycjz",
+    "commit_after_each_run": true
+  },
+  "agents": {
+    "idea-researcher": {
+      "model": "opus",
+      "effort": "xhigh"
+    },
+    "script-writer": {
+      "model": "sonnet",
+      "effort": "medium"
+    },
+    "fact-checker": {
+      "model": "opus",
+      "effort": "high"
+    },
+    "producer": {
+      "model": "opus",
+      "effort": "xhigh"
+    },
+    "qa-publisher": {
+      "model": "sonnet",
+      "effort": "medium"
+    },
+    "analyst": {
+      "model": "opus",
+      "effort": "high"
+    }
+  }
+}

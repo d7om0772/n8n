@@ -1,0 +1,67 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "WebSearch",
+      "WebFetch",
+      "Agent",
+      "Skill",
+      "TodoWrite",
+      "mcp__schedulin__list_social_accounts",
+      "mcp__schedulin__get_platform_requirements",
+      "mcp__schedulin__get_tiktok_creator_info",
+      "mcp__schedulin__create_post",
+      "mcp__schedulin__get_post",
+      "mcp__schedulin__list_posts",
+      "mcp__schedulin__get_analytics_overview",
+      "mcp__schedulin__get_analytics_by_platform",
+      "mcp__schedulin__get_top_posts",
+      "mcp__schedulin__get_post_analytics_summary",
+      "mcp__schedulin__get_post_analytics_series",
+      "mcp__tiktok_scraper",
+      "mcp__youtube_scraper",
+      "mcp__Cloudinary__sign-upload",
+      "mcp__Cloudinary__get-asset-details"
+    ],
+    "deny": [
+      "mcp__schedulin__delete_post",
+      "mcp__schedulin__publish_post",
+      "mcp__schedulin__update_post",
+      "mcp__schedulin__update_post_tags",
+      "mcp__schedulin__delete_tag",
+      "mcp__Cloudinary__delete-asset",
+      "mcp__Cloudinary__delete-folder",
+      "mcp__Cloudinary__delete-derived-assets",
+      "mcp__ElevenLabs"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*[Ss]chedulin.*",
+        "hooks": [
+          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/publish_guard.py\"", "timeout": 30 }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/secret_guard.py\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__.*[Ss]chedulin.*create_post",
+        "hooks": [
+          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/post_ledger.py\"", "timeout": 30 }
+        ]
+      }
+    ]
+  }
+}

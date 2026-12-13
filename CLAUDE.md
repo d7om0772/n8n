@@ -17,6 +17,12 @@
 
 هذي القواعد مفروضة بالكود كمان: `scripts/hooks/publish_guard.py` يرفض أي نشر يخالفها، و`secret_guard.py` يمنع أي أمر يكشف المفتاح، والصلاحيات في `.claude/settings.json` تمنع الحذف والتعديل.
 
+## أسماء أدوات MCP تختلف حسب البيئة
+في هذي الجلسة اسم الأداة `mcp__schedulin__create_post`، وفي جلسة التشغيل المجدولة ممكن يكون `mcp__<uuid>__create_post`. لما تذكر التعليمات أداة MCP، دوّر عليها بـ ToolSearch باسمها القصير (create_post، list_social_accounts، get_platform_requirements، get_tiktok_creator_info، sign-upload، xtdata--tiktok-scraper، call-actor…) واستخدم الاسم اللي يطلع لك.
+- فيه سيرفرين Apify: واحد فيه `xtdata--tiktok-scraper` (هذا حق TikTok، استخدم `call-actor` منه) وواحد فيه pinterest-scraper (لا تستخدمه). أدواتهم العامة نفس الأسماء، فاختر اللي على نفس السيرفر حق tiktok.
+- سيرفر YouTube scraper ممكن ما يكون موجود. البديل المجرّب: `call-actor` من سيرفر Apify/TikTok بالـ actor `streamers/youtube-scraper`.
+- الحماية (publish_guard) تشتغل على أي أداة اسمها ينتهي بـ create_post و update_post و publish_post و delete_post، مهما كان اسم السيرفر.
+
 ## المراجع
 - `config/settings.json`: الإعدادات كلها (العدد، الأوقات، الحد، الصوت، الموديل والجهد لكل وكيل).
 - `docs/brand.md`: الهوية (الأسلوب، اللهجة، الألوان، الخط، الكابشن، الممنوعات).

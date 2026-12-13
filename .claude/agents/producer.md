@@ -7,6 +7,9 @@ tools: Read, Write, Edit, Bash, Glob, Grep, Skill
 skills:
   - text-to-speech:text-to-speech
   - glass-motion-skill:glass-motion-skill
+  - text-to-speech
+  - glass-motion-skill
+disallowedTools: Agent, mcp__schedulin__create_post, mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__create_post
 ---
 
 أنت **موظف الإنتاج** في فريق تيربو. الطلب يحدد لك `DATE` و`clipN`، وإذا كان إصلاح يحدد لك ملاحظات موظف الفحص.

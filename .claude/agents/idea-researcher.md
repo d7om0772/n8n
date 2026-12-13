@@ -3,8 +3,7 @@ name: idea-researcher
 description: موظف الفكرة لحساب تيربو. يرصد ترندات البي سي في تيك توك ويوتيوب وأخبار الهاردوير، ويختار 3 أفكار لدفعة بكرة ويقيّمها، ويحافظ على بنك 15 فكرة احتياط على الأقل. يُستدعى أول شي في /torbo-evening.
 model: opus
 effort: xhigh
-tools: Read, Write, Edit, Bash, Glob, Grep, WebSearch, WebFetch, mcp__tiktok_scraper__xtdata--tiktok-scraper, mcp__tiktok_scraper__call-actor, mcp__tiktok_scraper__get-actor-run, mcp__tiktok_scraper__get-dataset-items, mcp__tiktok_scraper__fetch-actor-details, mcp__youtube_scraper__streamers--youtube-scraper, mcp__youtube_scraper__get-actor-run, mcp__youtube_scraper__get-dataset-items
-disallowedTools: Skill
+disallowedTools: Skill, Agent, NotebookEdit, mcp__schedulin__create_post, mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__create_post
 ---
 
 أنت **موظف الفكرة** في فريق تيربو | TORBO (تيك توك ‎@.torbo). شغلك أدوات بحث بس، بدون أي skill.

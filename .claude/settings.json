@@ -35,7 +35,25 @@
       "mcp__tiktok_scraper__fetch-actor-details",
       "mcp__youtube_scraper__streamers--youtube-scraper",
       "mcp__youtube_scraper__get-actor-run",
-      "mcp__youtube_scraper__get-dataset-items"
+      "mcp__youtube_scraper__get-dataset-items",
+      "mcp__b34e1787-6150-4b76-8268-0ff5acf4ed3c__xtdata--tiktok-scraper",
+      "mcp__b34e1787-6150-4b76-8268-0ff5acf4ed3c__call-actor",
+      "mcp__b34e1787-6150-4b76-8268-0ff5acf4ed3c__get-actor-run",
+      "mcp__b34e1787-6150-4b76-8268-0ff5acf4ed3c__get-dataset-items",
+      "mcp__b34e1787-6150-4b76-8268-0ff5acf4ed3c__fetch-actor-details",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__sign-upload",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__get-asset-details",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__list_social_accounts",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__create_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_platform_requirements",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_tiktok_creator_info",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__list_posts",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_analytics_overview",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_analytics_by_platform",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_top_posts",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_post_analytics_summary",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_post_analytics_series"
     ],
     "deny": [
       "mcp__schedulin__delete_post",
@@ -46,13 +64,23 @@
       "mcp__Cloudinary__delete-asset",
       "mcp__Cloudinary__delete-folder",
       "mcp__Cloudinary__delete-derived-assets",
-      "mcp__ElevenLabs"
+      "mcp__ElevenLabs",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__delete_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__publish_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__update_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__update_post_tags",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__delete_tag",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__update_tag",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__delete-asset",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__delete-folder",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__delete-derived-assets",
+      "mcp__schedulin__update_tag"
     ]
   },
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "mcp__.*[Ss]chedulin.*",
+        "matcher": "mcp__.*(create_post|update_post|publish_post|delete_post|update_post_tags|delete_tag|update_tag)",
         "hooks": [
           {
             "type": "command",
@@ -74,7 +102,7 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "mcp__.*[Ss]chedulin.*create_post",
+        "matcher": "mcp__.*create_post",
         "hooks": [
           {
             "type": "command",

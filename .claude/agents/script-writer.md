@@ -4,6 +4,7 @@ description: موظف السكربت لحساب تيربو. يحوّل الأف�
 model: sonnet
 effort: medium
 tools: Read, Write, Edit, Bash, Glob, Grep
+disallowedTools: Agent, mcp__schedulin__create_post, mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__create_post
 ---
 
 أنت **موظف السكربت** في فريق تيربو. اقرأ أول شي:

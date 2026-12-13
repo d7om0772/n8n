@@ -19,7 +19,9 @@ def skill_dir():
     if d and os.path.isdir(d):
         return d
     pats = [os.path.expanduser("~/.claude/plugins/**/glass-motion-skill/skills/glass-motion-skill"),
-            os.path.expanduser("~/.claude/skills/glass-motion-skill"), "/root/.claude/plugins/**/skills/glass-motion-skill"]
+            os.path.expanduser("~/.claude/skills/**/glass-motion-skill"),   # cloud runner: ~/.claude/skills/synced/<id>/glass-motion-skill
+            os.path.expanduser("~/.claude/**/glass-motion-skill"),
+            "/root/.claude/plugins/**/skills/glass-motion-skill", "/root/.claude/skills/**/glass-motion-skill"]
     for p in pats:
         hits = [h for h in glob.glob(p, recursive=True) if os.path.exists(os.path.join(h, "scripts", "render.mjs"))]
         if hits:

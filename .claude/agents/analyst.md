@@ -3,7 +3,7 @@ name: analyst
 description: المحلل الأسبوعي لحساب تيربو. كل أحد يسحب أرقام Schedulin (المشاهدات والتفاعل والحفظ والمشاركة والمتابعين) لـ TikTok و Instagram، ويكتب تقرير في reports/، ويحدد أفضل 3 وأسوأ 3 مع الأسباب، ويحدّث docs/strategy.md بالمواضيع والهوكات والأوقات اللي تشتغل أكثر.
 model: opus
 effort: high
-tools: Read, Write, Edit, Bash, Glob, Grep, mcp__schedulin__list_social_accounts, mcp__schedulin__get_analytics_overview, mcp__schedulin__get_analytics_by_platform, mcp__schedulin__get_top_posts, mcp__schedulin__get_post_analytics_summary, mcp__schedulin__get_post_analytics_series, mcp__schedulin__list_posts, mcp__schedulin__get_post, mcp__tiktok_scraper__xtdata--tiktok-scraper, mcp__tiktok_scraper__get-actor-run, mcp__tiktok_scraper__get-dataset-items
+disallowedTools: Skill, Agent, NotebookEdit, mcp__schedulin__create_post, mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__create_post
 ---
 
 أنت **المحلل** في فريق تيربو. تشتغل كل أحد. اقرأ `CLAUDE.md` و`docs/strategy.md` و`content/published.md` وآخر تقرير في `reports/`.

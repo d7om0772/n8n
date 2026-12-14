@@ -30,7 +30,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "scheduled",
+   "stage": "published",
    "slug": "prefetch-myth",
    "title": "حذفت Prefetch عشان جهازك يخف؟ النصيحة غلط",
    "pillar": "كسر خرافة",
@@ -125,7 +125,12 @@
    "at": "2026-12-14T06:09:27+03:00",
    "agent": "qa-publisher",
    "msg": "clip2 QA passed r1; uploaded to Cloudinary; scheduled TikTok e58991b2 + Instagram 42f1ead1 at 20:00 +03:00 (done in parent session at owner's request)"
+  },
+  {
+   "at": "2026-12-14T21:40:10+03:00",
+   "agent": "clip2 نُشر 20:00 على TikTok و Instagram (تحقق get_post: COMPLETED)",
+   "msg": ""
   }
  ],
- "updated_at": "2026-12-14T06:09:27+03:00"
+ "updated_at": "2026-12-14T21:40:10+03:00"
 }

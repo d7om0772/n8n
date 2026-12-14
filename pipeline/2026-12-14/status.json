@@ -1,12 +1,12 @@
 {
  "publish_date": "2026-12-14",
  "timezone": "Asia/Riyadh",
- "batch_state": "planning",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "idea",
+   "stage": "skipped",
    "slug": null,
    "title": null,
    "pillar": null,
@@ -30,31 +30,60 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
-   "script": {},
+   "stage": "scheduled",
+   "slug": "prefetch-myth",
+   "title": "حذفت Prefetch عشان جهازك يخف؟ النصيحة غلط",
+   "pillar": "كسر خرافة",
+   "idea": {
+    "score": 8.8,
+    "source": "content/ideas.md #1",
+    "evidence": "@nodex2d 1,482,077 views (11/12)"
+   },
+   "script": {
+    "hook": "حذفت Prefetch عشان جهازك يخف؟",
+    "words": 101,
+    "est_seconds": 45.9
+   },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: Microsoft و Windows Latest"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 50.73,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "note": "attempt 2: line 2 reworded منتشرة بقوة → منتشرة كثير for clarity; match_ratio 0.98"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {}
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797217710/torbo/2026-12-14/clip2-prefetch-myth.mp4",
+   "captions": {
+    "tiktok": "caption_tiktok.txt",
+    "instagram": "caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "e58991b2-32e1-49bb-afef-c9e19a35cb32",
+     "scheduledAt": "2026-12-14T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "42f1ead1-d18a-4393-b726-5f695e53ede1",
+     "scheduledAt": "2026-12-14T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   },
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "idea",
+   "stage": "skipped",
    "slug": null,
    "title": null,
    "pillar": null,
@@ -86,7 +115,17 @@
    "at": "2026-12-14T02:49:38+03:00",
    "agent": "orchestrator",
    "msg": "night: 0 clips approved by fact-check -> nothing produced or scheduled"
+  },
+  {
+   "at": "2026-12-14T05:58:19+03:00",
+   "agent": "orchestrator",
+   "msg": "catch-up in parent session at owner's request: one clip only (clip2 20:00, prefetch-myth from idea bank #1). idea+script+factcheck done; clip1/clip3 skipped"
+  },
+  {
+   "at": "2026-12-14T06:09:27+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 QA passed r1; uploaded to Cloudinary; scheduled TikTok e58991b2 + Instagram 42f1ead1 at 20:00 +03:00 (done in parent session at owner's request)"
   }
  ],
- "updated_at": "2026-12-14T02:49:38+03:00"
+ "updated_at": "2026-12-14T06:09:27+03:00"
 }

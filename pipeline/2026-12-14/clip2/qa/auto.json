@@ -1,0 +1,61 @@
+{
+ "video": "pipeline/2026-12-14/clip2/final.mp4",
+ "pass": true,
+ "checks": {
+  "resolution": {
+   "value": "1080x1920",
+   "pass": true
+  },
+  "fps": {
+   "value": 30.0,
+   "pass": true
+  },
+  "video_codec": {
+   "value": "h264",
+   "pass": true
+  },
+  "audio_stream": {
+   "value": "aac",
+   "pass": true
+  },
+  "duration_s": {
+   "value": 50.73,
+   "pass": true
+  },
+  "loudness_lufs": {
+   "value": -13.7,
+   "pass": true
+  },
+  "true_peak_dbfs": {
+   "value": -1.4,
+   "pass": true
+  },
+  "voice_starts_within_s": {
+   "value": 0.0,
+   "pass": true
+  },
+  "voice_fits_video": {
+   "value": "voice 48.04s / video 50.73s",
+   "pass": true
+  },
+  "overlay_text_safe_zones": {
+   "value": {
+    "pass": true,
+    "violations": 0,
+    "fonts": {
+     "Rx": true,
+     "Px": true
+    },
+    "errors": 0,
+    "total": 50.74
+   },
+   "pass": true
+  }
+ },
+ "frames": 55,
+ "sheets": [
+  "contact.jpg",
+  "safezones.jpg",
+  "phone.png"
+ ]
+}

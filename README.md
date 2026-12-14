@@ -120,6 +120,6 @@ logs/                      السجلات وأسباب عدم النشر
 - `/torbo-evening trial` ثم `/torbo-night trial`: تجربة مقطع واحد يتحفظ **مسودة** في Schedulin بدون نشر.
 
 ## المتطلبات
-- Connectors في claude.ai: **Schedulin** و**Apify** (TikTok و YouTube scrapers) و**Cloudinary**.
+- Connectors في claude.ai: **Schedulin** و**Cloudinary** (أدواتهم على "السماح دايماً"). **Apify ما نستخدمه** لأنه يطلب موافقة يدوية، وهو محظور في إعدادات المشروع.
 - متغير البيئة `GEMINI_API_KEY` (أو `GOOGLE_API_KEY`) في بيئة السحابة "video".
 - Plugin **glass-motion-skill** و**text-to-speech** (نستخدم خطوات text-to-speech بس، والصوت من Gemini بصوت Puck، **بدون ElevenLabs**).

@@ -17,7 +17,7 @@ disallowedTools: Skill, Agent, NotebookEdit, mcp__schedulin__create_post, mcp__3
    - `get_analytics_overview` و`get_analytics_by_platform` للفترة (وللفترة اللي قبلها عشان المقارنة).
    - `get_top_posts`.
    - لكل منشور من منشورات الفريق في الفترة (معرّفاته في status.json وpublished.md): `get_post_analytics_summary`.
-3. إذا Schedulin ما أعطى أرقام تيك توك كاملة، اسحب ملف ‎@.torbo بـ `xtdata--tiktok-scraper` (USER، آخر 30) وخذ: المشاهدات والإعجابات والتعليقات والمشاركات والحفظ والمتابعين. واذكر مصدر كل رقم.
+3. الأرقام من Schedulin بس. **لا تستخدم Apify أو أي scraper** (يطلب موافقة ويوقف التشغيل، وهو محظور). إذا رقم ناقص في Schedulin، اكتبه "غير متاح من Schedulin".
 4. لا تخترع رقم. إذا رقم مو متاح اكتب "غير متاح" وليش.
 
 ## التقرير (عربي، مختصر وواضح)

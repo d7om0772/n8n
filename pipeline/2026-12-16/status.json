@@ -7,10 +7,31 @@
    "id": "clip1",
    "slot": "17:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "bluetooth-handsfree-december-update-fix",
+   "title": "سماعتك البلوتوث وقفت مكالماتها أو اختفى المايك بعد تحديث ويندوز؟ الحل تحديث 11 ديسمبر",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.9,
+    "demand": 7,
+    "timing": 9,
+    "motion": 8,
+    "why": "تحديث ديسمبر الأمني KB5135566 (8/12) خرّب Bluetooth Hands-Free في ويندوز 11 (مكالمات، ومايك وسماعة الـ Hands-Free ممكن يختفون)، ومايكروسوفت حلّته بتحديث طارئ KB5143899 في 11/12 (Release Health 26H2: Resolved). تغطية BleepingComputer وTechBriefly (14/12) وHelpDeskGeek وTrendblog (13/12). مقطعنا عن المايك جاب 1,295 مشاهدة و10 حفظ في انستقرام. زاوية جديدة غير مقطع المايك 6/12.",
+    "facts_to_verify": [
+     "التحديث المسبب KB5135566 بتاريخ 2026-12-08 والإصلاح KB5143899 بتاريخ 2026-12-11 (و KB5143901 لـ 26H1)",
+     "نص مايكروسوفت إن speaker and microphone endpoints ممكن يختفون، وإن السماعات للصوت بس ما تتأثر",
+     "هل يأثر على برامج المحادثة مثل Discord؟ إذا ما فيه مصدر، الصياغة: المكالمات ومايك السماعة",
+     "هل KB5143899 ينزل تلقائي ولا يحتاج Download and install (المصادر متعارضة)",
+     "إعادة الإقران نصيحة عامة مو حل للخلل",
+     "مسار Settings ← Windows Update ← Check for updates"
+    ],
+    "sources": [
+     "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+     "https://support.microsoft.com/help/5143899",
+     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+     "https://helpdeskgeek.com/kb5143899-windows-11-bluetooth-calling-fix/",
+     "https://trendblog.net/windows-11-bluetooth-headset-calls-not-working-after-kb5135566-how-to-fix-it/"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -31,10 +52,31 @@
    "id": "clip2",
    "slot": "20:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "legacy-bios-uefi-check",
+   "title": "ويندوز 11 الجاي ما بيشتغل على Legacy BIOS: شيّك جهازك في 10 ثواني",
+   "pillar": "أخبار مشروحة",
+   "idea": {
+    "score": 8.6,
+    "demand": 8,
+    "timing": 10,
+    "motion": 8,
+    "why": "مايكروسوفت أعلنت (Microsoft Support KB5142933 بتاريخ 12/12، ومدونة Insider 14/12) إن نسخة ويندوز 11 الجاية تشتغل على UEFI بس، والأجهزة على Legacy BIOS/CSM ما تقدر تنزّلها، والبداية نسخ Insider في يناير 2027. 8 مواقع غطّته في 3 أيام (Tom's Hardware وVideoCardz وPC Guide وClub386 وHotHardware وPureinfotech وWindows Report)، وما لقيت أي تغطية عربية. والفحص msinfo32 عملي ويتحفظ.",
+    "facts_to_verify": [
+     "تاريخ الإعلان 12/12/2026 (صفحة الدعم) و14/12/2026 (مدونة Insider)، ويناير 2027 لنسخ Insider، والنسخة العامة: the next version of Windows 11 (رقم 27H2 توقع Tom's Hardware بس)",
+     "Existing Windows releases are not affected و No data is removed",
+     "خطوات الفحص: Win + R ← msinfo32 ← System Summary ← BIOS Mode (Legacy متأثر، UEFI لا)",
+     "الأجهزة اللي تدعم UEFI وعلى CSM can likely run the new releases after conversion، ومايكروسوفت بتنشر أداة وطريقة",
+     "تحذير: تغيير BIOS لـ UEFI بدون تحويل القرص (MBR إلى GPT) ممكن يمنع الإقلاع، من صفحة MBR2GPT في Microsoft Learn، وإلا نكتفي بـ انتظر الطريقة الرسمية",
+     "ممنوع أي ذكر لطرق تجاوز متطلبات ويندوز 11"
+    ],
+    "sources": [
+     "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
+     "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
+     "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections",
+     "https://videocardz.com/newz/microsoft-to-remove-legacy-bios-boot-support-from-windows-11-in-2027",
+     "https://www.pcguide.com/news/microsoft-is-dropping-legacy-bios-boot-support-starting-with-windows-insider-builds-in-january-2027/"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -55,10 +97,31 @@
    "id": "clip3",
    "slot": "23:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "rtx5070-vs-rx9070-ray-tracing-2026",
+   "title": "RTX 5070 ولا RX 9070؟ حجة AMD ضعيف بالراي تريسنق صارت قديمة",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.3,
+    "demand": 7,
+    "timing": 7,
+    "motion": 8,
+    "why": "اختبارات PCGH الجديدة (نوفمبر 2026، 15 لعبة) وتحليل 3DCenter (7/12) تقول RX 9070 تعادل مع RTX 5070 في الراي تريسنق بعد 21 شهر: NVIDIA متقدمة 1.1% على 1080p، و AMD أسرع 1.4% على 1440p وفازت في 8 من 15. تغطية VideoCardz وClub386 (9/12) وNoobFeed (10/12) وHardware.com.br، ومقارنات يوتيوب كثيرة بين الكرتين في 2026. مقطع DLSS و FSR عندنا جاب 1,320 في انستقرام.",
+    "facts_to_verify": [
+     "أرقام الإطلاق (مارس 2025): RTX 5070 أسرع 9.9% على 1080p و8.7% على 1440p (PCGH)",
+     "أرقام نوفمبر 2026: 1.1% لـ NVIDIA على 1080p، و1.4% لـ AMD على 1440p، و8 من 15 لعبة (المصدر الأصلي 3DCenter أو PCGH)",
+     "إن مجموعة الألعاب تغيّرت فالمقارنة مو 100% نفس الاختبار",
+     "تفوّق NVIDIA في الـ path tracing من مراجعة معروفة",
+     "VRAM الرسمي: RTX 5070 12GB و RX 9070 16GB",
+     "السعر الرسمي وقت الإطلاق $549 للاثنين (اختياري، سعرين بالكثير)",
+     "الحكم مشروط بالسعر ومبني على الأرقام"
+    ],
+    "sources": [
+     "https://videocardz.com/newz/radeon-rx-9070-catches-up-with-rtx-5070-in-ray-tracing-after-21-months",
+     "https://www.club386.com/new-data-suggests-amd-rx-9070-matches-nvidia-rtx-5070-ray-tracing-performance/",
+     "https://www.noobfeed.com/hardware/amd-radeon-rx-9070-closes-rtx-5070-ray-tracing-gap",
+     "https://www.3dcenter.org/news/news-des-7-dezember-2026"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -76,6 +139,12 @@
    "posts": {}
   }
  ],
- "log": [],
- "updated_at": "2026-12-15T20:33:20+03:00"
+ "log": [
+  {
+   "at": "2026-12-15T20:43:09+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 بلوتوث Hands-Free بعد تحديث ديسمبر وحله KB5143899 (7.9)، clip2 ويندوز 11 الجاي UEFI بس وفحص msinfo32 (8.6)، clip3 RTX 5070 ولا RX 9070 بعد تعادل الراي تريسنق (7.3). بدون Apify: Schedulin + WebSearch + fetch_page (3DCenter وPureinfotech وWindows Report وHotHardware رجّعت 403). استبعدت أخبار GTA VI وثغرات RX 7000 (سياسات تيك توك)، وشلت فكرتين من البنك لنفس السبب. البنك 23 فكرة احتياط."
+  }
+ ],
+ "updated_at": "2026-12-15T20:43:09+03:00"
 }

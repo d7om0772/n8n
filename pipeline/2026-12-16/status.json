@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "bluetooth-handsfree-december-update-fix",
    "title": "سماعتك البلوتوث وقفت مكالماتها أو اختفى المايك بعد تحديث ويندوز؟ الحل تحديث 11 ديسمبر",
    "pillar": "مشكلة وحل",
@@ -32,7 +32,11 @@
      "https://trendblog.net/windows-11-bluetooth-headset-calls-not-working-after-kb5135566-how-to-fix-it/"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "سماعتك البلوتوث وقفت مكالماتها بعد التحديث؟",
+    "words": 95,
+    "est_seconds": 43.2
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -51,7 +55,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "legacy-bios-uefi-check",
    "title": "ويندوز 11 الجاي ما بيشتغل على Legacy BIOS: شيّك جهازك في 10 ثواني",
    "pillar": "أخبار مشروحة",
@@ -77,7 +81,11 @@
      "https://www.pcguide.com/news/microsoft-is-dropping-legacy-bios-boot-support-starting-with-windows-insider-builds-in-january-2027/"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "ويندوزك الجاي ممكن ما يشتغل عندك؟",
+    "words": 106,
+    "est_seconds": 48.2
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -96,7 +104,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "rtx5070-vs-rx9070-ray-tracing-2026",
    "title": "RTX 5070 ولا RX 9070؟ حجة AMD ضعيف بالراي تريسنق صارت قديمة",
    "pillar": "قرار شراء",
@@ -122,7 +130,11 @@
      "https://www.3dcenter.org/news/news-des-7-dezember-2026"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "AMD ضعيف بالراي تريسنق؟ هذا كلام قديم.",
+    "words": 116,
+    "est_seconds": 52.7
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -144,7 +156,12 @@
    "at": "2026-12-15T20:43:09+03:00",
    "agent": "idea-researcher",
    "msg": "3 أفكار: clip1 بلوتوث Hands-Free بعد تحديث ديسمبر وحله KB5143899 (7.9)، clip2 ويندوز 11 الجاي UEFI بس وفحص msinfo32 (8.6)، clip3 RTX 5070 ولا RX 9070 بعد تعادل الراي تريسنق (7.3). بدون Apify: Schedulin + WebSearch + fetch_page (3DCenter وPureinfotech وWindows Report وHotHardware رجّعت 403). استبعدت أخبار GTA VI وثغرات RX 7000 (سياسات تيك توك)، وشلت فكرتين من البنك لنفس السبب. البنك 23 فكرة احتياط."
+  },
+  {
+   "at": "2026-12-15T20:45:12+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت سكربت وvoice لـ clip1 (95 كلمة) و clip2 (106) و clip3 (116)"
   }
  ],
- "updated_at": "2026-12-15T20:43:09+03:00"
+ "updated_at": "2026-12-15T20:45:12+03:00"
 }

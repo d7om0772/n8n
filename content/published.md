@@ -59,3 +59,4 @@
 |---|---|---|---|---|---|---|---|---|
 | trial-2026-12-14 | 17:00 (غير مجدول) | windows-errors-dism-sfc | أوامر DISM و SFC لإصلاح أخطاء ويندوز | الويندوز يطلع لك أخطاء غريبة؟ | 0ae25c3c-334e-42b4-aaf4-01cd0a763d07 | 555daefe-4399-46f7-a049-532e72c53074 | - | مسودة تجربة |
 | 2026-12-14 | 20:00 | prefetch-myth | كسر خرافة حذف مجلد Prefetch، والتنظيف الصح (Temporary files و Startup apps) | حذفت Prefetch عشان جهازك يخف؟ | e58991b2-32e1-49bb-afef-c9e19a35cb32 | 42f1ead1-d18a-4393-b726-5f695e53ede1 | https://www.tiktok.com/@.torbo/video/7719205581118295317 ، https://www.instagram.com/reel/Dg78KQSt_9Z/ | نُشر |
+| 2026-12-15 | 17:00 | task-manager-cpu-speed-bug | خلل عرض سرعة المعالج في Task Manager | معالجك مو مخنوق، الرقم اللي تشوفه غلط. | 08d65d50-b57b-4795-8ee8-965c81282864 | 92deb141-ca9a-4328-9f05-fb15685930c6 | - | مجدول |

@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "task-manager-cpu-speed-bug",
    "title": "Task Manager يقول معالجك واقف على سرعة وحدة؟ خلل عرض، مو عطل",
    "pillar": "مشكلة وحل",
@@ -41,16 +41,37 @@
     "caption_source": "المصدر: Microsoft (Windows Release Health)"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 43.07,
+    "voice_s": 40.34,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "pron_fixes": [
+     "HWiNFO -> إتش دبليو إنفو"
+    ],
+    "loudness_lufs": -13.6,
+    "final": "pipeline/2026-12-15/clip1/final.mp4"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797293267/torbo/2026-12-15/clip1-task-manager-cpu-speed-bug.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "08d65d50-b57b-4795-8ee8-965c81282864",
+     "scheduledAt": "2026-12-15T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "92deb141-ca9a-4328-9f05-fb15685930c6",
+     "scheduledAt": "2026-12-15T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   },
   {
    "id": "clip2",
@@ -169,7 +190,17 @@
    "at": "2026-12-14T21:49:32+03:00",
    "agent": "fact-checker",
    "msg": "اعتمدت الثلاثة. clip1: معتمد بدون تعديل (Microsoft Release Health تأكد الخلل وإنه عرض بس والإصلاح جاي). clip2: معتمد بتعديلين ('أبداً' صارت 'للحين' عن إعلان PC، وملف 113GB منسوب لـ TechRadar)، 108 كلمة. clip3: معتمد بدون تعديل (AMD و Intel و Tom's Hardware و ASUS/ASRock). المصادر في sources.md."
+  },
+  {
+   "at": "2026-12-15T03:05:52+03:00",
+   "agent": "producer",
+   "msg": "clip1 produced: Puck (gemini-3.8-flash-tts) 2 attempts, HWiNFO respelled 'إتش دبليو إنفو' (was heard 'HW Info 60'); voice 40.34s, final 43.07s 1080x1920 30fps, -13.6 LUFS, peak -1.0 dBFS; 9 shots (whip/flood/wipe varied), 22 text cards, check pass (0 violations)."
+  },
+  {
+   "at": "2026-12-15T08:35:11+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 passed r1, scheduled TikTok+IG 17:00"
   }
  ],
- "updated_at": "2026-12-14T21:49:59+03:00"
+ "updated_at": "2026-12-15T08:35:11+03:00"
 }

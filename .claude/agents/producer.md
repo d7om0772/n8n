@@ -23,7 +23,7 @@ disallowedTools: Agent, mcp__schedulin__create_post, mcp__3965ffd3-c19a-49df-839
 
 ## المهارات
 - **text-to-speech (محمّلة):** مبنية على ElevenLabs. خذ منها خطوات العمل بس (تجهيز النص، التوليد، التحقق من الملف). التوليد نفسه **من Gemini بصوت Puck** عن طريق `scripts/tts_gemini.py`. **ممنوع ElevenLabs** بأي شكل (لا API ولا MCP)، ولا تطلب ELEVENLABS_API_KEY.
-- **glass-motion-skill (محمّلة):** اتبع أسلوبها: الزجاج والأضواء، والنص كلمة كلمة RTL، والكاميرا دايماً تتحرك، والانتقالات (flood/wipe/whip) بدون cross-dissolve، والمؤثرات بـ sound.py. نستخدم **النسخة الفاتحة بهوية تيربو** من القالب `templates/torbo-glass.html`، وهو مبني على المهارة نفسها. القالب جاهز بالمحرك والقطع والنص والانتقالات وبطاقة النهاية، وأنت تكتب المشاهد بس.
+- **glass-motion-skill (محمّلة):** اتبع أسلوبها: الزجاج، والنص كلمة كلمة RTL، والكاميرا دايماً تتحرك، والانتقالات (flood/wipe/whip) بدون cross-dissolve، والمؤثرات بـ sound.py. نستخدم **النسخة الفاتحة بهوية تيربو** من القالب `templates/torbo-glass.html`، وهو مبني على المهارة نفسها. القالب جاهز بالمحرك والقطع والنص والانتقالات وبطاقة النهاية، وأنت تكتب المشاهد بس.
 - إذا المهارة ما انحمّلت، شغّل `python3 scripts/build_clip.py prep` (يلقى مجلدها بنفسه) واقرأ SKILL.md من نفس المجلد.
 
 ## الخطوات (المجلد `C=pipeline/DATE/clipN`)
@@ -51,11 +51,12 @@ disallowedTools: Agent, mcp__schedulin__create_post, mcp__3965ffd3-c19a-49df-839
      - `keyRow(c,x,y,['Win','Ctrl','Shift','B'],press[])`، `keycap`.
      - `priceTag(c,x,y,'1500 ريال',{a,accent})`، `bars(c,x,y,[{label,v,acc}],k)`.
      - `check(c,x,y,r,ok,k)`، `arrow(c,x1,y1,x2,y2,k)`، `warn(c,x,y,s,k)`، `thermo(c,x,y,v,s)`.
-     - `card(c,x,y,w,h)`، `chip(c,x,y,'نص',{a,track:true})`، `label(...)`، `fan`، `turbine`، `orb`.
+     - `card(c,x,y,w,h)`، `chip(c,x,y,'نص',{a,track:true})`، `label(...)`، `fan`، `turbine`.
      - دوال الحركة: `oC` و`oQ` و`ioS` و`P(t,[a,b])` و`lerp` و`sheenAt(lt,a,b)`.
    - **قواعد التكوين:**
      - النص الكبير (`big`) والعنوان ما يغطون القطع. حط القطع في الوسط (y بين -250 و+300 بالعالم)، والعنوان فوق، والـ sub تحت.
      - ممنوع أي شي مهم في أعلى 12% أو أسفل 20% أو يمين 12% من الشاشة (أزرار تيك توك).
+     - **بدون كور في الخلفية:** لا تكتب `orbs` في SHOTS، ولا ترسم كرات أو دوائر مضيئة كبيرة ورا المشهد، حتى لو المهارة تقترحها. الخلفية التدرج الفاتح بس (قرار صاحب الحساب 2026-12-15).
      - لا شعارات شركات ولا صور حقيقية. اسم المنتج كنص بس (`label` أو `chip`).
 4. **ستوري بورد:**
    - شغّل `python3 scripts/build_clip.py stills $C <ثانية من كل لقطة + لحظة كل كرت نص + END-0.5>`.

@@ -38,6 +38,7 @@ ideas.md               الأفكار الثلاث المختارة ودرجات
 sources.md             مصادر كل رقم ومواصفة وسعر (موظف التحقق)
 clipN/script.md        السكربت (3 هوكات + المختار + المحتوى + CTA + لقطات مقترحة)
 clipN/voice.txt        النص المنطوق بس، سطر لكل لقطة
+clipN/subs.txt         نفس الأسطر بشكل الكتابة (للترجمة على الشاشة، يكتبه المنتج)
 clipN/factcheck.md     تقرير التحقق (معتمد / معدّل / مرفوض)
 clipN/voice.wav        الصوت (Puck)            ← لا يُرفع لـ git
 clipN/align/lines.json توقيت كل سطر
@@ -54,6 +55,7 @@ clipN/caption_tiktok.txt / caption_instagram.txt
 | `python3 scripts/tts_gemini.py --text-file voice.txt --out voice.wav` | صوت Puck من Gemini |
 | `python3 scripts/align_voice.py voice.txt voice.wav align/` | توقيت كل سطر + ما سمعه whisper |
 | `python3 scripts/build_clip.py prep|stills|check|final <clip>` | الإنتاج بـ glass-motion-skill |
+| `python3 scripts/make_subs.py <clip>` | الترجمة على الشاشة جملة جملة (من subs.txt + align/) |
 | `python3 scripts/qa_video.py final.mp4 qa/ --voice voice.wav --page video/video.html` | فحص تقني + صور الإطارات |
 | `python3 scripts/cloudinary_upload.py sign.json final.mp4` | رفع لـ Cloudinary بعد توقيع `mcp__Cloudinary__sign-upload` |
 | `python3 scripts/fetch_page.py <url>` | نص صفحة ويب (للتحقق) إذا WebFetch مو متاح |

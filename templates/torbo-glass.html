@@ -20,11 +20,12 @@ canvas{height:100vh;aspect-ratio:9/16;display:block}
 // ╔══════════════════════════════ EDIT ▼ ══════════════════════════════╗
 // Beat times in seconds. Take them from lines.json (voice alignment). END = voice end + ~2.6 s end card.
 const B = { END: 20.0, ENDCARD: 17.4 };
-// Overlay text cards (2–4 words). kind: 'title' (top, y≈380) | 'sub' (bottom pill, y≈1470) | 'big' (centre number/word).
+// Overlay text cards (2–4 words). kind: 'title' (top, y≈380) | 'big' (centre number/word).
+// 'sub' is retired: the bottom band now holds the subtitles (window.SUBS below), so a 'sub' card is not drawn and fails the page check.
 // hl: words drawn in brand blue; acc: words drawn in ember (the ONE key thing). Latin digits (RTX 5070, DDR5).
 const TEXT = [
   { s:'أغلى بي سي؟', a:0.25, b:3.2, kind:'title', acc:['أغلى'] },
-  { s:'مو دايماً الأفضل', a:3.4, b:7.6, kind:'sub', hl:['الأفضل'] },
+  { s:'مو دايماً الأفضل', a:3.4, b:7.6, kind:'title', hl:['الأفضل'] },
   { s:'عنق الزجاجة', a:8.0, b:12.5, kind:'title', acc:['الزجاجة'] },
   { s:'RTX 5070 + DDR5', a:12.8, b:17.0, kind:'big' },
 ];
@@ -42,6 +43,9 @@ const SHOTS = [
     draw:(c,t,lt,d)=>{ gpuCard(c,0,-140,1.25,{spin:t*4}); cpuChip(c,-170,300,0.9,{glow:0.5+0.5*Math.sin(t*5)}); ramStick(c,190,300,0.9,{label:'DDR5'}); } },
 ];
 // ╚══════════════════════════════ EDIT ▲ ══════════════════════════════╝
+// ── SUBS (auto) ── on-screen subtitles, one sentence at a time, in the bottom band.
+// Filled by scripts/make_subs.py from subs.txt + align/. Don't edit by hand (fix subs.txt and re-run the script).
+window.SUBS = []; // SUBS-AUTO
 
 // ===== setup =====
 const W=1080,H=1920,q=new URLSearchParams(location.search),SC=parseFloat(q.get('scale')||'1'),GUIDES=q.has('guides');
@@ -202,7 +206,7 @@ function layout(ws,wd,sp,startRight){const typ=ws.map(w=>AR.test(w)?'ar':LAT.tes
     if(typ[i]==='lat'){let lx=x-runW;for(let k=i;k<=j;k++){xs[k]=lx;lx+=wd[k]+sp;}}else{let rx=x;for(let k=i;k<=j;k++){xs[k]=rx-wd[k];rx-=wd[k]+sp;}}
     x-=runW+sp;i=j+1;}
   return xs;}
-function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;const K=KIND[T.kind||'title'];let size=T.size||K.size;const Y=T.y||K.y;
+function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;if(T.kind==='sub'&&(window.SUBS||[]).length)return;const K=KIND[T.kind||'title'];let size=T.size||K.size;const Y=T.y||K.y;
   c.save();c.textAlign='left';c.font=`700 ${size}px Rx, Px, sans-serif`;
   let ws=T.s.split(' '),sp=c.measureText(' ').width,wd=ws.map(w=>c.measureText(w).width),tot=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);
   const maxW=(SAFE.right-SAFE.left)-size*1.1;if(tot>maxW){const f=maxW/tot;size=Math.floor(size*f);c.font=`700 ${size}px Rx, Px, sans-serif`;sp=c.measureText(' ').width;wd=ws.map(w=>c.measureText(w).width);tot=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);}
@@ -216,6 +220,27 @@ function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;const K=KIND[T.kind||'titl
     if(e>0.01){c.globalAlpha=e;c.filter=`blur(${(1-e)*10*SC}px)`;c.direction=AR.test(w)?'rtl':'ltr';
       c.fillStyle=(T.acc||[]).includes(w)?C.ember:(T.hl||[]).includes(w)?C.hl:C.ink;c.fillText(w,xs[i],Y+(1-ein)*26-eout*18);}});
   c.restore();}
+
+// ===== subtitles: one sentence at a time in the bottom band, above the TikTok caption zone =====
+const SUB={size:50,lh:1.42,padX:34,padY:16,bottom:SAFE.bottom-36,maxW:(SAFE.right-SAFE.left)-40};
+function subWrap(c,s,maxW){const ws=s.split(/\s+/).filter(Boolean),lines=[];let cur='';
+  for(const w of ws){const nx=cur?cur+' '+w:w;if(cur&&c.measureText(nx).width>maxW-2*SUB.padX){lines.push(cur);cur=w;}else cur=nx;}
+  if(cur)lines.push(cur);
+  if(lines.length===2){const all=ws;let best=null;for(let i=1;i<all.length;i++){const l1=all.slice(0,i).join(' '),l2=all.slice(i).join(' '),m=Math.max(c.measureText(l1).width,c.measureText(l2).width);
+    if(m<=maxW-2*SUB.padX&&(!best||m<best.m))best={m,ls:[l1,l2]};}if(best)return best.ls;}
+  return lines;}
+// the newest sentence that has started (a-0.06) and not yet ended (b+0.15); the next one replaces it without a gap.
+function subAt(t){const L=window.SUBS||[];for(let i=L.length-1;i>=0;i--){const x=L[i];if(t>=x.a-0.06)return t<x.b+0.15?{...x,next:L[i+1]}:null;}return null;}
+function subs(c,t){if(t>=B.ENDCARD-0.05)return;const S=subAt(t);if(!S)return;
+  const fadeOut=!(S.next&&S.next.a-S.b<0.2);const e=oC((t-S.a+0.06)/0.16)*(fadeOut?1-cl((t-S.b)/0.15):1);if(e<=0.01)return;
+  c.save();let size=SUB.size;c.font=`600 ${size}px Px, Rx, sans-serif`;let lines=subWrap(c,S.s,SUB.maxW);
+  if(lines.length>2){size=Math.floor(size*0.84);c.font=`600 ${size}px Px, Rx, sans-serif`;lines=subWrap(c,S.s,SUB.maxW);}
+  const lh=size*SUB.lh,tw=Math.max(...lines.map(l=>c.measureText(l).width)),pw=Math.min(SUB.maxW,tw+2*SUB.padX),ph=lines.length*lh+2*SUB.padY;
+  const cx=(SAFE.left+SAFE.right)/2,y0=SUB.bottom-ph+(1-e)*10;
+  c.save();c.translate(cx,y0+ph/2);glass(c,c=>c.roundRect(-pw/2,-ph/2,pw,ph,Math.min(34,ph/2)),{a:e,box:[-pw/2,-ph/2,pw,ph],tint:'rgba(255,255,255,0.74)',shadow:0.16,sb:30,sy:10});c.restore();
+  c.globalAlpha=e;c.fillStyle=C.ink;c.direction='rtl';c.textAlign='center';c.textBaseline='middle';
+  lines.forEach((l,i)=>c.fillText(l,cx,y0+SUB.padY+lh*(i+0.5)));c.restore();
+  window.__boxes.push({s:'SUB: '+S.s,x:cx-pw/2,y:y0,w:pw,h:ph,sub:true});}
 
 // ===== end card (brand): turbine + تيربو + CTA, last ~2.6 s =====
 function endCard(c,t){const lt=t-B.ENDCARD,d=B.END-B.ENDCARD;aurora(c);
@@ -261,8 +286,8 @@ function frame(g,t){
 }
 function render(t){window.__boxes=[];const g=ctx;g.setTransform(SC,0,0,SC,0,0);g.filter='none';g.globalAlpha=1;
   frame(g,t);g.setTransform(SC,0,0,SC,0,0);g.globalAlpha=1;
-  if(t<B.ENDCARD&&TEXT.some(T=>t>=T.a-0.25&&t<=T.b+0.6))snap(g);
-  if(t<B.ENDCARD)TEXT.forEach(T=>words(g,T,t));
+  if(t<B.ENDCARD&&(subAt(t)||TEXT.some(T=>t>=T.a-0.25&&t<=T.b+0.6)))snap(g);
+  if(t<B.ENDCARD){TEXT.forEach(T=>words(g,T,t));subs(g,t);}
   if(GUIDES){g.save();g.fillStyle='rgba(255,0,0,0.18)';g.fillRect(0,0,W,SAFE.top);g.fillRect(0,SAFE.bottom,W,H-SAFE.bottom);g.fillRect(SAFE.right,0,W-SAFE.right,H);g.restore();}
 }
 // ===== sound cues: transitions + text cards + EVENTS → sound.py format =====

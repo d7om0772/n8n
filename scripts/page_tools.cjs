@@ -31,14 +31,22 @@ const srv = http.createServer((q, r) => { const p = path.join(root, decodeURICom
       const W = 1080, H = 1920, S = { top: 230, bottom: H - 380, left: 60, right: W - 130 };
       const fonts = { Rx: document.fonts.check('700 80px Rx', 'تيربو'), Px: document.fonts.check('600 60px Px', 'تيربو') };
       const viol = []; let frames = 0;
+      // pages from the subtitle template (window.SUBS defined) must have subtitles and no retired 'sub' cards
+      const hasSubs = Array.isArray(window.SUBS);
+      if (hasSubs && window.SUBS.length === 0) viol.push({ t: 0, text: '(no subtitles)', zones: ['subs_missing: run scripts/make_subs.py'] });
+      if (hasSubs && typeof TEXT !== 'undefined') for (const x of TEXT) if (x.kind === 'sub') viol.push({ t: x.a, text: x.s, zones: ["sub_retired: the bottom band is for subtitles; use 'title' or 'big'"] });
+      const over = (p, q) => p.x < q.x + q.w && q.x < p.x + p.w && p.y < q.y + q.h && q.y < p.y + p.h;
       for (let t = 0; t <= window.TOTAL; t += step) {
         window.renderAt(t); frames++;
-        for (const b of (window.__boxes || [])) {
+        const bx = window.__boxes || [];
+        for (const b of bx) {
           const bad = [];
           if (b.y < S.top - 1) bad.push('top'); if (b.y + b.h > S.bottom + 1) bad.push('bottom');
           if (b.x + b.w > S.right + 1) bad.push('right'); if (b.x < S.left - 1) bad.push('left');
           if (bad.length) viol.push({ t: +t.toFixed(2), text: b.s, zones: bad, box: [b.x, b.y, b.w, b.h].map(v => Math.round(v)) });
         }
+        for (let i = 0; i < bx.length; i++) for (let k = i + 1; k < bx.length; k++)
+          if ((bx[i].sub || bx[k].sub) && over(bx[i], bx[k])) viol.push({ t: +t.toFixed(2), text: bx[i].s + ' / ' + bx[k].s, zones: ['overlaps_subtitle'] });
       }
       const text = (typeof TEXT !== 'undefined') ? TEXT.map(x => ({ s: x.s, a: x.a, b: x.b })) : [];
       return { total: window.TOTAL, frames, fonts, violations: viol, text };

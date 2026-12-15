@@ -4,12 +4,13 @@
 > ما اشتغل: صفحات 3DCenter و Pureinfotech و Windows Report و HotHardware رجّعت 403، فاعتمدت على عناوينها في نتائج البحث وعلى المصادر اللي انفتحت. نتائج يوتيوب في البحث ما فيها أرقام مشاهدات هالمرة.
 > تنبيه: تيك توك ‎@.torbo موقوف لين 2026-12-18 20:30 (config/settings.json)، فأرقام انستقرام هي المؤشر الأوضح هالأسبوع.
 > "ط/ت/م" = طلب/توقيت/موشن. الدرجة = 0.4×ط + 0.3×ت + 0.3×م.
+> **تحديث 2026-12-15 (بعد التحقق):** clip1 الأول (خلل بلوتوث Hands-Free) رُفض لأنه يناقض مصدر مايكروسوفت، وانحط بداله فكرة SSD من بنك الاحتياط (#6) بدون بحث موسّع: فتحت صفحة Microsoft Support الرسمية ومقال Tom's Hardware، وسحبت أعلى المنشورات حفظاً من Schedulin عشان فحص التكرار.
 
 ## الملخص
 
 | المقطع | الوقت | العنوان | الركيزة | الدرجة |
 |---|---|---|---|---|
-| clip1 | 17:00 | سماعتك البلوتوث وقفت مكالماتها أو اختفى المايك بعد تحديث ويندوز؟ الحل تحديث 11 ديسمبر | مشكلة وحل | 7.9 (ط7 ت9 م8) |
+| clip1 | 17:00 | SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات (بديل، من البنك) | مشكلة وحل | 7.6 (ط7 ت8 م8) |
 | clip2 | 20:00 | ويندوز 11 الجاي ما بيشتغل على Legacy BIOS: شيّك جهازك في 10 ثواني | أخبار مشروحة (مع فحص عملي) | 8.6 (ط8 ت10 م8) |
 | clip3 | 23:00 | RTX 5070 ولا RX 9070؟ حجة "AMD ضعيف بالراي تريسنق" صارت قديمة | قرار شراء / كسر خرافة | 7.3 (ط7 ت7 م8) |
 
@@ -20,32 +21,38 @@
 
 ---
 
-## clip1 (17:00): سماعتك البلوتوث وقفت مكالماتها أو اختفى المايك بعد تحديث ويندوز؟
+## clip1 (17:00): SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات
 
-- **الركيزة:** مشكلة وحل
-- **الدرجات:** ط7 ت9 م8 = **7.9**
+> **بديل (2026-12-15 مساءً):** الفكرة الأولى (خلل بلوتوث Hands-Free بعد تحديث ديسمبر) رُفضت في التحقق لأنها تناقض مايكروسوفت: الخلل يخص اتصال الكمبيوتر بالجوال (HFP-HF)، والسماعات ما تأثرت. التقرير: `clip1/factcheck-rejected-1.md`. هذي أعلى فكرة "مشكلة وحل" في بنك الاحتياط بعد استبعاد الرام وموضوعَي clip2 و clip3. ملفات `clip1/script.md` و`voice.txt` و`factcheck.md` الحالية تخص الفكرة المرفوضة، وتنكتب من جديد.
+
+- **الركيزة:** مشكلة وحل (فحص عملي من الإعدادات)
+- **الدرجات:** ط7 ت8 م8 = **7.6** (كانت 7.2 في البنك بـ ط6، وارتفع الطلب لأن مقطعنا من نفس المسار Settings ← System ← Storage هو ثاني أعلى حفظ عندنا، تحت)
 - **الدليل:**
-  - مايكروسوفت أكدت المشكلة وحلّتها في Release Health حق 26H2: تحديث ديسمبر الأمني KB5135566 (8/12) سبب خلل في Bluetooth Hands-Free Profile، و"Resolved" بتحديث KB5143899 بتاريخ 11/12: https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2
-  - BleepingComputer (14/12) "Microsoft releases emergency fix for Windows Bluetooth issues": https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/
-  - TechBriefly (14/12): https://techbriefly.com/2026/12/14/microsoft-issues-emergency-fix-for-windows-11-bluetooth/ ، و HelpDeskGeek: https://helpdeskgeek.com/kb5143899-windows-11-bluetooth-calling-fix/ ، و Trendblog (13/12) بخطوات الحل: https://trendblog.net/windows-11-bluetooth-headset-calls-not-working-after-kb5135566-how-to-fix-it/
-  - من حسابنا: مقطع "المايك ما يشتغل وقت القيم" جاب 1,295 مشاهدة و10 حفظ في انستقرام (Schedulin)، و985 مشاهدة و16 حفظ في تيك توك (strategy.md). مشاكل الصوت والمايك تمس جمهورنا.
-  - الطلب 7 مو أعلى لأن مو كل اللاعبين يستخدمون سماعة بلوتوث على الكمبيوتر. التوقيت 9 لأن الحل عمره 5 أيام وقت النشر، وأغلب الناس ما يعرفون إن فيه تحديث طارئ.
-- **الزاوية:** السماعة متصلة والصوت شغال، بس المكالمات ما تشتغل أو مايك السماعة مختفي من الإعدادات، فتحسب السماعة خربت. الصادم: المشكلة من تحديث ويندوز نفسه، ومايكروسوفت نزّلت تحديث طارئ يصلحها، وما تحتاج تشتري سماعة ولا تحذف التحديث.
-- **منع التكرار:** "المايك ما يشتغل وقت القيم" (6/12) كان خطوات عامة (زر Mute، الأذونات، Input، Push to Talk). هذي زاوية ثانية: خلل محدد في تحديث ديسمبر وحله الرسمي. لا تعيد خطوات المقطع القديم.
+  - **المصدر الرسمي (انفتح):** Microsoft Support "What to do if a storage device shows a critical warning in Windows": https://support.microsoft.com/en-us/windows/258e0042-e091-277d-5fa6-3c710fba70d7 . فيه المسار بالحرف وجدول "disk health attributes" (Estimated remaining life و Available spare و Temperature)، وإن "Windows only monitors NVM SSD and not SATA SSD or hard disk drives (HDD)".
+  - **التوقيت (انفتح):** Tom's Hardware: أداة البرمجة بالذكاء الاصطناعي Antigravity من Google كانت تعيد كتابة ملفات السجل كاملة مع كل تحديث لمهمة بالخلفية. أول بلاغ (GitHub) قال إنها كتبت 287GB في حوالي 3 ساعات ونص، ومستخدم ثاني قال إنها أكلت 20% من عمر الـ SSD حقه. والإصلاح في Antigravity App v2.40.1 و CLI v1.5.31 (14 و15 ديسمبر): https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking . ونفس المقال يقول إن تعريفات NVIDIA و AMD انتُقدت في الشهور الأخيرة بنفس المشكلة، وإن الناس صاروا يهتمون بعمر الـ SSD مع غلاء أسعاره.
+  - **وش يدور عليه الناس:** بحث "Drive health / Estimated remaining life" طلّع شروحات حديثة من Windows Central و Pureinfotech و Digital Citizen و BGR و ElevenForum، وسؤال في Microsoft Q&A عن تحذير SSD حرج (عناوين من نتائج البحث بس، ما فتحتها، وما ظهرت أرقام مشاهدات).
+  - **من حسابنا (Schedulin، get_top_posts بالحفظ):** "المساحة ما تكفي للعبة الجديدة؟" (Settings ← System ← Storage) = 27 حفظ في انستقرام، ثاني أعلى حفظ بعد الشاشة السوداء (34). وحسب ملخص رصد أمس جاب 1,351 مشاهدة. بالمقابل مقطع M.2 جاب حفظ واحد، فالطلب 7 مو أعلى.
+- **الزاوية:** كل SSD له عمر كتابة محدد، وبرامج عادية ممكن تاكل منه بالخلفية بدون ما تحس (مثال هالأسبوع: أداة كتبت 287GB في 3 ساعات ونص حسب بلاغ مطوّر، وانصلحت). الصادم إن ويندوز 11 نفسه يعرض لك "كم باقي من عمر الـ SSD" في الإعدادات، وأغلب الناس ما يدرون. مو تخويف: الحل فحص وتطمين ونسخة احتياطية إذا طلع تحذير.
+- **منع التكرار:**
+  - مقطع 25/11 (تعريفات GeForce تكتب زيادة على الـ SSD): لا تعيد قصة التعريفات ولا أرقامها. الخبر هنا مجرد "ليش الحين" في جملة وحدة، والمقطع عن الفحص.
+  - "المساحة ما تكفي" (7/12) كان تنظيف المساحة بـ Storage Sense. هذا نفس قسم الإعدادات بس خيار ثاني (Advanced storage settings ← Disks & volumes)، فلا تعيد خطوات التنظيف.
+  - "M.2 مو دايماً NVMe" (4/12): نذكر NVMe بس كشرط (الفحص يشتغل على NVMe بس)، بدون شرح الفرق من جديد.
+  - **تنبيه للسكربت:** clip2 هاليوم صيغته "شيّك جهازك في 10 ثواني" (msinfo32). لا تستخدم نفس الصيغة ولا "10 ثواني" في هوك clip1. الأفضل هوك موقف أو سؤال: "الـ SSD حقك كم باقي من عمره؟".
 - **نقاط لازم تنقال:**
-  1. بعد تحديث ويندوز الأمني لشهر ديسمبر، بعض الأجهزة صار فيها خلل في بلوتوث "Hands-Free": السماعة تتصل، بس المكالمات ما تشتغل، وممكن مايك وسماعة الـ Hands-Free يختفون من الإعدادات.
-  2. سماع الأغاني والألعاب بالسماعة عادي (مايكروسوفت تقول السماعات والمكبرات للصوت بس ما تتأثر).
-  3. الحل الرسمي: Settings ← Windows Update ← Check for updates، وثبّت تحديث 11 ديسمبر (KB5143899) أو أي تحديث بعده، وسوّ ريستارت.
-  4. لا تحذف تحديث ديسمبر ولا تغيّر سماعتك. وبعد التحديث، إذا لسا فيه مشكلة: احذف السماعة من Bluetooth & devices وأقرنها من جديد.
-  5. تذكير يتحفظ: "خلل بلوتوث بعد تحديث ديسمبر؟ تحديث 11 ديسمبر هو الحل."
+  1. الـ SSD عمره بالكتابة مو بالسنين، وفيه برامج تكتب عليه بالخلفية. مثال هالأسبوع: أداة ذكاء اصطناعي للمبرمجين كتبت 287GB في حوالي 3 ساعات ونص حسب بلاغ مطوّر، وانصلحت بتحديث.
+  2. ويندوز 11 يوريك صحته: Settings ← System ← Storage ← Advanced storage settings ← Disks & volumes ← اختر القرص ← Properties.
+  3. تحت "Drive health": Estimated remaining life (تقدير العمر الباقي حسب الشركة المصنّعة)، و Available spare (المساحة الاحتياطية داخل الـ SSD، مو المساحة الفاضية عندك)، و Temperature.
+  4. إذا طلع تحذير (Spare capacity is low أو Reliability is degraded أو Drive is set to read-only): مايكروسوفت تنصح تاخذ نسخة احتياطية من ملفاتك على طول.
+  5. الفحص هذا لـ NVMe بس. إذا قرصك SATA أو هارديسك، ويندوز ما يعرض هالقسم. وتذكير يتحفظ: "Disks & volumes ← Properties ← Drive health".
 - **حقائق يثبتها موظف التحقق:**
-  - تاريخ التحديث المسبب (KB5135566، 8/12/2026) والإصلاح (KB5143899، 11/12/2026) والإصدارات: KB5143899 لـ 24H2 و25H2 و26H2، و KB5143901 لـ 26H1 (حسب BleepingComputer). الأفضل ما ينقال رقم KB في الصوت إلا واحد (KB5143899) أو نقول "تحديث 11 ديسمبر".
-  - نص مايكروسوفت إن "Bluetooth hands-free audio devices, including speaker and microphone endpoints, might be missing" وإن "Bluetooth audio devices like speakers and headphones are not impacted".
-  - هل يأثر على برامج المحادثة الصوتية (مثل Discord) لما تستخدم مايك السماعة البلوتوث؟ مايكروسوفت تقول "applications that rely on Bluetooth hands-free connectivity" وتذكر Phone Link بس. إذا ما فيه مصدر يذكر برامج القيم، الصياغة تكون "المكالمات ومايك السماعة" بدون ذكر Discord.
-  - هل KB5143899 ينزل تلقائي ولا لازم "Download and install" يدوي؟ HelpDeskGeek يقول المصادر الرسمية متعارضة. الصياغة الآمنة: "ادخل Windows Update واضغط Check for updates، وإذا طلع لك ثبّته".
-  - إن إعادة الإقران نصيحة عامة من مايكروسوفت، مو حل للخلل نفسه (Trendblog).
-  - صفحة KB5143899 الرسمية: https://support.microsoft.com/help/5143899
-- **فكرة بصرية:** سماعة رأس زجاجية مرسومة بالكود، وجنبها موجات صوت شغالة (موسيقى ✓). أيقونة سماعة مكالمة تنطفي بالبرتقالي، ومايك يختفي من قائمة مبسطة "Input". بعدين كبسولة "تحديث 8 ديسمبر" تطلع منها شرارة خلل، وكبسولة "تحديث 11 ديسمبر" تصلحها. مسار أزرار: Settings ← Windows Update ← Check for updates، ثم شريط تثبيت وريستارت، والمايك يرجع بعلامة صح. بدون شعار Bluetooth ولا شعار ويندوز (الكلمات كنص بس).
+  - المسار بالحرف في ويندوز 11: Start > Settings > System > Storage > Advanced storage settings > Disks & volumes > Properties (Microsoft Support، الرابط فوق). وهل اسم القسم في الصفحة "Drive health" (الصفحة الرسمية تسميها "disk health attributes"، و"Drive health" من الشروحات مثل Windows Central و Pureinfotech). إذا ما ثبت الاسم، الصياغة: "انزل لقسم صحة القرص".
+  - تعريف الخصائص الثلاث من الجدول الرسمي، وخصوصاً إن Estimated remaining life تقدير مبني على توقع الشركة، وإن الوصول لـ 0% "does not automatically mean device failure".
+  - أنواع التحذير الثلاثة، ونصيحة "Back up your data".
+  - "Windows only monitors NVM SSD and not SATA SSD or hard disk drives (HDD)".
+  - أرقام Antigravity من Tom's Hardware: 287GB في حوالي 3.5 ساعة (أول بلاغ على GitHub)، و20% من عمر SSD (ادعاء مستخدم ثاني في منتدى Google). **انتبه:** العنوان يدمجهم، بس هم بلاغين منفصلين، فلا تنقال "أكلت 20% في 3 ساعات ونص". والإصلاح App v2.40.1 (14/12) و CLI v1.5.31 (15/12)، و Tom's Hardware يقول "Google appears to have addressed". الأفضل يكون الصوت "حسب بلاغ مطوّر" و"انصلحت بتحديث".
+  - إذا انذكر TBW: تعريفه من صفحة رسمية لشركة SSD (Samsung أو Kingston أو WD). اختياري، ويمدي نقول "حد كتابة تحدده الشركة" بدون المصطلح.
+  - **سياسات تيك توك:** الموضوع خلل برمجي في برنامج رسمي وانصلح، مو برنامج خبيث. ممنوع أي صياغة مثل "فيروس" أو "برنامج خبيث" أو "يسرق" أو "اختراق"، وممنوع رسم جمجمة أو تحذير مرعب. الشكل إيجابي: "شيّك صحته وخذ نسخة احتياطية".
+- **فكرة بصرية:** شريحة M.2 زجاجية مرسومة بالكود (بدون شعار)، وفوقها شريط "عمر الكتابة" يخف كل ما نزلت عليه جزيئات بيانات، ومعه عدّاد "287GB / 3.5h" صغير بالبرتقالي. بعدين مسار أزرار زجاجية: Settings ← System ← Storage ← Advanced storage settings ← Disks & volumes ← Properties. لوح "Drive health" مبسط فيه 3 أسطر تتعبّى: Estimated remaining life (شريط نسبة)، و Available spare (شريط)، و Temperature (ميزان حرارة)، مع وسم "مثال" لأن الأرقام توضيحية. بعدين حالة تحذير برتقالية تتحول لأيقونة "نسخة احتياطية" بعلامة صح. ختام: كبسولتين: NVMe ✓ و SATA / HDD ✗. بدون شعار ويندوز ولا لقطات حقيقية للإعدادات.
 
 ---
 
@@ -114,13 +121,15 @@
 |---|---|---|---|---|
 | ليش طقم رام 32GB صار أغلى من RTX 5060؟ (البنك #1) | أخبار / قرار شراء | 8/8/8 | 8.0 | قاعدة البنك: ما نحط مقطع رام في اليوم اللي بعد مقطع رام (15/12 فيه مقطع الشرائح). تصلح من 17/12. دليل جديد: PCGH "DDR5 kit prices hit an all-time high in December 2026": https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/ |
 | تشتري كرت الحين ولا تنتظر 2027؟ (البنك #2) | قرار شراء | 8/8/6 | 7.4 | فيه دليل جديد: Sapphire اليابان تنصح لا تتأخر بالشراء (VideoCardz 15/12): https://videocardz.com/newz/sapphire-tells-gamers-not-to-wait-too-long-to-buy-radeon-gpus . بس الخلاصة تعتمد على تقارير غير رسمية (تخفيض إمداد NVIDIA "reportedly") ورسالة Sapphire مبهمة، فما تنثبت من مصدر رسمي. ننتظر إعلان أسعار رسمي |
-| شيّك صحة الـ SSD حقك من الويندوز (أداة AI أكلت 20% من عمر SSD في 3.5 ساعة) | مشكلة وحل / كيف يشتغل | 6/8/8 | 7.2 | Tom's Hardware (15/12): Google Antigravity كتب 287GB على SSD في 3.5 ساعة وانصلح: https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking . أضعف من الثلاث اليوم، ومقاطع SSD عندنا متوسطة (M.2 جاب 148 في انستقرام) |
-| سماعتك البلوتوث صوتها يصير "مكالمة" أول ما تفتح المايك؟ (A2DP و Hands-Free) | كيف يشتغل / مشكلة | 7/6/8 | 7.0 | موضوع بلوتوث ثاني، فما ينحط جنب clip1 هاليوم. مايكروسوفت تختبر حل لسماعات LE Audio بس (BleepingComputer و Windows Latest 22/11): https://www.windowslatest.com/2026/11/22/windows-11-will-stop-making-your-headphones-sound-like-a-phone-call-when-you-use-the-mic-after-years-of-complaints-but-only-on-newer-bluetooth-headsets/ |
+| شيّك صحة الـ SSD حقك من الويندوز (أداة AI أكلت 20% من عمر SSD في 3.5 ساعة) | مشكلة وحل / كيف يشتغل | 6/8/8 | 7.2 | **تحديث: انختارت بديل clip1 (7.6 بعد تحديث الطلب)، شوف قسم clip1.** وقت الرصد الأول: Tom's Hardware (15/12): Google Antigravity كتب 287GB على SSD في 3.5 ساعة وانصلح: https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking . أضعف من الثلاث اليوم، ومقاطع SSD عندنا متوسطة (M.2 جاب 148 في انستقرام) |
+| سماعتك البلوتوث صوتها يصير "مكالمة" أول ما تفتح المايك؟ (A2DP و Hands-Free) | كيف يشتغل / مشكلة | 7/6/8 | 7.0 | موضوع بلوتوث ثاني، فما انحط جنب clip1 الأول (تحديث: clip1 صار SSD، فالقيد انشال). مايكروسوفت تختبر حل لسماعات LE Audio بس (BleepingComputer و Windows Latest 22/11): https://www.windowslatest.com/2026/11/22/windows-11-will-stop-making-your-headphones-sound-like-a-phone-call-when-you-use-the-mic-after-years-of-complaints-but-only-on-newer-bluetooth-headsets/ |
 | NVIDIA نزّلت Reflex 2 ويشتغل حتى على RTX 20 (البنك #3) | أخبار مشروحة | 7/7/7 | 7.0 | عمر الخبر صار أسبوع، واللعبة الوحيدة الحين The Finals. VideoCardz: https://videocardz.com/newz/nvidia-finally-launches-reflex-2-after-23-months-supports-all-geforce-rtx-gpus |
 | تحديث ديسمبر يوقف عند 99% ويفشل (0x800f081f) | مشكلة وحل | 6/9/6 | 6.9 | مايكروسوفت لسا "Investigating" وما فيه حل رسمي (Release Health 26H2، آخر تحديث 11/12). نرجع له إذا نزل حل |
 | ويندوزك 24H2 Home أو Pro؟ تحديثاته وقفت | مشكلة وحل | 5/5/8 | 5.9 | انتهى دعمه 13/10/2026 (BleepingComputer). موضوع دائم وأضعف |
 
 ## اللي استبعدته هالمرة
+- **clip1 الأول (رُفض في التحقق):** "سماعتك البلوتوث وقفت مكالماتها أو اختفى المايك بعد تحديث ويندوز؟" (7.9). مايكروسوفت تقول الخلل في اتصال الكمبيوتر بالجوال (HFP-HF، مثل Phone Link) و"speakers and headphones are not impacted". ما رجّعته للبنك: زاوية Phone Link جمهورها ضيق، والحل انطلق من 11/12.
+- **بدائل clip1 اللي ما انختارت من البنك:** "استلمت جهازك الجديد؟ لا توصل الشاشة بهالمنفذ" (7.2): كابشن مقطع 4/12 في Schedulin يقولها بالنص ("كيبل الشاشة لازم يكون في كرت الشاشة، مو في الماذربورد")، وفيها كرت شاشة جنب clip3. و"الفريمات تنزل بعد دقايق لعب؟" (7.2): تتداخل مع "جهازك صاير مثل الطيارة؟" (30/11، منحنى المراوح من BIOS و75°C حسب كابشنه في Schedulin) ومع "جهازك يطفي فجأة وسط اللعب؟" (25/11). وأفكار الرام (#1 و AM4/AM5) ممنوعة اليوم، و8GB VRAM و"تشتري كرت الحين" قرار شراء كروت قريب من clip3.
 - كل أخبار GTA VI على PC (منافذ غير رسمية، محاكيات، "خلّصوها على PC"): قرصنة وتسريبات، ممنوعة حسب brand.md.
 - ثغرات BIOS في كروت Radeon RX 7000 (VideoCardz): موضوع ثغرات أمنية، قريب من الاختراق.
 - فكرة البنك "برنامج إضاءة رامات G.Skill فيه backdoor": برامج خبيثة، ممنوعة. انشالت من البنك.

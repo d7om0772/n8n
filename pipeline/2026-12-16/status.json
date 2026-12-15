@@ -6,40 +6,35 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
-   "slug": "bluetooth-handsfree-december-update-fix",
-   "title": "سماعتك البلوتوث وقفت مكالماتها أو اختفى المايك بعد تحديث ويندوز؟ الحل تحديث 11 ديسمبر",
+   "stage": "idea",
+   "slug": "ssd-health-windows-check",
+   "title": "SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات",
    "pillar": "مشكلة وحل",
    "idea": {
-    "score": 7.9,
+    "score": 7.6,
     "demand": 7,
-    "timing": 9,
+    "timing": 8,
     "motion": 8,
-    "why": "تحديث ديسمبر الأمني KB5135566 (8/12) خرّب Bluetooth Hands-Free في ويندوز 11 (مكالمات، ومايك وسماعة الـ Hands-Free ممكن يختفون)، ومايكروسوفت حلّته بتحديث طارئ KB5143899 في 11/12 (Release Health 26H2: Resolved). تغطية BleepingComputer وTechBriefly (14/12) وHelpDeskGeek وTrendblog (13/12). مقطعنا عن المايك جاب 1,295 مشاهدة و10 حفظ في انستقرام. زاوية جديدة غير مقطع المايك 6/12.",
+    "replaces": "bluetooth-handsfree-december-update-fix (رُفضت في التحقق: clip1/factcheck-rejected-1.md)",
+    "why": "بديل من بنك الاحتياط (#6). ويندوز 11 يعرض صحة الـ SSD (NVMe) من Settings > System > Storage > Advanced storage settings > Disks & volumes > Properties: Estimated remaining life و Available spare و Temperature (Microsoft Support). توقيت: Tom's Hardware: أداة Antigravity من Google كتبت 287GB في حوالي 3.5 ساعة حسب أول بلاغ، وانصلحت في 14 و15 ديسمبر. طلب: مقطعنا من نفس المسار (Storage) ثاني أعلى حفظ في انستقرام (27). زاوية جديدة: الفحص، مو قصة الكتابة الزايدة (مقطع 25/11) ولا تنظيف المساحة (7/12).",
     "facts_to_verify": [
-     "التحديث المسبب KB5135566 بتاريخ 2026-12-08 والإصلاح KB5143899 بتاريخ 2026-12-11 (و KB5143901 لـ 26H1)",
-     "نص مايكروسوفت إن speaker and microphone endpoints ممكن يختفون، وإن السماعات للصوت بس ما تتأثر",
-     "هل يأثر على برامج المحادثة مثل Discord؟ إذا ما فيه مصدر، الصياغة: المكالمات ومايك السماعة",
-     "هل KB5143899 ينزل تلقائي ولا يحتاج Download and install (المصادر متعارضة)",
-     "إعادة الإقران نصيحة عامة مو حل للخلل",
-     "مسار Settings ← Windows Update ← Check for updates"
+     "المسار بالحرف في ويندوز 11: Settings > System > Storage > Advanced storage settings > Disks & volumes > Properties، واسم القسم (Drive health أو disk health attributes)",
+     "تعريف Estimated remaining life و Available spare و Temperature من جدول Microsoft، وإن 0% ما يعني تلقائياً إن القرص خرب",
+     "أنواع التحذير الثلاثة (Spare capacity is low و Reliability is degraded و Drive is set to read-only) ونصيحة النسخة الاحتياطية",
+     "Windows only monitors NVM SSD and not SATA SSD or HDD",
+     "Antigravity: 287GB في حوالي 3.5 ساعة (أول بلاغ على GitHub) و20% من عمر SSD (ادعاء مستخدم ثاني) بلاغين منفصلين، والإصلاح App v2.40.1 (14/12) و CLI v1.5.31 (15/12)",
+     "TBW (اختياري) من صفحة رسمية لشركة SSD",
+     "سياسات تيك توك: خلل برمجي انصلح، بدون أي صياغة فيروس أو برنامج خبيث أو اختراق"
     ],
     "sources": [
-     "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
-     "https://support.microsoft.com/help/5143899",
-     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-     "https://helpdeskgeek.com/kb5143899-windows-11-bluetooth-calling-fix/",
-     "https://trendblog.net/windows-11-bluetooth-headset-calls-not-working-after-kb5135566-how-to-fix-it/"
+     "https://support.microsoft.com/en-us/windows/258e0042-e091-277d-5fa6-3c710fba70d7",
+     "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking"
     ]
    },
-   "script": {
-    "hook": "سماعتك البلوتوث وقفت مكالماتها بعد التحديث؟",
-    "words": 95,
-    "est_seconds": 43.2
-   },
+   "script": {},
    "factcheck": {
-    "status": "rejected",
-    "reason": "فكرة المقطع (مكالمات سماعة البلوتوث ومايكها) تناقض مايكروسوفت: الخلل في دور HFP-HF (اتصال الكمبيوتر بالجوال مثل Phone Link)، والصفحات الرسمية تقول speakers and headphones are not impacted. التصحيح يحتاج سكربت جديد."
+    "status": "pending",
+    "previous_rejection": "الفكرة السابقة (bluetooth-handsfree-december-update-fix) رُفضت: الخلل في HFP-HF (اتصال الكمبيوتر بالجوال) والسماعات ما تأثرت. التقرير: clip1/factcheck-rejected-1.md"
    },
    "production": {
     "status": "pending"
@@ -171,7 +166,12 @@
    "at": "2026-12-15T20:49:39+03:00",
    "agent": "fact-checker",
    "msg": "clip1 مرفوض: مايكروسوفت تقول الخلل في مكالمات الجوال عبر Phone Link (HFP-HF) والسماعات ما تتأثر، والفكرة مبنية على السماعة. clip2 معتمد (تعديل واحد: msinfo32 كامل في سطر الحفظ). clip3 معتمد (تعديلين: سبب التغير يشمل تغيّر قائمة الألعاب، وpath tracing منسوب للمراجعات). 3DCenter رجّع 403 والأرقام من VideoCardz وNoobFeed وClub386."
+  },
+  {
+   "at": "2026-12-15T20:54:24+03:00",
+   "agent": "idea-researcher",
+   "msg": "بديل clip1 (17:00) بعد رفض فكرة البلوتوث: 'SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات' (7.6، ط7 ت8 م8) من البنك #6 بدون بحث موسّع. فتحت Microsoft Support (مسار Disks & volumes وخصائص صحة القرص، NVMe بس) ومقال Tom's Hardware (Antigravity: 287GB في 3.5 ساعة و20% بلاغين منفصلين، انصلح 14-15/12). فحص التكرار من كابشنات Schedulin: فكرة منفذ الشاشة مكررة (4/12) والفريمات تتداخل مع مقاطع الحرارة. البنك 22 فكرة احتياط."
   }
  ],
- "updated_at": "2026-12-15T20:49:39+03:00"
+ "updated_at": "2026-12-15T20:54:24+03:00"
 }

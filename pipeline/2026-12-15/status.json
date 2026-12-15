@@ -152,7 +152,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "ram-one-vs-two-sticks",
    "title": "32GB بشريحة وحدة ولا شريحتين؟ نفس الحجم، مو نفس السرعة",
    "pillar": "قرار شراء",
@@ -187,16 +187,40 @@
     "caption_source": "المصدر: AMD و Intel و Tom's Hardware"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 51.23,
+    "voice_s": 48.54,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_take": 1,
+    "pron_fixes": [],
+    "pron_notes": [
+     "DDR5 / AMD / رايزن تسعة آلاف / إيه تو وبي تو / اثنين وثلاثين قيقا: صح بدون تعديل",
+     "تيربو: الأولى تربو (اعتمدناها)، الثانية تيرو، الثالثة التربع"
+    ],
+    "loudness_lufs": -14.2,
+    "final": "pipeline/2026-12-15/clip3/final.mp4"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797328547/torbo/2026-12-15/clip3-ram-one-or-two-sticks.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "45d6383b-669e-40a3-80e2-dfb0541c4643",
+     "scheduledAt": "2026-12-15T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "575c0d59-ebbe-4bf6-b20d-683282ffbf3c",
+     "scheduledAt": "2026-12-15T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   }
  ],
  "log": [
@@ -239,7 +263,17 @@
    "at": "2026-12-15T12:32:21+03:00",
    "agent": "orchestrator",
    "msg": "night (session 01HkQMRR): clip1+clip2 scheduled; clip3 producer stopped mid-way (voice done, scene not built) at owner/parent request, handed to new runner session"
+  },
+  {
+   "at": "2026-12-15T12:53:48+03:00",
+   "agent": "producer",
+   "msg": "clip3 produced from scratch: new Puck voice (gemini-3.8-flash-tts, 3 takes with the same text, take 1 chosen: all tech terms heard right, brand heard as تربو), 9 glass shots (wipe/flood/whip), check pass (0 violations), final.mp4 51.23 s, -14.2 LUFS. No pronunciation edits to voice.txt; notes added to docs/pronunciation.md."
+  },
+  {
+   "at": "2026-12-15T12:56:06+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 qa passed r1; scheduled TikTok+IG 23:00 Riyadh"
   }
  ],
- "updated_at": "2026-12-15T12:32:21+03:00"
+ "updated_at": "2026-12-15T12:56:06+03:00"
 }

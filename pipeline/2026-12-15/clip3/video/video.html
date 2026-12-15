@@ -17,30 +17,221 @@ canvas{height:100vh;aspect-ratio:9/16;display:block}
 </style></head><body><canvas id="c"></canvas>
 <script>
 // ╔══════════════════════════════ EDIT ▼ ══════════════════════════════╗
-// Beat times in seconds. Take them from lines.json (voice alignment). END = voice end + ~2.6 s end card.
-const B = { END: 20.0, ENDCARD: 17.4 };
-// Overlay text cards (2–4 words). kind: 'title' (top, y≈380) | 'sub' (bottom pill, y≈1470) | 'big' (centre number/word).
-// hl: words drawn in brand blue; acc: words drawn in ember (the ONE key thing). Latin digits (RTX 5070, DDR5).
+// clip3 RAM: one stick or two? · Puck voice 48.54 s (take 1 of 3)
+// speech onsets (silencedetect): 0.0 · 3.70 · 12.17 · 18.68 · 26.07 · 37.68 · 43.38 · last word ends 48.34
+// rights: no logos, no product photos; AMD / Ryzen as plain text only.
+const B = { END: 51.24, ENDCARD: 48.64 };
+// Overlay text cards (2–4 words). kind: 'title' (top) | 'sub' (bottom pill) | 'big' (centre).
 const TEXT = [
-  { s:'أغلى بي سي؟', a:0.25, b:3.2, kind:'title', acc:['أغلى'] },
-  { s:'مو دايماً الأفضل', a:3.4, b:7.6, kind:'sub', hl:['الأفضل'] },
-  { s:'عنق الزجاجة', a:8.0, b:12.5, kind:'title', acc:['الزجاجة'] },
-  { s:'RTX 5070 + DDR5', a:12.8, b:17.0, kind:'big' },
+  { s:'شريحة ولا شريحتين؟', a:0.25, b:3.0, kind:'title', hl:['شريحتين؟'] },
+  { s:'32GB رام', a:0.3, b:3.0, kind:'sub', hl:['32GB'] },
+  { s:'تدري ليش يفرق؟', a:3.5, b:4.45, kind:'title' },
+  { s:'قناتين للذاكرة', a:4.98, b:7.55, kind:'title', hl:['قناتين'] },
+  { s:'شريحة = قناة وحدة', a:8.08, b:10.25, kind:'title', hl:['وحدة'] },
+  { s:'نص عرض النطاق', a:10.81, b:12.2, kind:'title', acc:['نص'] },
+  { s:'2x16GB = قناتين', a:12.75, b:18.05, kind:'title', hl:['قناتين'] },
+  { s:'ألعاب تعتمد على المعالج', a:16.15, b:18.1, kind:'sub' },
+  { s:'الخطوة 1', a:18.68, b:22.25, kind:'title', hl:['1'] },
+  { s:'الثانية والرابعة', a:20.0, b:23.9, kind:'sub' },
+  { s:'A2 + B2', a:22.82, b:25.45, kind:'title', hl:['A2','B2'] },
+  { s:'شيّك دليل لوحتك', a:24.47, b:25.5, kind:'sub' },
+  { s:'الخطوة 2', a:26.07, b:29.05, kind:'title', hl:['2'] },
+  { s:'4 شرائح؟ بس للحجم', a:27.1, b:29.1, kind:'sub' },
+  { s:'حسب AMD', a:29.64, b:32.0, kind:'title', hl:['AMD'] },
+  { s:'Ryzen 9000 رسمياً', a:30.84, b:32.1, kind:'sub', hl:['Ryzen','9000'] },
+  { s:'DDR5-5600 مع شريحتين', a:32.6, b:35.0, kind:'title', hl:['DDR5-5600'] },
+  { s:'3600 مع 4 شرائح', a:35.62, b:37.1, kind:'title' },
+  { s:'شريحتين في A2 + B2', a:37.68, b:42.4, kind:'title', hl:['A2','B2'] },
+  { s:'لا وحدة ولا 4', a:40.15, b:42.4, kind:'sub' },
+  { s:'وش رامك عندك؟', a:43.2, b:46.35, kind:'title', hl:['رامك'] },
+  { s:'اكتبها بالتعليقات', a:45.64, b:48.3, kind:'sub' },
+  { s:'تابع تيربو', a:46.96, b:48.4, kind:'title', hl:['تيربو'] },
 ];
-// Sound beats that are NOT transitions/titles (the engine adds those itself). sfx: tick|pop|chime|soft_hit|crack|whoosh|whip|riser
-window.EVENTS = [ { t:8.0, sfx:'soft_hit', db:-17 } ];
-// Scenes. Each: a,b (seconds; b of one = a of next), out: transition into the next shot ('flood'|'wipe'|'whip'|'none'),
-// orbs: [[x,y,r,'blue'|'cyan'|'violet'],...] light behind the glass, draw(c,t,lt,d): content in world units (centre 0,0),
-// cam(lt,d): {x,y,z,roll} — always moving. floodAt:[x,y] screen point the flood grows from.
+// Sound beats that are NOT transitions/titles (the engine adds those itself).
+window.EVENTS = [
+  { t:1.62, sfx:'pop', db:-21, pitch:0.95 },       // the 32GB stick slides right
+  { t:2.45, sfx:'pop', db:-21, pitch:1.1 },        // two 16GB sticks arrive
+  { t:6.66, sfx:'tick', db:-20 },                  // channel A lights
+  { t:6.92, sfx:'tick', db:-20, pitch:1.08 },      // channel B lights
+  { t:8.25, sfx:'tick', db:-20, pitch:0.95 },      // one stick drops into A
+  { t:9.3, sfx:'pop', db:-20, pitch:0.8 },         // channel B goes dark
+  { t:10.85, sfx:'soft_hit', db:-16 },             // KEY reveal: half the bandwidth
+  { t:12.3, sfx:'tick', db:-20 },                  // second stick drops into B
+  { t:14.45, sfx:'chime', db:-20 },                // both channels on, gauge full
+  { t:16.2, sfx:'whoosh', db:-23, pitch:1.25 },    // crane up to the CPU
+  { t:18.72, sfx:'tick', db:-19 },                 // step 1
+  { t:20.82, sfx:'tick', db:-20, pitch:1.05 },     // slot 2 (A2)
+  { t:21.12, sfx:'tick', db:-20, pitch:1.12 },     // slot 4 (B2)
+  { t:22.9, sfx:'pop', db:-20 },                   // sticks click into A2 + B2
+  { t:24.5, sfx:'pop', db:-22, pitch:0.9 },        // manual
+  { t:26.1, sfx:'tick', db:-19 },                  // step 2
+  { t:27.25, sfx:'tick', db:-20, pitch:1.05 },     // 3rd stick
+  { t:27.6, sfx:'tick', db:-20, pitch:1.12 },      // 4th stick
+  { t:28.9, sfx:'whoosh', db:-23, pitch:1.3 },     // capacity fills
+  { t:32.7, sfx:'whoosh', db:-22, pitch:1.15 },    // 5600 bar rises
+  { t:35.66, sfx:'crack', db:-17 },                // drop to 3600 with four sticks
+  { t:38.45, sfx:'chime', db:-19 },                // recap check
+  { t:40.2, sfx:'pop', db:-21, pitch:0.85 },       // one / four fade out
+  { t:45.7, sfx:'pop', db:-21, pitch:1.05 },       // comment bubble
+  { t:47.0, sfx:'tick', db:-20 },                  // turbine
+];
+// ---- clip parts (world units, drawn in code; product/company names as plain text only, no logos) ----
+function latin(c,s,x,y,size=34,col=ink(0.85),al='center'){c.save();c.font=`700 ${size}px Rx, Px, sans-serif`;c.direction='ltr';c.textAlign=al;c.textBaseline='middle';c.fillStyle=col;c.fillText(s,x,y);c.restore();}
+const bz=(p,u)=>{const m=1-u;return [0,1].map(j=>m*m*m*p[0][j]+3*m*m*u*p[1][j]+3*m*u*u*p[2][j]+u*u*u*p[3][j]);};
+function bzLen(p){let L=0,q=bz(p,0);for(let i=1;i<=24;i++){const r=bz(p,i/24);L+=Math.hypot(r[0]-q[0],r[1]-q[1]);q=r;}return L;}
+function bzPath(c,p){c.moveTo(p[0][0],p[0][1]);c.bezierCurveTo(p[1][0],p[1][1],p[2][0],p[2][1],p[3][0],p[3][1]);}
+// memory channel: frosted tube CPU → slot. on 0..1 lights it from the CPU end (blue) with data flowing; going back to 0 retracts it.
+function lane(c,p,on,t){const L=bzLen(p);c.save();c.lineCap='round';c.lineJoin='round';
+  c.save();c.shadowColor='rgba(40,52,150,0.16)';c.shadowBlur=22*SC;c.shadowOffsetY=8*SC;c.beginPath();bzPath(c,p);c.strokeStyle='rgba(255,255,255,0.8)';c.lineWidth=54;c.stroke();c.restore();
+  c.beginPath();bzPath(c,p);c.strokeStyle='rgba(176,182,212,0.95)';c.lineWidth=16;c.stroke();
+  if(on>0.01){c.save();c.setLineDash([L*cl(on),L+20]);c.beginPath();bzPath(c,p);c.strokeStyle=C.blue;c.shadowColor=rgba(C.blue,0.7);c.shadowBlur=18*SC;c.lineWidth=16;c.stroke();c.restore();
+    if(on>0.97){c.save();c.setLineDash([12,34]);c.lineDashOffset=-t*200;c.beginPath();bzPath(c,p);c.strokeStyle='rgba(255,255,255,0.95)';c.lineWidth=7;c.stroke();c.restore();}}
+  c.restore();}
+// channel socket pad with its name under it
+function chanPad(c,x,y,letter,o={}){const w=200,h=270;c.save();c.translate(x,y);
+  glass(c,c=>c.roundRect(-w/2,-h/2,w,h,36),{box:[-w/2,-h/2,w,h],tint:'rgba(255,255,255,0.42)',sheen:o.sheen});
+  c.fillStyle=o.lit?rgba(C.blue,0.85):ink(0.7);rr(c,-24,-h/2+26,48,h-52,12);c.fill();
+  c.fillStyle='rgba(255,255,255,0.4)';rr(c,-4,-h/2+40,8,h-80,4);c.fill();
+  chip(c,0,h/2+56,'قناة '+letter,{size:44,a:o.dead?0.55:1,col:o.dead?ink(0.5):ink(0.9)});
+  c.restore();}
+// RAM stick that drops in from above (k 0..1)
+function dropStick(c,x,y,s,k,o={}){if(k<=0.01)return;c.save();c.globalAlpha*=cl(k*2.5);ramStick(c,x,y-(1-oC(k))*(o.from||360),s,{label:o.label||' ',sheen:o.sheen});c.restore();}
+// horizontal bandwidth / capacity gauge, fills from the right (RTL). m: 0 = ember (penalty) … 1 = blue
+function gauge(c,x,y,w,v,o={}){const a=o.a??1;if(a<=0.01)return;const h=86,m=o.m??1;c.save();c.globalAlpha*=a;
+  glass(c,c=>c.roundRect(x-w/2,y-h/2,w,h,h/2),{box:[x-w/2,y-h/2,w,h],tint:'rgba(255,255,255,0.5)'});
+  const iw=w-28,fw=iw*cl(v);if(fw>8){c.save();const x1=x+iw/2,x0=x1-fw,g=c.createLinearGradient(x0,0,x1,0);
+    const ca=mixC(C.ember,C.blue,m),cb=mixC(mixC(C.ember,'#FFB089',0.45),C.cyan,m);g.addColorStop(0,ca);g.addColorStop(1,cb);
+    c.shadowColor=rgba(ca,0.7);c.shadowBlur=20*SC;c.fillStyle=g;rr(c,x0,y-h/2+14,fw,h-28,(h-28)/2);c.fill();c.restore();}
+  if(o.mid){c.save();c.strokeStyle=ink(0.28);c.lineWidth=3;c.setLineDash([8,8]);c.beginPath();c.moveTo(x,y-h/2+8);c.lineTo(x,y+h/2-8);c.stroke();c.restore();}
+  if(o.label){c.save();c.font='600 40px Px, Rx, sans-serif';const tw=c.measureText(o.label).width+40*1.2;c.restore();chip(c,x+w/2+16+tw/2,y,o.label,{size:40});}
+  c.restore();}
+// CPU with a soft blue halo (not ember: ember is reserved for the bandwidth penalty)
+function cpuHalo(c,x,y,s,k,t){if(k<=0.01)return;c.save();c.translate(x,y);c.scale(s,s);c.globalAlpha*=k;
+  c.strokeStyle=C.blue;c.lineWidth=6;c.shadowColor=C.blue;c.shadowBlur=30*SC;const p=1+0.04*Math.sin(t*6);rr(c,-138*p,-138*p,276*p,276*p,40);c.stroke();c.restore();}
+// the three-part channel diagram used by shots 2–4: CPU on top, two channels, two pads, optional sticks + gauge
+function chanScene(c,t,o){const Y=o.padY??70,X=190;
+  const pA=[[40,-255],[60,-130],[X,-170],[X,Y-135]],pB=[[-40,-255],[-60,-130],[-X,-170],[-X,Y-135]];
+  lane(c,pA,o.onA||0,t);lane(c,pB,o.onB||0,t);
+  chanPad(c,X,Y,'A',{lit:(o.onA||0)>0.97,sheen:o.sheenPads});chanPad(c,-X,Y,'B',{lit:(o.onB||0)>0.97,dead:o.deadB});
+  snap(c);
+  cpuHalo(c,0,-335,0.72,o.halo||0,t);
+  cpuChip(c,0,-335,0.72,{sheen:o.sheenCpu});
+  dropStick(c,X,Y,0.52,o.stA||0);dropStick(c,-X,Y,0.52,o.stB||0);}
+// motherboard (top view): CPU at the right, slots A1 A2 B1 B2 going left away from it
+const SX=[95,-45,-185,-325],SN=['A1','A2','B1','B2'];
+function board(c,x,y,s,o={}){c.save();c.translate(x,y);c.scale(s,s);const w=820,h=600,g=o.glow||[],st=o.sticks||[];
+  glass(c,c=>c.roundRect(-w/2,-h/2,w,h,44),{box:[-w/2,-h/2,w,h],tint:'rgba(255,255,255,0.40)',sheen:o.sheen});
+  c.strokeStyle='rgba(255,255,255,0.6)';c.lineWidth=4;c.lineCap='round';
+  [-250,-232,232,250].forEach(yy=>{c.beginPath();c.moveTo(170,yy);c.lineTo(-370,yy);c.stroke();});
+  c.fillStyle='rgba(255,255,255,0.7)';[[-370,-250],[-370,-232],[-370,232],[-370,250]].forEach(([a,b])=>{c.beginPath();c.arc(a,b,7,0,TAU);c.fill();});
+  SX.forEach((sx,i)=>{const gi=g[i]||0;
+    if(gi>0.01){c.save();c.globalAlpha*=gi;c.fillStyle=rgba(C.blue,0.16);rr(c,sx-58,-212,116,404,30);c.fill();c.strokeStyle=C.blue;c.lineWidth=5;c.shadowColor=C.blue;c.shadowBlur=22*SC;rr(c,sx-46,-200,92,380,22);c.stroke();c.restore();}
+    c.fillStyle=ink(0.78);rr(c,sx-17,-180,34,340,10);c.fill();c.fillStyle='rgba(255,255,255,0.35)';rr(c,sx-4,-166,8,312,4);c.fill();
+    c.fillStyle=gi>0.5?C.blue:ink(0.5);rr(c,sx-21,-202,42,18,6);c.fill();rr(c,sx-21,164,42,18,6);c.fill();
+    latin(c,SN[i],sx,236,44,gi>0.5?C.hl:ink(0.62));});
+  snap(c);
+  cpuChip(c,262,-20,0.72,{label:'CPU'});
+  SX.forEach((sx,i)=>dropStick(c,sx,-10,0.76,st[i]||0,{from:420}));
+  if(o.fade>0.01){c.save();c.globalAlpha*=o.fade;c.fillStyle='rgba(236,239,252,0.62)';rr(c,-w/2,-h/2,w,h,44);c.fill();c.restore();}
+  c.restore();}
+// owner's manual (glass booklet)
+function manual(c,x,y,s,k){if(k<=0.01)return;c.save();c.translate(x,y+(1-oC(k))*60);c.rotate(lerp(0.3,0.1,oC(k)));c.scale(s,s);c.globalAlpha*=cl(k*2.2);
+  glass(c,c=>c.roundRect(-95,-125,190,250,20),{box:[-95,-125,190,250],tint:'rgba(255,255,255,0.66)',shadow:0.2});
+  c.fillStyle=C.blue;c.beginPath();c.moveTo(38,-125);c.lineTo(66,-125);c.lineTo(66,-50);c.lineTo(52,-64);c.lineTo(38,-50);c.closePath();c.fill();
+  c.fillStyle=ink(0.28);[0,1,2,3,4].forEach(i=>{rr(c,-64,-60+i*34,i===0?96:128-(i%2)*40,13,6);c.fill();});
+  c.fillStyle=ink(0.7);rr(c,-64,-98,70,18,8);c.fill();c.restore();}
+// ink cross for "not this one" (kept grey on purpose: ember is reserved)
+function crossOut(c,x,y,r,k){if(k<=0.01)return;c.save();c.translate(x,y);c.globalAlpha*=cl(k*2);const z=lerp(0.6,1,oC(k));c.scale(z,z);
+  glass(c,c=>c.arc(0,0,r,0,TAU),{box:[-r,-r,2*r,2*r],tint:'rgba(120,128,165,0.85)',shadow:0.16});
+  c.strokeStyle='#FFFFFF';c.lineWidth=r*0.18;c.lineCap='round';c.beginPath();c.moveTo(-r*0.35,-r*0.35);c.lineTo(r*0.35,r*0.35);c.moveTo(r*0.35,-r*0.35);c.lineTo(-r*0.35,r*0.35);c.stroke();c.restore();}
+// comment bubble with typing dots (tail at the bottom right)
+function bubblePath(c,w,h,r){const x=-w/2,y=-h/2;c.moveTo(x+r,y);c.lineTo(x+w-r,y);c.arcTo(x+w,y,x+w,y+r,r);c.lineTo(x+w,y+h-r);c.arcTo(x+w,y+h,x+w-r,y+h,r);
+  c.lineTo(x+w*0.82,y+h);c.lineTo(x+w*0.9,y+h+64);c.lineTo(x+w*0.62,y+h);c.lineTo(x+r,y+h);c.arcTo(x,y+h,x,y+h-r,r);c.lineTo(x,y+r);c.arcTo(x,y,x+r,y,r);c.closePath();}
+function bubble(c,x,y,k,t){if(k<=0.01)return;const w=380,h=200;c.save();c.translate(x,y);const z=lerp(0.7,1,oC(k));c.scale(z,z);c.globalAlpha*=cl(k*2);
+  glass(c,c=>bubblePath(c,w,h,60),{box:[-w/2,-h/2,w,h+64],tint:'rgba(255,255,255,0.62)',shadow:0.2});
+  [-1,0,1].forEach(i=>{const b=Math.max(0,Math.sin(t*7-i*0.9));c.fillStyle=i===0?C.blue:ink(0.6);c.beginPath();c.arc(i*-74,-b*16,20,0,TAU);c.fill();});c.restore();}
+// Scenes
 const SHOTS = [
-  { a:0, b:7.8, out:'flood', floodAt:[540,1000],
-    orbs:[[220,560,210,'blue'],[880,980,170,'cyan'],[300,1420,240,'blue'],[860,1640,140,'violet']],
-    cam:(lt,d)=>({x:lerp(60,0,oC(lt/1.4)),y:0,z:lerp(1.18,1.0,oQ(lt/1.6))+0.03*ioS(lt/d),roll:lerp(-0.05,0.02,ioS(lt/d))}),
-    draw:(c,t,lt,d)=>{ pcCase(c,0,40,1.15,{sheen:sheenAt(lt,0.3,1.6)}); priceTag(c,250,-330,'الأغلى',{a:oC((lt-0.6)/0.5)}); } },
-  { a:7.8, b:B.ENDCARD, out:'wipe',
-    orbs:[[160,520,180,'cyan'],[900,760,230,'blue'],[220,1560,200,'violet'],[930,1500,150,'blue']],
-    cam:(lt,d)=>({x:0,y:lerp(30,-10,ioS(lt/d)),z:lerp(0.96,1.08,ioS(lt/d)),roll:0.03*Math.sin(lt*0.6)}),
-    draw:(c,t,lt,d)=>{ gpuCard(c,0,-140,1.25,{spin:t*4}); cpuChip(c,-170,300,0.9,{glow:0.5+0.5*Math.sin(t*5)}); ramStick(c,190,300,0.9,{label:'DDR5'}); } },
+  // 1 · hook: one 32GB stick, then it slides right and two 16GB sticks arrive on the left
+  { a:0, b:3.6, out:'wipe',
+    orbs:[[300,820,190,'blue'],[830,1080,170,'cyan'],[860,600,110,'violet'],[250,1300,200,'violet'],[880,1480,150,'blue']],
+    cam:(lt,d)=>({x:lerp(30,-15,ioS(lt/d)),y:lerp(-30,10,ioS(lt/d)),z:lerp(1.18,1.0,oQ(lt/1.5))+0.04*ioS(lt/d),roll:lerp(-0.045,0.015,ioS(lt/d))}),
+    draw:(c,t,lt,d)=>{const k=ioC(P(t,[1.45,2.05])),k2=oC(P(t,[2.3,2.85]));
+      ramStick(c,lerp(0,240,k),20,lerp(1.25,1.08,k),{label:'32GB',sheen:sheenAt(lt,0.2,1.3)});
+      if(k2>0.01){c.save();c.globalAlpha*=cl(k2*2);
+        glass(c,c=>c.arc(lerp(40,30,k2),20,62,0,TAU),{box:[-32,-42,124,124],tint:'rgba(255,255,255,0.6)'});
+        label(c,'؟',lerp(40,30,k2),24,72,ink(0.85),'Rx');c.restore();}
+      dropStick(c,-125,20,1.08,k2,{label:'16GB',from:-500});dropStick(c,-290,20,1.08,oC(P(t,[2.42,2.97])),{label:'16GB',from:-500}); } },
+  // 2 · most gaming PCs: two memory channels (A and B light up on «قناتين»)
+  { a:3.6, b:8.08, out:'flood', floodAt:[745,990],
+    orbs:[[540,520,150,'violet'],[250,1000,190,'blue'],[840,1020,180,'cyan'],[540,1420,210,'blue']],
+    cam:(lt,d)=>({x:0,y:lerp(-90,10,ioS(lt/d)),z:lerp(0.97,1.07,ioS(lt/d)),roll:0.02*Math.sin(lt*0.7)}),
+    draw:(c,t,lt,d)=>{chanScene(c,t,{onA:oC(P(t,[6.6,7.15])),onB:oC(P(t,[6.85,7.4])),sheenCpu:sheenAt(lt,0.2,1.3),sheenPads:sheenAt(lt,1.0,2.0)});} },
+  // 3 · one stick = one channel working, half the bandwidth (ember: the penalty)
+  { a:8.08, b:12.17, out:'whip',
+    orbs:[[760,560,160,'blue'],[300,900,200,'violet'],[820,1180,150,'cyan'],[420,1380,190,'blue']],
+    cam:(lt,d)=>({x:lerp(-30,70,ioS(lt/d)),y:lerp(20,-10,ioS(lt/d)),z:lerp(1.03,1.13,ioS(lt/d)),roll:lerp(0.03,-0.01,ioS(lt/d))}),
+    draw:(c,t,lt,d)=>{const offB=1-oC(P(t,[9.05,9.75]));
+      chanScene(c,t,{onA:1,onB:offB,deadB:offB<0.5,stA:P(t,[8.12,8.55])});
+      gauge(c,-95,370,400,lerp(0,0.5,oC(P(t,[10.85,11.4]))),{a:oC(P(t,[8.7,9.2])),m:0,mid:true,label:'عرض النطاق'}); } },
+  // 4 · two sticks (2x16GB): both channels, full gauge; then crane up to the CPU for CPU-bound games
+  { a:12.17, b:18.68, out:'wipe',
+    orbs:[[260,560,170,'cyan'],[820,820,190,'blue'],[220,1240,180,'blue'],[860,1400,170,'violet']],
+    cam:(lt,d)=>{const up=ioS(P(lt,[3.95,6.2]));return {x:lerp(-60,25,ioS(lt/d)),y:lerp(15,-60,up),z:lerp(0.98,1.02,ioS(lt/d))+0.08*up,roll:lerp(-0.02,0.015,ioS(lt/d))};},
+    draw:(c,t,lt,d)=>{const on=oC(P(t,[14.4,14.95]));
+      chanScene(c,t,{onA:1,onB:on,stA:1,stB:P(t,[12.25,12.7]),halo:oC(P(t,[16.15,16.7]))});
+      gauge(c,-95,370,400,lerp(0.5,1,oC(P(t,[14.45,15.1]))),{m:on,mid:true,label:'عرض النطاق',a:1-oC(P(t,[16.0,16.6]))});
+      if(t>16.1){c.save();c.globalAlpha*=oC(P(t,[16.2,16.7]));monitor(c,-250,-345,0.3,{screenFn:(c,x,y,w,h)=>{c.fillStyle='rgba(255,255,255,0.55)';c.beginPath();c.moveTo(x,y+h);c.lineTo(x+w*0.3,y+h*0.45);c.lineTo(x+w*0.5,y+h*0.7);c.lineTo(x+w*0.72,y+h*0.35);c.lineTo(x+w,y+h);c.closePath();c.fill();c.fillStyle='#FFFFFF';c.beginPath();c.arc(x+w*0.8,y+h*0.25,h*0.1,0,TAU);c.fill();}});c.restore();} } },
+  // 5 · step 1: sticks in the 2nd and 4th slot from the CPU (A2 + B2), check your manual
+  { a:18.68, b:26.07, out:'flood', floodAt:[500,950],
+    orbs:[[200,640,170,'blue'],[880,760,160,'violet'],[540,1100,180,'cyan'],[240,1400,190,'violet'],[860,1380,150,'blue']],
+    cam:(lt,d)=>({x:lerp(40,-25,ioS(lt/d)),y:lerp(-50,15,ioS(lt/d)),z:lerp(0.96,1.06,ioS(lt/d)),roll:lerp(0.025,-0.01,ioS(lt/d))}),
+    draw:(c,t,lt,d)=>{const g2=oC(P(t,[20.8,21.2])),g4=oC(P(t,[21.1,21.5])),s=oC(P(t,[22.85,23.3]));
+      board(c,0,0,0.92,{glow:[0,g2,0,g4],sticks:[0,s,0,oC(P(t,[22.95,23.4]))],sheen:sheenAt(lt,0.1,1.2)});
+      if(t>24.3){snap(c);manual(c,285,195,0.62,P(t,[24.47,25.0]));} } },
+  // 6 · step 2: four sticks only if you need the capacity
+  { a:26.07, b:29.64, out:'whip',
+    orbs:[[820,600,170,'cyan'],[240,880,190,'blue'],[860,1240,180,'violet'],[300,1420,160,'cyan']],
+    cam:(lt,d)=>({x:lerp(-45,40,ioS(lt/d)),y:lerp(10,-15,ioS(lt/d)),z:lerp(1.02,1.08,ioS(lt/d)),roll:lerp(-0.03,0.02,ioS(lt/d))}),
+    draw:(c,t,lt,d)=>{const k3=P(t,[27.2,27.6]),k4=P(t,[27.5,27.9]);
+      board(c,0,-110,0.86,{glow:[oC(k3),1,oC(k4),1],sticks:[k3,1,k4,1]});
+      gauge(c,-70,255,440,oC(P(t,[28.85,29.5])),{a:oC(P(t,[28.4,28.9])),m:1,label:'الحجم'}); } },
+  // 7 · AMD official: Ryzen 9000, DDR5-5600 with two sticks, 3600 with four
+  { a:29.64, b:37.68, out:'wipe',
+    orbs:[[540,640,170,'violet'],[230,980,190,'blue'],[850,1000,170,'cyan'],[300,1420,170,'cyan'],[830,1440,190,'blue']],
+    cam:(lt,d)=>({x:lerp(20,-20,ioS(lt/d)),y:lerp(-40,25,ioS(lt/d)),z:lerp(0.99,1.06,ioS(lt/d)),roll:0.018*Math.sin(lt*0.55)}),
+    draw:(c,t,lt,d)=>{const mv=ioC(P(t,[32.25,32.9])),cy=lerp(-40,-345,mv),cs=lerp(1.35,0.6,mv);
+      c.save();c.translate(0,cy);c.scale(cs,cs);cpuChip(c,0,0,1,{label:' ',sheen:sheenAt(lt,0.15,1.3)});latin(c,'Ryzen',0,-17,36,'#FFFFFF');latin(c,'9000',0,25,32,'rgba(255,255,255,0.8)');c.restore();
+      const bA=oC(P(t,[32.6,33.0])),bB=oC(P(t,[34.6,35.0]));
+      if(bA>0.01){c.save();c.globalAlpha*=bA;bars(c,135,320,[{label:'',v:1}],P(t,[32.7,33.6]),{bw:150,h:430});chip(c,135,398,'شريحتين',{size:42});c.restore();
+        c.save();c.globalAlpha*=oC(P(t,[33.3,33.7]));latin(c,'5600',135,-150,52,C.hl);c.restore();}
+      if(bB>0.01){c.save();c.globalAlpha*=bB;bars(c,-135,320,[{label:'',v:0.643,acc:true}],P(t,[35.62,36.3]),{bw:150,h:430});chip(c,-135,398,'4 شرائح',{size:42});c.restore();
+        const dk=P(t,[35.62,36.2]);
+        if(dk>0.01){c.save();c.globalAlpha*=cl(dk*3);c.strokeStyle=ink(0.35);c.lineWidth=4;c.setLineDash([12,10]);c.beginPath();c.moveTo(60,-110);c.lineTo(lerp(60,-215,oC(dk)),-110);c.stroke();c.restore();
+          arrow(c,-262,-100,-262,38,P(t,[35.8,36.35]));
+          c.save();c.globalAlpha*=oC(P(t,[36.1,36.5]));latin(c,'3600',-135,10,52,C.ember);c.restore();}} } },
+  // 8 · recap: two sticks in A2 + B2; not one, not four (unless you need the capacity)
+  { a:37.68, b:43.38, out:'whip',
+    orbs:[[520,560,160,'blue'],[220,860,180,'cyan'],[860,940,170,'violet'],[300,1300,170,'blue'],[800,1320,170,'cyan']],
+    cam:(lt,d)=>({x:lerp(30,-20,ioS(lt/d)),y:lerp(30,-10,ioS(lt/d)),z:lerp(0.95,1.03,ioS(lt/d)),roll:0.02*Math.sin(lt*0.6)}),
+    draw:(c,t,lt,d)=>{const f1=oC(P(t,[40.2,40.7])),f4=oC(P(t,[40.7,41.2]));
+      board(c,0,-160,0.78,{glow:[0,1,0,1],sticks:[0,1,0,1],sheen:sheenAt(lt,0.1,1.1)});
+      snap(c);check(c,300,-375,60,true,P(t,[38.35,38.8]));
+      const sm=oC(P(t,[39.6,40.1]));
+      if(sm>0.01){c.save();c.globalAlpha*=sm;board(c,190,262,0.42,{sticks:[0,1,0,0],fade:f1});board(c,-190,262,0.42,{sticks:[1,1,1,1],fade:f4});c.restore();
+        snap(c);crossOut(c,345,165,38,P(t,[40.2,40.7]));crossOut(c,-35,165,38,P(t,[40.7,41.2]));} } },
+  // 9 · CTA: your PC, comment, follow
+  { a:43.38, b:B.ENDCARD, out:'none',
+    orbs:[[280,600,170,'violet'],[820,900,190,'blue'],[250,1180,180,'cyan'],[800,1420,170,'blue']],
+    cam:(lt,d)=>({x:lerp(-20,20,ioS(lt/d)),y:lerp(-20,10,ioS(lt/d)),z:lerp(1.0,1.07,ioS(lt/d)),roll:lerp(0.02,-0.015,ioS(lt/d))}),
+    draw:(c,t,lt,d)=>{const sl=ioC(P(t,[45.3,45.95])),px=lerp(0,185,sl),s=lerp(0.95,0.82,sl);
+      pcCase(c,px,30,s,{spin:t*3,sheen:sheenAt(lt,0.1,1.2)});
+      c.save();c.translate(px,30);c.scale(s,s);
+      [[44.3,-150],[44.85,-100]].forEach(([at,x0],i)=>{const k=oC(P(t,[at,at+0.35]));c.fillStyle=mixC('#5A6390',C.blue,k);if(k>0.5){c.shadowColor=C.blue;c.shadowBlur=18*SC;}rr(c,x0,-240,24,170,6);c.fill();c.shadowBlur=0;});
+      c.restore();
+      snap(c);bubble(c,-185,-150,P(t,[45.64,46.1]),t);
+      const tk=oC(P(t,[46.96,47.5]));if(tk>0.01){c.save();c.globalAlpha*=tk;const z=lerp(0.6,1,tk);c.translate(-185,170);c.scale(z,z);
+        glass(c,c=>c.arc(0,0,118,0,TAU),{box:[-118,-118,236,236],tint:'rgba(255,255,255,0.55)'});turbine(c,0,0,88,t*2.4);c.restore();} } },
 ];
 // ╚══════════════════════════════ EDIT ▲ ══════════════════════════════╝
 

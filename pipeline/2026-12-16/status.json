@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "ssd-health-windows-check",
    "title": "SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات",
    "pillar": "مشكلة وحل",
@@ -31,7 +31,11 @@
      "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "SSD حقك كم باقي من عمره؟",
+    "words": 118,
+    "est_seconds": 53.6
+   },
    "factcheck": {
     "status": "pending",
     "previous_rejection": "الفكرة السابقة (bluetooth-handsfree-december-update-fix) رُفضت: الخلل في HFP-HF (اتصال الكمبيوتر بالجوال) والسماعات ما تأثرت. التقرير: clip1/factcheck-rejected-1.md"
@@ -171,7 +175,12 @@
    "at": "2026-12-15T20:54:24+03:00",
    "agent": "idea-researcher",
    "msg": "بديل clip1 (17:00) بعد رفض فكرة البلوتوث: 'SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات' (7.6، ط7 ت8 م8) من البنك #6 بدون بحث موسّع. فتحت Microsoft Support (مسار Disks & volumes وخصائص صحة القرص، NVMe بس) ومقال Tom's Hardware (Antigravity: 287GB في 3.5 ساعة و20% بلاغين منفصلين، انصلح 14-15/12). فحص التكرار من كابشنات Schedulin: فكرة منفذ الشاشة مكررة (4/12) والفريمات تتداخل مع مقاطع الحرارة. البنك 22 فكرة احتياط."
+  },
+  {
+   "at": "2026-12-15T20:55:36+03:00",
+   "agent": "script-writer",
+   "msg": "clip1 (بديل SSD health) مكتوب: هوك A، 118 كلمة، حوالي 54 ث"
   }
  ],
- "updated_at": "2026-12-15T20:54:24+03:00"
+ "updated_at": "2026-12-15T20:55:36+03:00"
 }

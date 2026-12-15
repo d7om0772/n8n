@@ -76,7 +76,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "gta6-pc-fake-downloads",
    "title": "شفت GTA 6 شغالة على PC؟ هذي نسخة مسرّبة، والتحميلات فيروسات",
    "pillar": "كسر خرافة / تحذير",
@@ -136,7 +136,18 @@
    },
    "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797314283/torbo/2026-12-15/clip2-gta6-pc-fake-leak.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "fc5269b4-0fa4-4cf8-a5b2-0f91241646d2",
+     "scheduledAt": "2026-12-15T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "1b154d9d-954d-406d-b2d2-8cab49ad865c",
+     "scheduledAt": "2026-12-15T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   },
   {
    "id": "clip3",
@@ -218,7 +229,12 @@
    "at": "2026-12-15T08:56:23+03:00",
    "agent": "producer",
    "msg": "clip2 (GTA 6 PC fake downloads): final.mp4 49.17s, Puck via gemini-2.5-flash-preview-tts (3 takes, kept take 1 with the fact-checked text unchanged), -13.4 LUFS, 8 shots glass light, check pass 0 violations. No GTA/Rockstar logos or game footage, names as plain text only. Pronunciation notes added to docs/pronunciation.md."
+  },
+  {
+   "at": "2026-12-15T12:27:52+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 qa passed r1; scheduled TikTok+IG 20:00"
   }
  ],
- "updated_at": "2026-12-15T08:58:05+03:00"
+ "updated_at": "2026-12-15T12:27:52+03:00"
 }

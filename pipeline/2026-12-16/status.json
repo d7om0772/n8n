@@ -1,12 +1,12 @@
 {
  "publish_date": "2026-12-16",
  "timezone": "Asia/Riyadh",
- "batch_state": "planning",
+ "batch_state": "checked",
  "clips": [
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "ssd-health-windows-check",
    "title": "SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات",
    "pillar": "مشكلة وحل",
@@ -37,8 +37,9 @@
     "est_seconds": 53.6
    },
    "factcheck": {
-    "status": "pending",
-    "previous_rejection": "الفكرة السابقة (bluetooth-handsfree-december-update-fix) رُفضت: الخلل في HFP-HF (اتصال الكمبيوتر بالجوال) والسماعات ما تأثرت. التقرير: clip1/factcheck-rejected-1.md"
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: Microsoft Support و Tom's Hardware"
    },
    "production": {
     "status": "pending"
@@ -180,7 +181,12 @@
    "at": "2026-12-15T20:55:36+03:00",
    "agent": "script-writer",
    "msg": "clip1 (بديل SSD health) مكتوب: هوك A، 118 كلمة، حوالي 54 ث"
+  },
+  {
+   "at": "2026-12-15T20:58:49+03:00",
+   "agent": "fact-checker",
+   "msg": "clip1 البديل (SSD health) معتمد بـ 3 تعديلات: سطر 2 'مو بالسنين' صار 'عمره يخلص بالكتابة عليه، كل خلية لها حد' (Microsoft Tech Community + SanDisk)، والنص على الشاشة 'الكتابة تستهلكه'، وأضفنا 'حوالي' قبل 3.5 ساعة (Tom's Hardware). المسار والخصائص الثلاث وNVMe بس والنسخة الاحتياطية من Microsoft Support، و'Drive health' من Windows Central. ما فيه موضوع خطر على سياسات تيك توك."
   }
  ],
- "updated_at": "2026-12-15T20:55:36+03:00"
+ "updated_at": "2026-12-15T20:59:17+03:00"
 }

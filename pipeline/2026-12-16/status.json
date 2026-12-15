@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "bluetooth-handsfree-december-update-fix",
    "title": "سماعتك البلوتوث وقفت مكالماتها أو اختفى المايك بعد تحديث ويندوز؟ الحل تحديث 11 ديسمبر",
    "pillar": "مشكلة وحل",
@@ -38,7 +38,8 @@
     "est_seconds": 43.2
    },
    "factcheck": {
-    "status": "pending"
+    "status": "rejected",
+    "reason": "فكرة المقطع (مكالمات سماعة البلوتوث ومايكها) تناقض مايكروسوفت: الخلل في دور HFP-HF (اتصال الكمبيوتر بالجوال مثل Phone Link)، والصفحات الرسمية تقول speakers and headphones are not impacted. التصحيح يحتاج سكربت جديد."
    },
    "production": {
     "status": "pending"
@@ -55,7 +56,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "legacy-bios-uefi-check",
    "title": "ويندوز 11 الجاي ما بيشتغل على Legacy BIOS: شيّك جهازك في 10 ثواني",
    "pillar": "أخبار مشروحة",
@@ -87,7 +88,9 @@
     "est_seconds": 48.2
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: Microsoft Support و Windows Insider Blog"
    },
    "production": {
     "status": "pending"
@@ -104,7 +107,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "rtx5070-vs-rx9070-ray-tracing-2026",
    "title": "RTX 5070 ولا RX 9070؟ حجة AMD ضعيف بالراي تريسنق صارت قديمة",
    "pillar": "قرار شراء",
@@ -136,7 +139,9 @@
     "est_seconds": 52.7
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: PCGH و 3DCenter (عبر VideoCardz)، و NVIDIA و AMD"
    },
    "production": {
     "status": "pending"
@@ -161,7 +166,12 @@
    "at": "2026-12-15T20:45:12+03:00",
    "agent": "script-writer",
    "msg": "كتبت سكربت وvoice لـ clip1 (95 كلمة) و clip2 (106) و clip3 (116)"
+  },
+  {
+   "at": "2026-12-15T20:49:39+03:00",
+   "agent": "fact-checker",
+   "msg": "clip1 مرفوض: مايكروسوفت تقول الخلل في مكالمات الجوال عبر Phone Link (HFP-HF) والسماعات ما تتأثر، والفكرة مبنية على السماعة. clip2 معتمد (تعديل واحد: msinfo32 كامل في سطر الحفظ). clip3 معتمد (تعديلين: سبب التغير يشمل تغيّر قائمة الألعاب، وpath tracing منسوب للمراجعات). 3DCenter رجّع 403 والأرقام من VideoCardz وNoobFeed وClub386."
   }
  ],
- "updated_at": "2026-12-15T20:45:12+03:00"
+ "updated_at": "2026-12-15T20:49:39+03:00"
 }

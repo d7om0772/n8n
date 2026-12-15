@@ -147,6 +147,12 @@
      "scheduledAt": "2026-12-15T20:00:00+03:00",
      "status": "scheduled"
     }
+   },
+   "policy_violation": {
+    "platform": "tiktok",
+    "at": "2026-12-15T20:00:00+03:00",
+    "restriction_until": "2026-12-18T20:00:00+03:00",
+    "note": "TikTok flagged the video; posting restricted 3 days"
    }
   },
   {
@@ -273,7 +279,12 @@
    "at": "2026-12-15T12:56:06+03:00",
    "agent": "qa-publisher",
    "msg": "clip3 qa passed r1; scheduled TikTok+IG 23:00 Riyadh"
+  },
+  {
+   "at": "2026-12-15T20:33:12+03:00",
+   "agent": "manager",
+   "msg": "تيك توك سجّل مخالفة على clip2 (GTA 6 نسخة مسرّبة) الساعة 20:00 وقيّد النشر على .torbo لين 2026-12-18 20:00. صار فيه account_holds لتيك توك، ومواضيع القرصنة والتسريبات انمنعت في brand.md."
   }
  ],
- "updated_at": "2026-12-15T12:56:40+03:00"
+ "updated_at": "2026-12-15T20:33:12+03:00"
 }

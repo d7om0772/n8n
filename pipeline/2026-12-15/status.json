@@ -234,7 +234,12 @@
    "at": "2026-12-15T12:27:52+03:00",
    "agent": "qa-publisher",
    "msg": "clip2 qa passed r1; scheduled TikTok+IG 20:00"
+  },
+  {
+   "at": "2026-12-15T12:32:21+03:00",
+   "agent": "orchestrator",
+   "msg": "night (session 01HkQMRR): clip1+clip2 scheduled; clip3 producer stopped mid-way (voice done, scene not built) at owner/parent request, handed to new runner session"
   }
  ],
- "updated_at": "2026-12-15T12:27:52+03:00"
+ "updated_at": "2026-12-15T12:32:21+03:00"
 }

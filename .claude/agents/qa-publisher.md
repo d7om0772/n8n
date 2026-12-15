@@ -98,7 +98,9 @@ disallowedTools: Skill, Agent, NotebookEdit
      - `disclose_*` false (مو محتوى مدفوع).
    - Instagram: `placement: "reels"`، و`share_to_feed: true`، و`is_ai_generated: true`.
    - إذا الـ schema فيه حقل إلزامي جديد، عبّه بالقيمة الآمنة واكتبه في التقرير.
-6. **إنشاء المنشور:** `mcp__schedulin__create_post` لكل منصة. أرسل الحقول الأساسية: `socialAccountId`، و`caption` (من الملف)، و`media:[{"url": media_url, "thumbnail_timestamp_ms": 1200}]`، و`platformConfiguration`. وبعدها حسب الوضع:
+5.5 **إيقاف حساب معيّن:** اقرأ `publishing.account_holds` في `config/settings.json`. إذا حساب منصة عليه إيقاف و`until` بعد وقت المقطع، **لا تجدول عليه** (الحماية بترفض أصلاً). جدول على المنصة الثانية عادي، وسجّل المنصة الموقوفة في `posts` كذا: `{"status":"held","until":"...","reason":"..."}`.
+   - **كمان:** إذا المقطع موضوعه من "مواضيع خطرة على سياسات تيك توك" في docs/brand.md، أو فيه رسمة أو كلمة طُعم (زر تحميل لشي غير رسمي، فيروس، سرقة حساب)، القرار `failed` ولا ينشر على أي منصة، وسجّل السبب.
+6. **إنشاء المنشور:** `mcp__schedulin__create_post` لكل منصة غير موقوفة. أرسل الحقول الأساسية: `socialAccountId`، و`caption` (من الملف)، و`media:[{"url": media_url, "thumbnail_timestamp_ms": 1200}]`، و`platformConfiguration`. وبعدها حسب الوضع:
    - `MODE=schedule`: `action:"schedule"`، و`scheduledAt:"DATE" + "T" + slot + ":00+03:00"` (مثال `2026-12-14T17:00:00+03:00`).
    - `MODE=draft`: `action:"draft"` بدون scheduledAt.
    - `publish_guard` يرفض أي مخالفة (حساب ثاني، وقت غلط، مقطع مو معتمد، الحد اليومي، PAUSE). إذا رفض، **لا تحاول تلتف عليه**. سجّل السبب كما هو ووقف.

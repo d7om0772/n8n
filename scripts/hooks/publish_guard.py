@@ -4,7 +4,8 @@
   * only the two TORBO accounts (settings.allowed_account_ids) – never karaza.966 or any other connected account
   * no publish_post, no delete_post, no update_post (nothing published can be changed or removed by the team)
   * create_post only with action "schedule" or "draft" (never "now"/"queue")
-  * "schedule" only if: no PAUSE file in the project root, auto_publish is on, the time is one of the publish slots
+  * "schedule" only if: no PAUSE file in the project root, auto_publish is on, the account is not on hold
+    (settings.publishing.account_holds, e.g. a TikTok posting restriction), the time is one of the publish slots
     (17:00/20:00/23:00 Riyadh) in the future, that account has fewer than the hard cap (3) for that Riyadh date, the slot
     is not taken yet, the AI-generated label is on, and every media URL belongs to a clip that the fact-checker
     approved AND QA passed (pipeline/<date>/status.json, same publish date)
@@ -64,6 +65,7 @@ def main():
         deny("PAUSE file exists in the project root – publishing is paused")
     if not S["publishing"].get("auto_publish", True):
         deny("settings.publishing.auto_publish is false")
+    hold = (S["publishing"].get("account_holds") or {}).get(acc)
 
     raw = ti.get("scheduledAt") or ""
     try:
@@ -78,6 +80,10 @@ def main():
     if local <= datetime.now(RIYADH) + timedelta(minutes=10):
         deny("scheduledAt must be at least 10 minutes in the future")
     date = local.strftime("%Y-%m-%d")
+    if isinstance(hold, dict) and hold.get("until"):
+        until = datetime.fromisoformat(hold["until"])
+        if local < until:
+            deny(f"account {acc} is on hold until {hold['until']} ({hold.get('reason', '')}): skip this platform, keep the others")
 
     pc = ti.get("platformConfiguration") or {}
     if S["publishing"].get("ai_generated_label") and pc.get("is_ai_generated") is not True:

@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-15",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -275,5 +275,5 @@
    "msg": "clip3 qa passed r1; scheduled TikTok+IG 23:00 Riyadh"
   }
  ],
- "updated_at": "2026-12-15T12:56:06+03:00"
+ "updated_at": "2026-12-15T12:56:40+03:00"
 }

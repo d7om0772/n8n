@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "ssd-health-windows-check",
    "title": "SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات",
    "pillar": "مشكلة وحل",
@@ -42,7 +42,20 @@
     "caption_source": "المصدر: Microsoft Support و Tom's Hardware"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 54.2,
+    "voice_s": 51.47,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "take_used": 2,
+    "pron_fixes": [
+     "ويندوز 11 -> ويندوز إحدعش",
+     "وانصلحت -> وانْصَلْحَت (بدون تشكيل انسمعت وانقفلت)"
+    ],
+    "subs": 20,
+    "loudness_lufs": -13.4,
+    "check": "pass"
    },
    "qa": {
     "status": "pending",
@@ -186,7 +199,12 @@
    "at": "2026-12-15T20:58:49+03:00",
    "agent": "fact-checker",
    "msg": "clip1 البديل (SSD health) معتمد بـ 3 تعديلات: سطر 2 'مو بالسنين' صار 'عمره يخلص بالكتابة عليه، كل خلية لها حد' (Microsoft Tech Community + SanDisk)، والنص على الشاشة 'الكتابة تستهلكه'، وأضفنا 'حوالي' قبل 3.5 ساعة (Tom's Hardware). المسار والخصائص الثلاث وNVMe بس والنسخة الاحتياطية من Microsoft Support، و'Drive health' من Windows Central. ما فيه موضوع خطر على سياسات تيك توك."
+  },
+  {
+   "at": "2026-12-16T03:10:29+03:00",
+   "agent": "producer",
+   "msg": "clip1 (SSD health) انتج: صوت Puck (gemini-3.8-flash-tts) 51.47 ث، 3 محاولات واعتمدنا الثانية: \"وانصلحت\" بدون تشكيل انسمعت \"وانقفلت\" فصارت \"وانْصَلْحَت\" (انسمعت \"وانصلخت\" قريبة)، والثالثة خرّبت SSD بالهوك فرجعنا للثانية. \"ويندوز 11\" صارت \"ويندوز إحدعش\". subs.txt + make_subs (20 جملة، ok). صلّحنا نهاية السطر 6 في align/lines.json يدوياً (34.18 -> 34.72، المطابقة ربطت وTemperature بحرف الواو). 10 لقطات (flood/wipe/whip بالتناوب)، check pass، final.mp4 54.2 ث 1080x1920 30fps، -13.4 LUFS."
   }
  ],
- "updated_at": "2026-12-15T20:59:17+03:00"
+ "updated_at": "2026-12-16T03:10:29+03:00"
 }

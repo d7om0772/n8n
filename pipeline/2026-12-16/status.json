@@ -80,7 +80,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "legacy-bios-uefi-check",
    "title": "ويندوز 11 الجاي ما بيشتغل على Legacy BIOS: شيّك جهازك في 10 ثواني",
    "pillar": "أخبار مشروحة",
@@ -132,13 +132,24 @@
     "check": "pass"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797381118/torbo/2026-12-16/clip2-windows11-uefi-only.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "status": "held",
+     "until": "2026-12-18T20:30:00+03:00",
+     "reason": "account_hold: تيك توك قيّد النشر على .torbo"
+    },
+    "instagram": {
+     "id": "e9133b38-4806-438f-b3d8-398efa3b9289",
+     "scheduledAt": "2026-12-16T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   },
   {
    "id": "clip3",
@@ -237,7 +248,12 @@
    "at": "2026-12-16T03:30:07+03:00",
    "agent": "producer",
    "msg": "clip2 produced: final.mp4 48.67s (voice 45.97s, Puck, gemini-3.8-flash-tts, attempt 2 of 2). voice.txt line 8: 'إعدادات البايوس' -> 'إعدادات BIOS' (heard 'البيس' in attempt 1). subs.txt 17 cues (Win+R without spaces so it doesn't wrap). 10 shots (flood/wipe/whip alternating), 15 title cards, page check pass, -13.2 LUFS."
+  },
+  {
+   "at": "2026-12-16T03:32:22+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 qa passed r1; IG scheduled 20:00 (e9133b38); TikTok held"
   }
  ],
- "updated_at": "2026-12-16T03:30:07+03:00"
+ "updated_at": "2026-12-16T03:32:22+03:00"
 }

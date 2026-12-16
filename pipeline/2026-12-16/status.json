@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-16",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -154,7 +154,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "rtx5070-vs-rx9070-ray-tracing-2026",
    "title": "RTX 5070 ولا RX 9070؟ حجة AMD ضعيف بالراي تريسنق صارت قديمة",
    "pillar": "قرار شراء",
@@ -202,13 +202,24 @@
     "pron_note": "والسعر متقارب انسمعت والسان (الترجمة تكتبها صح)"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797382841/torbo/2026-12-16/clip3-rtx5070-vs-rx9070.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "status": "held",
+     "until": "2026-12-18T20:30:00+03:00",
+     "reason": "تيك توك قيّد النشر على .torbo (account_hold)"
+    },
+    "instagram": {
+     "id": "0bcd0686-f978-4e11-969d-a866d4f84ee2",
+     "scheduledAt": "2026-12-16T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   }
  ],
  "log": [
@@ -266,7 +277,12 @@
    "at": "2026-12-16T03:58:00+03:00",
    "agent": "producer",
    "msg": "clip3 (RTX 5070 ولا RX 9070): صوت Puck على gemini-3.8-flash-tts، 3 محاولات بنفس النص واعتمدنا الثانية (الأولى ضاع فيها حرف الباء من تيربو وRX 9070 انسمعت 1970، والثالثة RTX 5070 انسمعت RX 5070). المشكلة الوحيدة في الثانية إن كلمة والسعر انسمعت والسان، والترجمة تكتبها صح. 1080p صارت ألف وثمانين بي في voice.txt. subs.txt فيه 17 ترجمة، وفحص الصفحة pass. final.mp4 مدته 58.27 ث وعلوّه -13.5 LUFS، بدون موسيقى ولا شعارات."
+  },
+  {
+   "at": "2026-12-16T04:00:54+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 qa passed r1; IG scheduled 23:00 (0bcd0686); TikTok held"
   }
  ],
- "updated_at": "2026-12-16T03:58:00+03:00"
+ "updated_at": "2026-12-16T04:01:19+03:00"
 }

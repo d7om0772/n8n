@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "fps-drops-thermal-throttling",
    "title": "الفريمات تنزل بعد دقايق لعب؟ جهازك يخفّض سرعته عشان الحرارة",
    "pillar": "مشكلة وحل",
@@ -29,7 +29,11 @@
      "بدون أرقام حرارة إلا من صفحة مواصفات رسمية، والتنظيف والجهاز طافي ومفصول"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "الفريمات زينة وبعد دقايق تطيح؟",
+    "words": 111,
+    "est_seconds": 50.5
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -48,7 +52,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "ram-prices-chips-vs-kits",
    "title": "أسعار شرائح الرام نزلت 5 أسابيع… ليش الطقم ما رخص؟",
    "pillar": "أخبار مشروحة",
@@ -73,7 +77,11 @@
      "4 أسعار بالكثير، وبدون أي صياغة استثمار أو اربح"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "طقم الرام أرخص من شرايحه؟",
+    "words": 114,
+    "est_seconds": 51.8
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -92,7 +100,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "8gb-vram-2026-verdict",
    "title": "8GB VRAM في 2026: تكفي ولا انتهت؟",
    "pillar": "قرار شراء",
@@ -115,7 +123,11 @@
      "بدون أسعار، أو سعرين رسميين من NVIDIA بس؛ وخبر RTX 3070 Ti بـ 8GB بصيغة حسب التقارير أو ينشال"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "كرتك 8GB؟ متوسط الفريمات يخدعك.",
+    "words": 109,
+    "est_seconds": 49.5
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -137,7 +149,12 @@
    "at": "2026-12-17T02:56:43+03:00",
    "agent": "idea-researcher",
    "msg": "دفعة اليوم (وردية المساء ما اشتغلت): 3 أفكار من البنك بأدلة محدّثة: clip1 الفريمات تنزل بسبب الحرارة 7.5، clip2 الشرائح نزلت والطقم لا (رام) 8.3، clip3 8GB VRAM 7.7. Schedulin وWebSearch اشتغلوا؛ Digital Citizen وDell 403 وVideoCardz 402. البنك 20 فكرة (أضفت Xbox Mode)."
+  },
+  {
+   "at": "2026-12-17T02:58:37+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت سكربت وvoice لـ clip1 و clip2 و clip3 (111 و114 و109 كلمة)"
   }
  ],
- "updated_at": "2026-12-17T02:56:43+03:00"
+ "updated_at": "2026-12-17T02:58:37+03:00"
 }

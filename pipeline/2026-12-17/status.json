@@ -1,0 +1,81 @@
+{
+ "publish_date": "2026-12-17",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "planning",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "idea",
+   "slug": null,
+   "title": null,
+   "pillar": null,
+   "idea": {},
+   "script": {},
+   "factcheck": {
+    "status": "pending"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {}
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "idea",
+   "slug": null,
+   "title": null,
+   "pillar": null,
+   "idea": {},
+   "script": {},
+   "factcheck": {
+    "status": "pending"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {}
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "idea",
+   "slug": null,
+   "title": null,
+   "pillar": null,
+   "idea": {},
+   "script": {},
+   "factcheck": {
+    "status": "pending"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {}
+  }
+ ],
+ "log": [],
+ "updated_at": "2026-12-17T02:50:07+03:00"
+}

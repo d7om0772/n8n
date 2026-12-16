@@ -154,7 +154,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "rtx5070-vs-rx9070-ray-tracing-2026",
    "title": "RTX 5070 ولا RX 9070؟ حجة AMD ضعيف بالراي تريسنق صارت قديمة",
    "pillar": "قرار شراء",
@@ -191,7 +191,15 @@
     "caption_source": "المصدر: PCGH و 3DCenter (عبر VideoCardz)، و NVIDIA و AMD"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 58.27,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 2,
+    "voice_s": 55.61,
+    "subs": true,
+    "pron_note": "والسعر متقارب انسمعت والسان (الترجمة تكتبها صح)"
    },
    "qa": {
     "status": "pending",
@@ -253,7 +261,12 @@
    "at": "2026-12-16T03:32:22+03:00",
    "agent": "qa-publisher",
    "msg": "clip2 qa passed r1; IG scheduled 20:00 (e9133b38); TikTok held"
+  },
+  {
+   "at": "2026-12-16T03:58:00+03:00",
+   "agent": "producer",
+   "msg": "clip3 (RTX 5070 ولا RX 9070): صوت Puck على gemini-3.8-flash-tts، 3 محاولات بنفس النص واعتمدنا الثانية (الأولى ضاع فيها حرف الباء من تيربو وRX 9070 انسمعت 1970، والثالثة RTX 5070 انسمعت RX 5070). المشكلة الوحيدة في الثانية إن كلمة والسعر انسمعت والسان، والترجمة تكتبها صح. 1080p صارت ألف وثمانين بي في voice.txt. subs.txt فيه 17 ترجمة، وفحص الصفحة pass. final.mp4 مدته 58.27 ث وعلوّه -13.5 LUFS، بدون موسيقى ولا شعارات."
   }
  ],
- "updated_at": "2026-12-16T03:32:22+03:00"
+ "updated_at": "2026-12-16T03:58:00+03:00"
 }

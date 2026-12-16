@@ -80,7 +80,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "legacy-bios-uefi-check",
    "title": "ويندوز 11 الجاي ما بيشتغل على Legacy BIOS: شيّك جهازك في 10 ثواني",
    "pillar": "أخبار مشروحة",
@@ -117,7 +117,19 @@
     "caption_source": "المصدر: Microsoft Support و Windows Insider Blog"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 48.67,
+    "voice_s": 45.97,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "pronunciation_fixes": [
+     "البايوس -> BIOS (line 8)"
+    ],
+    "subs": 17,
+    "loudness_lufs": -13.2,
+    "true_peak_db": -1.4,
+    "check": "pass"
    },
    "qa": {
     "status": "pending",
@@ -220,7 +232,12 @@
    "at": "2026-12-16T03:12:42+03:00",
    "agent": "qa-publisher",
    "msg": "clip1 qa passed r1; IG scheduled 17:00 id 2687a9a9; TikTok held"
+  },
+  {
+   "at": "2026-12-16T03:30:07+03:00",
+   "agent": "producer",
+   "msg": "clip2 produced: final.mp4 48.67s (voice 45.97s, Puck, gemini-3.8-flash-tts, attempt 2 of 2). voice.txt line 8: 'إعدادات البايوس' -> 'إعدادات BIOS' (heard 'البيس' in attempt 1). subs.txt 17 cues (Win+R without spaces so it doesn't wrap). 10 shots (flood/wipe/whip alternating), 15 title cards, page check pass, -13.2 LUFS."
   }
  ],
- "updated_at": "2026-12-16T03:12:42+03:00"
+ "updated_at": "2026-12-16T03:30:07+03:00"
 }

@@ -29,7 +29,7 @@ const srv = http.createServer((q, r) => { const p = path.join(root, decodeURICom
   } else if (mode === 'check') {
     const step = parseFloat(stepArg || '0.25');
     const res = await pg.evaluate(async (step) => {
-      const W = 1080, H = 1920, S = { top: 230, bottom: H - 380, left: 60, right: W - 130 };
+      const W = 1080, H = 1920, S = (typeof SAFE !== 'undefined') ? SAFE : { top: 230, bottom: H - 380, left: 60, right: W - 130 };
       const fonts = { Rx: document.fonts.check('700 80px Rx', 'تيربو'), Px: document.fonts.check('600 60px Px', 'تيربو') };
       const viol = []; let frames = 0;
       // pages from the subtitle template (window.SUBS defined) must have subtitles and no retired 'sub' cards
@@ -65,13 +65,23 @@ const srv = http.createServer((q, r) => { const p = path.join(root, decodeURICom
           if (S.front) S.front(c2, t, lt, d);
           const im = c2.getImageData(0, 0, cv2.width, cv2.height).data; let x0 = 1e9, x1 = -1;
           for (let y = 0; y < cv2.height; y++) for (let x = 0; x < cv2.width; x++) if (im[(y * cv2.width + x) * 4 + 3] > 90) { if (x < x0) x0 = x; if (x > x1) x1 = x; }
-          return { cam: cam.x || 0, dx: x1 < 0 ? null : ((x0 + x1 + 1) / 2) / SC - W / 2, L: x1 < 0 ? null : x0 / SC, R: x1 < 0 ? null : W - (x1 + 1) / SC }; };
+          let y0 = -1, y1 = -1; if (x1 >= 0) { for (let y = 0; y < cv2.height && y0 < 0; y++) for (let x = x0; x <= x1; x++) if (im[(y * cv2.width + x) * 4 + 3] > 90) { y0 = y; break; }
+            for (let y = cv2.height - 1; y >= 0 && y1 < 0; y--) for (let x = x0; x <= x1; x++) if (im[(y * cv2.width + x) * 4 + 3] > 90) { y1 = y; break; } }
+          return { cam: cam.x || 0, dx: x1 < 0 ? null : ((x0 + x1 + 1) / 2) / SC - W / 2, L: x1 < 0 ? null : x0 / SC, R: x1 < 0 ? null : W - (x1 + 1) / SC,
+                   x0: x1 < 0 ? null : x0 / SC, x1: x1 < 0 ? null : (x1 + 1) / SC, y0: y0 < 0 ? null : y0 / SC, y1: y1 < 0 ? null : (y1 + 1) / SC }; };
         SHOTS.forEach((S, i) => { const d = S.b - S.a; if (d < 0.8) return;
           const ts = [0.45, 0.6, 0.75, 0.9].map(f => S.a + Math.min(d * f, Math.max(d * 0.45, d - 0.35)));
           const ms = ts.map(t => measure(S, t)), dxs = ms.map(m => m.dx).filter(v => v !== null).sort((p, q) => p - q);
           const med = dxs.length ? dxs[Math.floor(dxs.length / 2)] : 0, camMax = Math.max(...ms.map(m => Math.abs(m.cam)));
           const mid = ms[1]; centring.push({ shot: i + 1, a: +S.a.toFixed(2), dx: Math.round(med), cam_max: Math.round(camMax), left: Math.round(mid.L ?? 0), right: Math.round(mid.R ?? 0) });
           if (Math.abs(med) > CTOL) viol.push({ t: +ts[1].toFixed(2), text: `shot ${i + 1}`, zones: [`off_center: the shot's content is ${Math.abs(Math.round(med))}px to the ${med < 0 ? 'left' : 'right'} of the middle (empty space: left ${Math.round(mid.L)}px, right ${Math.round(mid.R)}px). Place it symmetric around x=0`] });
+          // danger zone (owner's tips 2026-12-17): the scene's content stays inside the safe zone, and above the subtitle band
+          const med2 = k => { const v = ms.map(m => m[k]).filter(v => v !== null).sort((p, q) => p - q); return v.length ? v[Math.floor(v.length / 2)] : null; };
+          const ex = { x0: med2('x0'), x1: med2('x1'), y0: med2('y0'), y1: med2('y1') }, ZT = 6, subTop = hasSubs && window.SUBS.length ? 1310 : S.bottom, bad = [];
+          if (ex.x0 !== null) { if (ex.x0 < S.left - ZT) bad.push(`left edge at x=${Math.round(ex.x0)} (min ${S.left})`); if (ex.x1 > S.right + ZT) bad.push(`right edge at x=${Math.round(ex.x1)} (max ${S.right})`);
+            if (ex.y0 < S.top - ZT) bad.push(`top edge at y=${Math.round(ex.y0)} (min ${S.top})`); if (ex.y1 > subTop + ZT) bad.push(`bottom edge at y=${Math.round(ex.y1)} (max ${subTop}${subTop < S.bottom ? ', the subtitle band starts below' : ''})`); }
+          centring[centring.length - 1].extent = Object.fromEntries(Object.entries(ex).map(([k, v]) => [k, v === null ? null : Math.round(v)]));
+          if (bad.length) viol.push({ t: +ts[1].toFixed(2), text: `shot ${i + 1}`, zones: [`danger_zone: the shot's content goes outside the safe zone: ${bad.join('; ')}. Shrink or move it inside x ${S.left}–${S.right}, y ${S.top}–${subTop}`] });
           if (typeof PAN_X === 'undefined' && camMax > CAMTOL) viol.push({ t: +ts[1].toFixed(2), text: `shot ${i + 1}`, zones: [`camera_off_center: cam.x reaches ${Math.round(camMax)}px after the intro (max ±${CAMTOL}). Keep the sideways pan small, e.g. x:lerp(10,-10,ioS(lt/d))`] }); });
         window.__boxes = keep;
       }
@@ -81,8 +91,8 @@ const srv = http.createServer((q, r) => { const p = path.join(root, decodeURICom
     res.page_errors = errors;
     res.pass = res.violations.length === 0 && res.fonts.Rx && res.fonts.Px && errors.length === 0;
     fs.writeFileSync(out, JSON.stringify(res, null, 1));
-    const offc = res.violations.filter(v => v.zones.some(z => /off_center/.test(z))).length;
-    console.log(JSON.stringify({ pass: res.pass, violations: res.violations.length, off_center: offc, fonts: res.fonts, errors: errors.length, total: res.total }));
+    const offc = res.violations.filter(v => v.zones.some(z => /off_center/.test(z))).length, dz = res.violations.filter(v => v.zones.some(z => /danger_zone/.test(z))).length;
+    console.log(JSON.stringify({ pass: res.pass, violations: res.violations.length, off_center: offc, danger_zone: dz, fonts: res.fonts, errors: errors.length, total: res.total }));
   }
   await browser.close(); srv.close();
 })().catch(e => { console.error('FAILED', e.message); process.exit(1); });

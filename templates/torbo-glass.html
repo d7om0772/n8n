@@ -22,7 +22,7 @@ canvas{height:100vh;aspect-ratio:9/16;display:block}
 // Beat times in seconds. Take them from lines.json (voice alignment). END = end of the last spoken line + 0.4 s.
 // No end card: the last shot runs to END and the clip stops there (the engine sets B.ENDCARD = B.END).
 const B = { END: 20.0 };
-// Overlay text cards (2–4 words). kind: 'title' (top, y≈380) | 'big' (centre number/word).
+// Overlay text cards (2–4 words). kind: 'title' (top, pill from y≈310: the written hook goes here) | 'big' (centre number/word).
 // 'sub' is retired: the bottom band now holds the subtitles (window.SUBS below), so a 'sub' card is not drawn and fails the page check.
 // hl: words drawn in brand blue; acc: words drawn in ember (the ONE key thing). Latin digits (RTX 5070, DDR5).
 const TEXT = [
@@ -57,7 +57,8 @@ const cv=document.getElementById('c');cv.width=W*SC;cv.height=H*SC;const ctx=cv.
 const mk=()=>{const c=document.createElement('canvas');c.width=cv.width;c.height=cv.height;return c;};
 // TORBO light palette: pale lavender-blue base, white frosted glass, navy ink, brand blue, ONE ember accent. No background orbs.
 const C={base1:'#EEF1FF',base2:'#DCD6FF',blue:'#3D5AFE',cyan:'#35D0F0',violet:'#7B61FF',ink:'#0F1A3D',hl:'#2F5BFF',ember:'#FF6A2B',dim:'#B9BED8'};
-const SAFE={top:230,bottom:H-380,left:110,right:W-130};
+// Safe zone (owner's tips 2026-12-17): x 146–934, y 300–1540. Outside it is the danger zone (TikTok UI): no text, no key part.
+const SAFE={top:300,bottom:H-380,left:146,right:W-146};
 // overlay text and subtitles sit on the exact middle of the frame (x=540), the same axis as the scene (world x=0).
 // Their width is symmetric around it, so they stay inside the safe zone on both sides (owner's rule 2026-12-17).
 const CX=W/2,HALF=Math.min(CX-SAFE.left,SAFE.right-CX);
@@ -203,7 +204,7 @@ function turbine(c,x,y,r,spin=0){c.save();c.translate(x,y);
   c.fillStyle='#2F5BFF';c.beginPath();c.arc(0,0,r*0.2,0,TAU);c.fill();c.fillStyle='#FFFFFF';c.beginPath();c.arc(0,0,r*0.09,0,TAU);c.fill();c.restore();}
 
 // ===== overlay text: glass pill, then words blur→sharp with a small rise (RTL), auto-fit inside the safe zone =====
-const KIND={title:{y:400,size:96},sub:{y:1470,size:64},big:{y:960,size:150}};
+const KIND={title:{y:415,size:96},sub:{y:1470,size:64},big:{y:960,size:150}}; // title = the written hook, right at the top edge of the safe zone
 const AR=/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/,LAT=/[A-Za-z0-9]/;
 // bidi-aware layout: Arabic base direction RTL, Latin/number runs (RTX 5070, Win + Ctrl) keep LTR order inside the run.
 function layout(ws,wd,sp,startRight){const typ=ws.map(w=>AR.test(w)?'ar':LAT.test(w)?'lat':'neu');const base=typ.includes('ar')?'ar':'lat';

@@ -7,7 +7,7 @@ Writes into <qa_dir>:
   auto.json        machine checks (resolution, fps, codecs, duration, loudness, A/V length match, silence at start)
   frames/*.jpg     one frame per second (+ first 3 s every 0.5 s for the hook)
   contact.jpg      all frames tiled (for the RTL / legibility / glass review)
-  safezones.jpg    the same frames with TikTok UI zones tinted red (top 12 %, bottom 20 %, right 12 %)
+  safezones.jpg    the same frames with the danger zones tinted red (top 300 px, bottom 380 px, left/right 146 px; settings.video.safe_zones_px)
   phone.jpg        5x3 tile at 360 px wide (phone legibility test from glass-motion-skill)
   textcheck.json   (with --page) overlay-text boxes checked against the safe zones on every 0.25 s
 Exit code 0 always; read auto.json["pass"] and the sheets.
@@ -101,6 +101,7 @@ def main():
         z = im.copy(); ov = Image.new("RGBA", z.size, (0, 0, 0, 0)); dz = ImageDraw.Draw(ov)
         dz.rectangle((0, 0, tw, sz["top"] * k), fill=(255, 0, 0, 70)); dz.rectangle((0, th - sz["bottom"] * k, tw, th), fill=(255, 0, 0, 70))
         dz.rectangle((tw - sz["right"] * k, 0, tw, th), fill=(255, 0, 0, 70))
+        if sz.get("left"): dz.rectangle((0, 0, sz["left"] * k, th), fill=(255, 0, 0, 70))
         z = Image.alpha_composite(z.convert("RGBA"), ov).convert("RGB"); zones.paste(z, ((i % cols) * tw, (i // cols) * th))
     sheet.save(os.path.join(a.qa_dir, "contact.jpg"), quality=82)
     zones.save(os.path.join(a.qa_dir, "safezones.jpg"), quality=82)

@@ -1,12 +1,12 @@
 {
  "publish_date": "2026-12-18",
  "timezone": "Asia/Riyadh",
- "batch_state": "planning",
+ "batch_state": "checked",
  "clips": [
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "sticky-keys-gaming",
    "title": "ضغطت Shift وسط اللعب وطلع لك مربع Sticky Keys؟ سكّره للأبد",
    "pillar": "مشكلة وحل",
@@ -29,7 +29,9 @@
     "est_seconds": 27.0
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: Microsoft Support و Windows Central"
    },
    "production": {
     "status": "pending"
@@ -46,7 +48,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "steam-refund-sale-rebuy",
    "title": "شريت لعبة قبل تخفيضات Steam بأيام؟ Valve تسمح لك ترجعها وتشتريها بالسعر الجديد",
    "pillar": "قرار شراء",
@@ -72,7 +74,9 @@
     "est_seconds": 27.0
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: Steam Refunds و Steamworks (Valve)"
    },
    "production": {
     "status": "pending"
@@ -89,7 +93,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "shader-compilation-asd",
    "title": "ليش اللعبة الجديدة تقول Compiling shaders وتنتظر دقايق؟",
    "pillar": "كيف يشتغل",
@@ -114,7 +118,9 @@
     "est_seconds": 30.9
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: Microsoft (Windows Experience Blog و DirectX Developer Blog)"
    },
    "production": {
     "status": "pending"
@@ -139,7 +145,12 @@
    "at": "2026-12-17T15:53:52+03:00",
    "agent": "script-writer",
    "msg": "كتبت 3 سكربتات: clip1 61 كلمة، clip2 61، clip3 70، كلها 27-31 ث بدون CTA"
+  },
+  {
+   "at": "2026-12-17T15:57:56+03:00",
+   "agent": "fact-checker",
+   "msg": "clip1 معتمد (0 تعديل). clip2 معتمد (1: رجوعها ← ترجيعها). clip3 معتمد (3: الظلال ← الخامات، ممكن يصير تقطيع، 10x في بعض الألعاب؛ 74 كلمة). المصادر في sources.md"
   }
  ],
- "updated_at": "2026-12-17T15:53:52+03:00"
+ "updated_at": "2026-12-17T15:58:20+03:00"
 }

@@ -7,10 +7,22 @@
    "id": "clip1",
    "slot": "17:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "sticky-keys-gaming",
+   "title": "ضغطت Shift وسط اللعب وطلع لك مربع Sticky Keys؟ سكّره للأبد",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.0,
+    "demand": 7,
+    "timing": 6,
+    "motion": 8,
+    "why": "مشكلة تطلع اللاعب من اللعبة (Shift 5 مرات) ولها حل دائم بمسار أزرار واحد، والمسارات هي أعلى حفظ عندنا (45 و39 و27). مايكروسوفت تختبر خيار يسكّت المربع في Insider (Build 26320.9876، 6/11) وغطّاه Windows Central و TechPowerUp و TechSpot و TweakTown و Windows Report.",
+    "facts_to_verify": [
+     "ضغط Shift 5 مرات يطلع مربع Sticky Keys في Windows 11 (Windows Insider release notes أو Corsair أو Windows Central)",
+     "Win + U يفتح Accessibility، والمسار Keyboard ثم Sticky keys ثم مفتاح Keyboard shortcut for Sticky keys بالحرف",
+     "زر No يسكّر المربع بس وما يطفي الاختصار",
+     "خيار لا تسألني مرة ثانية في نسخ Insider بس وبدون موعد (الأفضل ما ينذكر)"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -31,10 +43,25 @@
    "id": "clip2",
    "slot": "20:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "steam-refund-sale-rebuy",
+   "title": "شريت لعبة قبل تخفيضات Steam بأيام؟ Valve تسمح لك ترجعها وتشتريها بالسعر الجديد",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 8.3,
+    "demand": 8,
+    "timing": 9,
+    "motion": 8,
+    "why": "تخفيضات Steam الشتوية بدأت 17/12 وتستمر لين 4/1 (Steamworks)، ويوم النشر ثاني يوم. صفحة Steam Refunds الرسمية تقول الاسترجاع خلال أسبوعين وأقل من ساعتين لعب، حتى لو جهازك ما يشغّلها، وإن ترجيع لعبة شريتها قبل التخفيض وشراها بسعر التخفيض مو استغلال. معلومة ما يعرفها أغلب الناس وتنحفظ.",
+    "facts_to_verify": [
+     "within two weeks of purchase and with less than two hours of playtime (store.steampowered.com/steam_refunds) و14 days في FAQ الرسمية",
+     "جملة We do not consider it abuse to request a refund on a title that was purchased just before a sale and then immediately rebuying that title for the sale price بالحرف، مع إن شرط 14 يوم وساعتين لازم ينطبق",
+     "مثال Maybe your PC does not meet the hardware requirements من نفس الصفحة",
+     "مسار الطلب من help.steampowered.com (Purchases ثم اللعبة ثم الاسترجاع) بالأسماء الحالية",
+     "المبلغ يرجع within a week of approval للمحفظة أو نفس طريقة الدفع",
+     "مواعيد التخفيضات 17/12/2026 لين 4/1/2027 الساعة 10am Pacific (Steamworks)",
+     "سياسات تيك توك: بدون ببلاش أو ألعاب مجانية أو استغلال أو اربح، وبدون أسعار ألعاب أو شعار Steam"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -55,10 +82,24 @@
    "id": "clip3",
    "slot": "23:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "shader-compilation-asd",
+   "title": "ليش اللعبة الجديدة تقول Compiling shaders وتنتظر دقايق؟",
+   "pillar": "كيف يشتغل",
+   "idea": {
+    "score": 7.3,
+    "demand": 7,
+    "timing": 7,
+    "motion": 8,
+    "why": "كل لاعب شاف شاشة Compiling shaders وحسبها عطل. مايكروسوفت تشرح السبب (الـ shaders خاصة باللعبة والكرت والتعريف) وأعلنت 9/12 إن Advanced Shader Delivery يوصلها جاهزة مع التحميل: أول تشغيل أسرع لين 10 مرات، وثواني بدل دقايق. وتغطية PC Gamer و Tom s Hardware و PCWorld و TechSpot. كانت #6 في البنك (6.9) وتغيّرت زاويتها لشرح.",
+    "facts_to_verify": [
+     "تعريف مبسط للـ shader وجملة specific to the game, GPU, and driver (DirectX Blog 20/8/2025)",
+     "up to 10x faster on first launch مع Gears of War: E-Day و Forza Horizon 6 (Windows Experience Blog 9/12/2026)",
+     "a few seconds, compared to several minutes (DirectX Blog 21/10/2026)",
+     "متاح الحين من Microsoft Store و XBOX PC app، و Steam و Epic coming soon بدون موعد",
+     "الشروط Windows 11 24H2 أو أحدث والكروت المدعومة (للكابشن)",
+     "رقم Tom s Hardware 95% اختياري وبس إذا انفتحت الصفحة"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -76,6 +117,12 @@
    "posts": {}
   }
  ],
- "log": [],
- "updated_at": "2026-12-17T15:42:46+03:00"
+ "log": [
+  {
+   "at": "2026-12-17T15:52:19+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 Sticky Keys وسط اللعب (7.0)، clip2 استرجاع Steam وقت التخفيضات الشتوية (8.3)، clip3 ليش تنتظر Compiling shaders + Advanced Shader Delivery (7.3، من البنك #6). بدون Apify: Schedulin + WebSearch + صفحات رسمية (Steam و Steamworks و Microsoft). TechPowerUp و TechSpot رجّعوا 403. البنك 24 احتياط."
+  }
+ ],
+ "updated_at": "2026-12-17T15:52:19+03:00"
 }

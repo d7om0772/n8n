@@ -33,14 +33,16 @@ const TEXT = [
 window.EVENTS = [ { t:8.0, sfx:'soft_hit', db:-17 } ];
 // Scenes. Each: a,b (seconds; b of one = a of next), out: transition into the next shot ('flood'|'wipe'|'whip'|'none'),
 // draw(c,t,lt,d): content in world units (centre 0,0). No orbs: the background is the plain light gradient.
-// cam(lt,d): {x,y,z,roll} — always moving. floodAt:[x,y] screen point the flood grows from.
+// cam(lt,d): {x,y,z,roll} — always moving (zoom, y drift, roll); sideways x is clamped to ±PAN_X. floodAt:[x,y] screen point the flood grows from.
+// CENTRED (owner's rule 2026-12-17): every shot's composition is symmetric around x=0 – one main part at x=0, pairs at ±x,
+// labels centred on their part. `build_clip.py check` measures it (off_center fails above ±12 px).
 const SHOTS = [
   { a:0, b:7.8, out:'flood', floodAt:[540,1000],
-    cam:(lt,d)=>({x:lerp(60,0,oC(lt/1.4)),y:0,z:lerp(1.18,1.0,oQ(lt/1.6))+0.03*ioS(lt/d),roll:lerp(-0.05,0.02,ioS(lt/d))}),
-    draw:(c,t,lt,d)=>{ pcCase(c,0,40,1.15,{sheen:sheenAt(lt,0.3,1.6)}); priceTag(c,250,-330,'الأغلى',{a:oC((lt-0.6)/0.5)}); } },
+    cam:(lt,d)=>({x:lerp(12,0,oC(lt/1.4)),y:0,z:lerp(1.18,1.0,oQ(lt/1.6))+0.03*ioS(lt/d),roll:lerp(-0.05,0.02,ioS(lt/d))}),
+    draw:(c,t,lt,d)=>{ pcCase(c,0,60,1.1,{sheen:sheenAt(lt,0.3,1.6)}); priceTag(c,0,-350,'الأغلى',{a:oC((lt-0.6)/0.5)}); } },
   { a:7.8, b:B.ENDCARD, out:'wipe',
     cam:(lt,d)=>({x:0,y:lerp(30,-10,ioS(lt/d)),z:lerp(0.96,1.08,ioS(lt/d)),roll:0.03*Math.sin(lt*0.6)}),
-    draw:(c,t,lt,d)=>{ gpuCard(c,0,-140,1.25,{spin:t*4}); cpuChip(c,-170,300,0.9,{glow:0.5+0.5*Math.sin(t*5)}); ramStick(c,190,300,0.9,{label:'DDR5'}); } },
+    draw:(c,t,lt,d)=>{ gpuCard(c,0,-140,1.25,{spin:t*4}); cpuChip(c,-180,300,0.9,{glow:0.5+0.5*Math.sin(t*5)}); ramStick(c,180,300,0.9,{label:'DDR5'}); } },
 ];
 // ╚══════════════════════════════ EDIT ▲ ══════════════════════════════╝
 // ── SUBS (auto) ── on-screen subtitles, one sentence at a time, in the bottom band.
@@ -54,6 +56,11 @@ const mk=()=>{const c=document.createElement('canvas');c.width=cv.width;c.height
 // TORBO light palette: pale lavender-blue base, white frosted glass, navy ink, brand blue, ONE ember accent. No background orbs.
 const C={base1:'#EEF1FF',base2:'#DCD6FF',blue:'#3D5AFE',cyan:'#35D0F0',violet:'#7B61FF',ink:'#0F1A3D',hl:'#2F5BFF',ember:'#FF6A2B',dim:'#B9BED8'};
 const SAFE={top:230,bottom:H-380,left:110,right:W-130};
+// overlay text and subtitles sit on the exact middle of the frame (x=540), the same axis as the scene (world x=0).
+// Their width is symmetric around it, so they stay inside the safe zone on both sides (owner's rule 2026-12-17).
+const CX=W/2,HALF=Math.min(CX-SAFE.left,SAFE.right-CX);
+// the camera may drift sideways at most ±PAN_X px, so a shot never ends up visibly to one side (the engine clamps cam.x).
+const PAN_X=12;
 const cl=v=>Math.max(0,Math.min(1,v)),lerp=(a,b,k)=>a+(b-a)*k,P=(t,[a,b])=>cl((t-a)/(b-a));
 const oC=k=>1-Math.pow(1-cl(k),3),oQ=k=>1-Math.pow(1-cl(k),4),ioC=k=>{k=cl(k);return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;};
 const ioS=k=>0.5-0.5*Math.cos(Math.PI*cl(k));
@@ -209,8 +216,8 @@ function layout(ws,wd,sp,startRight){const typ=ws.map(w=>AR.test(w)?'ar':LAT.tes
 function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;if(T.kind==='sub'&&(window.SUBS||[]).length)return;const K=KIND[T.kind||'title'];let size=T.size||K.size;const Y=T.y||K.y;
   c.save();c.textAlign='left';c.font=`700 ${size}px Rx, Px, sans-serif`;
   let ws=T.s.split(' '),sp=c.measureText(' ').width,wd=ws.map(w=>c.measureText(w).width),tot=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);
-  const maxW=(SAFE.right-SAFE.left)-size*1.1;if(tot>maxW){const f=maxW/tot;size=Math.floor(size*f);c.font=`700 ${size}px Rx, Px, sans-serif`;sp=c.measureText(' ').width;wd=ws.map(w=>c.measureText(w).width);tot=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);}
-  const cx=(SAFE.left+SAFE.right)/2;
+  const maxW=2*HALF-size*1.1;if(tot>maxW){const f=maxW/tot;size=Math.floor(size*f);c.font=`700 ${size}px Rx, Px, sans-serif`;sp=c.measureText(' ').width;wd=ws.map(w=>c.measureText(w).width);tot=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);}
+  const cx=CX;
   const ce=oC((t-T.a+0.18)/0.45)*(1-oC((t-T.b-0.15)/0.35));const pw=tot+size*1.1,ph=size*1.55;
   if(ce>0.01){const s=lerp(0.92,1,ce),sh=P(t,[T.a+0.1,T.a+1.1]);c.save();c.translate(cx,Y-size*0.32+(1-ce)*18);c.scale(s,s);
     glass(c,c=>c.roundRect(-pw/2,-ph/2,pw,ph,ph/2),{a:ce,box:[-pw/2,-ph/2,pw,ph],tint:T.kind==='big'?'rgba(255,255,255,0.62)':'rgba(255,255,255,0.58)',shadow:0.2,sb:36,sy:14,sheen:sh>0&&sh<1?sh:null});c.restore();
@@ -222,7 +229,7 @@ function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;if(T.kind==='sub'&&(window
   c.restore();}
 
 // ===== subtitles: one sentence at a time in the bottom band, above the TikTok caption zone =====
-const SUB={size:50,lh:1.42,padX:34,padY:16,bottom:SAFE.bottom-36,maxW:(SAFE.right-SAFE.left)-40};
+const SUB={size:50,lh:1.42,padX:34,padY:16,bottom:SAFE.bottom-36,maxW:2*HALF-40};
 function subWrap(c,s,maxW){const ws=s.split(/\s+/).filter(Boolean),lines=[];let cur='';
   for(const w of ws){const nx=cur?cur+' '+w:w;if(cur&&c.measureText(nx).width>maxW-2*SUB.padX){lines.push(cur);cur=w;}else cur=nx;}
   if(cur)lines.push(cur);
@@ -236,7 +243,7 @@ function subs(c,t){if(t>=B.ENDCARD-0.05)return;const S=subAt(t);if(!S)return;
   c.save();let size=SUB.size;c.font=`600 ${size}px Px, Rx, sans-serif`;let lines=subWrap(c,S.s,SUB.maxW);
   if(lines.length>2){size=Math.floor(size*0.84);c.font=`600 ${size}px Px, Rx, sans-serif`;lines=subWrap(c,S.s,SUB.maxW);}
   const lh=size*SUB.lh,tw=Math.max(...lines.map(l=>c.measureText(l).width)),pw=Math.min(SUB.maxW,tw+2*SUB.padX),ph=lines.length*lh+2*SUB.padY;
-  const cx=(SAFE.left+SAFE.right)/2,y0=SUB.bottom-ph+(1-e)*10;
+  const cx=CX,y0=SUB.bottom-ph+(1-e)*10;
   c.save();c.translate(cx,y0+ph/2);glass(c,c=>c.roundRect(-pw/2,-ph/2,pw,ph,Math.min(34,ph/2)),{a:e,box:[-pw/2,-ph/2,pw,ph],tint:'rgba(255,255,255,0.74)',shadow:0.16,sb:30,sy:10});c.restore();
   c.globalAlpha=e;c.fillStyle=C.ink;c.direction='rtl';c.textAlign='center';c.textBaseline='middle';
   lines.forEach((l,i)=>c.fillText(l,cx,y0+SUB.padY+lh*(i+0.5)));c.restore();
@@ -256,7 +263,7 @@ const L1=mk(),L2=mk(),TR={flood:0.7,wipe:0.8,whip:0.45,none:0};
 function draw(c,fn){c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);c.setTransform(SC,0,0,SC,0,0);fn(c);}
 function shotIndex(t){for(let i=0;i<SHOTS.length;i++)if(t<SHOTS[i].b)return i;return SHOTS.length-1;}
 function renderShot(c,i,t){const S=SHOTS[i],d=S.b-S.a,lt=Math.max(0,t-S.a);aurora(c,S.dim?S.dim(lt,d):0);
-  const cam=S.cam?S.cam(lt,d):{x:0,y:0,z:lerp(1,1.06,ioS(lt/d)),roll:0.02*Math.sin(lt*0.5)};
+  const cam={...(S.cam?S.cam(lt,d):{x:0,y:0,z:lerp(1,1.06,ioS(lt/d)),roll:0.02*Math.sin(lt*0.5)})};cam.x=Math.max(-PAN_X,Math.min(PAN_X,cam.x||0));
   snap(c);c.save();c.translate(W/2,H/2);c.rotate(cam.roll||0);c.scale(cam.z,cam.z);c.translate(-cam.x,-cam.y);S.draw(c,t,lt,d);c.restore();
   if(S.front)S.front(c,t,lt,d);}
 function frame(g,t){

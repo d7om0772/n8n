@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Tools for a TORBO video page (templates/torbo-glass.html contract).
 //   node scripts/page_tools.cjs cues  <video.html> <cues.json>           -> sound cues (window.CUES) for sound.py
-//   node scripts/page_tools.cjs check <video.html> <report.json> [step]  -> safe-zone + font + timing checks on overlay text
+//   node scripts/page_tools.cjs check <video.html> <report.json> [step]  -> safe-zone + font + timing checks on overlay text,
+//                                                                        + every shot centred horizontally (content and camera)
 // Uses the pre-installed Playwright Chromium.
 const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
@@ -48,13 +49,40 @@ const srv = http.createServer((q, r) => { const p = path.join(root, decodeURICom
         for (let i = 0; i < bx.length; i++) for (let k = i + 1; k < bx.length; k++)
           if ((bx[i].sub || bx[k].sub) && over(bx[i], bx[k])) viol.push({ t: +t.toFixed(2), text: bx[i].s + ' / ' + bx[k].s, zones: ['overlaps_subtitle'] });
       }
+      // ── centring (owner's rule 2026-12-17): every shot's composition sits in the exact horizontal middle ──
+      // Draws each shot's scene alone (no background, no overlay text) at 45/60/75/90 % of the shot and measures the
+      // left/right edges of the visible content. Layout (camera x = 0): median offset must be within ±CTOL px.
+      // Camera: the sideways pan (cam.x) must stay within ±CAMTOL px at those moments (pages from the current template
+      // clamp cam.x to ±PAN_X in the engine, so this only applies to older pages).
+      const CTOL = 12, CAMTOL = 12, centring = [];
+      if (typeof SHOTS !== 'undefined' && typeof snap === 'function') {
+        const keep = window.__boxes, cv2 = document.createElement('canvas'); cv2.width = Math.round(W * SC); cv2.height = Math.round(H * SC);
+        const c2 = cv2.getContext('2d', { willReadFrequently: true });
+        const measure = (S, t) => { const d = S.b - S.a, lt = Math.max(0, t - S.a);
+          const cam = S.cam ? S.cam(lt, d) : { x: 0, y: 0, z: 1, roll: 0 };
+          c2.setTransform(1, 0, 0, 1, 0, 0); c2.clearRect(0, 0, cv2.width, cv2.height); c2.setTransform(SC, 0, 0, SC, 0, 0); c2.globalAlpha = 1; c2.filter = 'none';
+          snap(c2); c2.save(); c2.translate(W / 2, H / 2); c2.scale(cam.z || 1, cam.z || 1); c2.translate(0, -(cam.y || 0)); S.draw(c2, t, lt, d); c2.restore();
+          if (S.front) S.front(c2, t, lt, d);
+          const im = c2.getImageData(0, 0, cv2.width, cv2.height).data; let x0 = 1e9, x1 = -1;
+          for (let y = 0; y < cv2.height; y++) for (let x = 0; x < cv2.width; x++) if (im[(y * cv2.width + x) * 4 + 3] > 90) { if (x < x0) x0 = x; if (x > x1) x1 = x; }
+          return { cam: cam.x || 0, dx: x1 < 0 ? null : ((x0 + x1 + 1) / 2) / SC - W / 2, L: x1 < 0 ? null : x0 / SC, R: x1 < 0 ? null : W - (x1 + 1) / SC }; };
+        SHOTS.forEach((S, i) => { const d = S.b - S.a; if (d < 0.8) return;
+          const ts = [0.45, 0.6, 0.75, 0.9].map(f => S.a + Math.min(d * f, Math.max(d * 0.45, d - 0.35)));
+          const ms = ts.map(t => measure(S, t)), dxs = ms.map(m => m.dx).filter(v => v !== null).sort((p, q) => p - q);
+          const med = dxs.length ? dxs[Math.floor(dxs.length / 2)] : 0, camMax = Math.max(...ms.map(m => Math.abs(m.cam)));
+          const mid = ms[1]; centring.push({ shot: i + 1, a: +S.a.toFixed(2), dx: Math.round(med), cam_max: Math.round(camMax), left: Math.round(mid.L ?? 0), right: Math.round(mid.R ?? 0) });
+          if (Math.abs(med) > CTOL) viol.push({ t: +ts[1].toFixed(2), text: `shot ${i + 1}`, zones: [`off_center: the shot's content is ${Math.abs(Math.round(med))}px to the ${med < 0 ? 'left' : 'right'} of the middle (empty space: left ${Math.round(mid.L)}px, right ${Math.round(mid.R)}px). Place it symmetric around x=0`] });
+          if (typeof PAN_X === 'undefined' && camMax > CAMTOL) viol.push({ t: +ts[1].toFixed(2), text: `shot ${i + 1}`, zones: [`camera_off_center: cam.x reaches ${Math.round(camMax)}px after the intro (max ±${CAMTOL}). Keep the sideways pan small, e.g. x:lerp(10,-10,ioS(lt/d))`] }); });
+        window.__boxes = keep;
+      }
       const text = (typeof TEXT !== 'undefined') ? TEXT.map(x => ({ s: x.s, a: x.a, b: x.b })) : [];
-      return { total: window.TOTAL, frames, fonts, violations: viol, text };
+      return { total: window.TOTAL, frames, fonts, violations: viol, text, centring };
     }, step);
     res.page_errors = errors;
     res.pass = res.violations.length === 0 && res.fonts.Rx && res.fonts.Px && errors.length === 0;
     fs.writeFileSync(out, JSON.stringify(res, null, 1));
-    console.log(JSON.stringify({ pass: res.pass, violations: res.violations.length, fonts: res.fonts, errors: errors.length, total: res.total }));
+    const offc = res.violations.filter(v => v.zones.some(z => /off_center/.test(z))).length;
+    console.log(JSON.stringify({ pass: res.pass, violations: res.violations.length, off_center: offc, fonts: res.fonts, errors: errors.length, total: res.total }));
   }
   await browser.close(); srv.close();
 })().catch(e => { console.error('FAILED', e.message); process.exit(1); });

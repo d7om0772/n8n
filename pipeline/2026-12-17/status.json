@@ -77,7 +77,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "ram-prices-chips-vs-kits",
    "title": "أسعار شرائح الرام نزلت 5 أسابيع… ليش الطقم ما رخص؟",
    "pillar": "أخبار مشروحة",
@@ -113,7 +113,20 @@
     "caption_source": "المصدر: Notebookcheck و Tom's Hardware (أسعار أمريكا، ديسمبر 2026)"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 50.57,
+    "voice_s": 47.87,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 3,
+    "pronunciation_fixes": [
+     "Tom's Hardware -> تومز هاردوير",
+     "انشرى -> اشتروه",
+     "ورا بعض -> متتالية"
+    ],
+    "loudness_lufs": -13.7,
+    "final": "pipeline/2026-12-17/clip2/final.mp4"
    },
    "qa": {
     "status": "pending",
@@ -198,7 +211,12 @@
    "at": "2026-12-17T03:33:38+03:00",
    "agent": "qa-publisher",
    "msg": "clip1 passed r1, scheduled TikTok+IG 17:00 (+03:00)"
+  },
+  {
+   "at": "2026-12-17T03:56:24+03:00",
+   "agent": "producer",
+   "msg": "clip2 منتج: final.mp4 مدته 50.57 ث (الصوت 47.87 ث، Puck على gemini-3.8-flash-tts، 3 محاولات واعتمدنا الثالثة). تعديلات نطق في voice.txt بنفس المعنى: Tom's Hardware صارت تومز هاردوير، وانشرى صارت اشتروه، وورا بعض صارت متتالية (انبلعت في المحاولة الثانية). subs.txt فيه 10 أسطر، والترجمة 18 جملة. 9 لقطات (whip/flood/wipe) بدون كور. الفحص: pass وصفر violations. ملاحظات التحقق مطبقة: ما فيه أرخص طقم، و$430 معه من وفي أمريكا وسعر أمريكا، وكبسولة توقع TrendForce. الصوت -13.7 LUFS بدون موسيقى."
   }
  ],
- "updated_at": "2026-12-17T03:33:38+03:00"
+ "updated_at": "2026-12-17T03:56:24+03:00"
 }

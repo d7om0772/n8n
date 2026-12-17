@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "fps-drops-thermal-throttling",
    "title": "الفريمات تنزل بعد دقايق لعب؟ جهازك يخفّض سرعته عشان الحرارة",
    "pillar": "مشكلة وحل",
@@ -40,7 +40,19 @@
     "caption_source": "المصدر: Intel و NVIDIA و Microsoft و Lenovo"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 56.0,
+    "voice_s": 53.3,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 2,
+    "pron_fixes": [
+     "يحمى الجهاز -> يسخن الجهاز (انسمعت يحمل جهاز)"
+    ],
+    "subs": 23,
+    "check": "pass",
+    "final": "pipeline/2026-12-17/clip1/final.mp4"
    },
    "qa": {
     "status": "pending",
@@ -165,7 +177,12 @@
    "at": "2026-12-17T03:07:22+03:00",
    "agent": "fact-checker",
    "msg": "اعتمدت الثلاثة بعد تعديل: clip1 (7 تعديلات: الكرت يثبت من NVIDIA NVML، الحرارة جنب GPU حسب Windows Insider، الأسباب من Intel 000005791، السرير من Lenovo، طفّ وافصل، وقاعدة الوقت=حرارة صارت نصيحة فحص)، clip2 (4: السوق الفوري، شيل أرخص طقم، قريب 900، توقع TrendForce تقريباً بداية 2028)، clip3 (3: إعدادات Ultra، صياغة 1% low، الحكم تنزّل الإعدادات شوي حسب PC Gamer؛ المقال 19 مارس 2026). AMD وHP رجّعت 503 فما انستخدمت."
+  },
+  {
+   "at": "2026-12-17T03:30:47+03:00",
+   "agent": "producer",
+   "msg": "clip1 منتج: 56.0 ث (صوت Puck 53.3 ث، gemini-3.8-flash-tts، 3 محاولات واعتمدنا الثانية). تعديل نطق واحد: 'يحمى الجهاز' صارت 'يسخن الجهاز' (انسمعت 'يحمل جهاز'). ثروتلنق انسمعت Throttling بدون تعديل. 10 لقطات glass، 23 ترجمة، check pass، حرارة Task Manager مثال 'XX °C' بدون رقم."
   }
  ],
- "updated_at": "2026-12-17T03:07:57+03:00"
+ "updated_at": "2026-12-17T03:30:47+03:00"
 }

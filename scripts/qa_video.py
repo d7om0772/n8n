@@ -71,7 +71,16 @@ def main():
     checks["voice_starts_within_s"] = {"value": round(ls, 2), "pass": ls <= 0.6}
     if a.voice and os.path.exists(a.voice):
         vd = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", a.voice]).stdout)
-        checks["voice_fits_video"] = {"value": f"voice {vd:.2f}s / video {dur:.2f}s", "pass": vd <= dur and dur - vd <= 4.5}
+        # no end card (owner, 2026-12-17): the video must hold the whole talk and stop soon after the last word.
+        # The talk's end comes from align/lines.json next to voice.wav (TTS files can carry trailing silence).
+        lj = os.path.join(os.path.dirname(os.path.abspath(a.voice)), "align", "lines.json")
+        try:
+            talk = max(float(x["end"]) for x in json.load(open(lj, encoding="utf-8"))["lines"])
+        except Exception:
+            talk = vd
+        checks["voice_fits_video"] = {"value": f"talk ends {talk:.2f}s / video {dur:.2f}s", "pass": talk <= dur + 0.05}
+        checks["ends_with_talk"] = {"value": round(dur - talk, 2), "pass": dur - talk <= 1.2,
+                                    "note": "the clip ends right after the last word (no end card, no tail)"}
     # frames
     fdir = os.path.join(a.qa_dir, "frames")
     for f in glob.glob(os.path.join(fdir, "*.jpg")):

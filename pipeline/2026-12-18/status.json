@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "sticky-keys-gaming",
    "title": "ضغطت Shift وسط اللعب وطلع لك مربع Sticky Keys؟ سكّره للأبد",
    "pillar": "مشكلة وحل",
@@ -23,7 +23,11 @@
      "خيار لا تسألني مرة ثانية في نسخ Insider بس وبدون موعد (الأفضل ما ينذكر)"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "مربع Sticky Keys طلعك من اللعبة؟",
+    "words": 61,
+    "est_seconds": 27.0
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -42,7 +46,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "steam-refund-sale-rebuy",
    "title": "شريت لعبة قبل تخفيضات Steam بأيام؟ Valve تسمح لك ترجعها وتشتريها بالسعر الجديد",
    "pillar": "قرار شراء",
@@ -62,7 +66,11 @@
      "سياسات تيك توك: بدون ببلاش أو ألعاب مجانية أو استغلال أو اربح، وبدون أسعار ألعاب أو شعار Steam"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "شريت لعبة قبل تخفيضات Steam بأيام؟",
+    "words": 61,
+    "est_seconds": 27.0
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -81,7 +89,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "shader-compilation-asd",
    "title": "ليش اللعبة الجديدة تقول Compiling shaders وتنتظر دقايق؟",
    "pillar": "كيف يشتغل",
@@ -100,7 +108,11 @@
      "رقم Tom s Hardware 95% اختياري وبس إذا انفتحت الصفحة"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "ليش اللعبة تقول Compiling shaders وتنتظر دقايق؟",
+    "words": 70,
+    "est_seconds": 30.9
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -122,7 +134,12 @@
    "at": "2026-12-17T15:52:19+03:00",
    "agent": "idea-researcher",
    "msg": "3 أفكار: clip1 Sticky Keys وسط اللعب (7.0)، clip2 استرجاع Steam وقت التخفيضات الشتوية (8.3)، clip3 ليش تنتظر Compiling shaders + Advanced Shader Delivery (7.3، من البنك #6). بدون Apify: Schedulin + WebSearch + صفحات رسمية (Steam و Steamworks و Microsoft). TechPowerUp و TechSpot رجّعوا 403. البنك 24 احتياط."
+  },
+  {
+   "at": "2026-12-17T15:53:52+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت 3 سكربتات: clip1 61 كلمة، clip2 61، clip3 70، كلها 27-31 ث بدون CTA"
   }
  ],
- "updated_at": "2026-12-17T15:52:19+03:00"
+ "updated_at": "2026-12-17T15:53:52+03:00"
 }

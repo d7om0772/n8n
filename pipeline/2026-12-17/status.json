@@ -1,12 +1,12 @@
 {
  "publish_date": "2026-12-17",
  "timezone": "Asia/Riyadh",
- "batch_state": "planning",
+ "batch_state": "checked",
  "clips": [
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "fps-drops-thermal-throttling",
    "title": "الفريمات تنزل بعد دقايق لعب؟ جهازك يخفّض سرعته عشان الحرارة",
    "pillar": "مشكلة وحل",
@@ -35,7 +35,9 @@
     "est_seconds": 50.5
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 7,
+    "caption_source": "المصدر: Intel و NVIDIA و Microsoft و Lenovo"
    },
    "production": {
     "status": "pending"
@@ -52,7 +54,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "ram-prices-chips-vs-kits",
    "title": "أسعار شرائح الرام نزلت 5 أسابيع… ليش الطقم ما رخص؟",
    "pillar": "أخبار مشروحة",
@@ -83,7 +85,9 @@
     "est_seconds": 51.8
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 4,
+    "caption_source": "المصدر: Notebookcheck و Tom's Hardware (أسعار أمريكا، ديسمبر 2026)"
    },
    "production": {
     "status": "pending"
@@ -100,7 +104,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "8gb-vram-2026-verdict",
    "title": "8GB VRAM في 2026: تكفي ولا انتهت؟",
    "pillar": "قرار شراء",
@@ -129,7 +133,9 @@
     "est_seconds": 49.5
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: PC Gamer (اختبار مارس 2026) و NVIDIA"
    },
    "production": {
     "status": "pending"
@@ -154,7 +160,12 @@
    "at": "2026-12-17T02:58:37+03:00",
    "agent": "script-writer",
    "msg": "كتبت سكربت وvoice لـ clip1 و clip2 و clip3 (111 و114 و109 كلمة)"
+  },
+  {
+   "at": "2026-12-17T03:07:22+03:00",
+   "agent": "fact-checker",
+   "msg": "اعتمدت الثلاثة بعد تعديل: clip1 (7 تعديلات: الكرت يثبت من NVIDIA NVML، الحرارة جنب GPU حسب Windows Insider، الأسباب من Intel 000005791، السرير من Lenovo، طفّ وافصل، وقاعدة الوقت=حرارة صارت نصيحة فحص)، clip2 (4: السوق الفوري، شيل أرخص طقم، قريب 900، توقع TrendForce تقريباً بداية 2028)، clip3 (3: إعدادات Ultra، صياغة 1% low، الحكم تنزّل الإعدادات شوي حسب PC Gamer؛ المقال 19 مارس 2026). AMD وHP رجّعت 503 فما انستخدمت."
   }
  ],
- "updated_at": "2026-12-17T02:58:37+03:00"
+ "updated_at": "2026-12-17T03:07:57+03:00"
 }

@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-17",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -151,7 +151,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "8gb-vram-2026-verdict",
    "title": "8GB VRAM في 2026: تكفي ولا انتهت؟",
    "pillar": "قرار شراء",
@@ -201,13 +201,24 @@
     "final": "pipeline/2026-12-17/clip3/final.mp4"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797470488/torbo/2026-12-17/clip3-vram-8gb-2026.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "e3b5e7d2-dffb-4a3b-9c94-1ed65c448858",
+     "scheduledAt": "2026-12-17T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "5c4c7389-33ed-442e-975d-1eabce427c1d",
+     "scheduledAt": "2026-12-17T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   }
  ],
  "log": [
@@ -250,7 +261,12 @@
    "at": "2026-12-17T04:19:23+03:00",
    "agent": "producer",
    "msg": "clip3 (8GB VRAM): صوت Puck بـ gemini-3.8-flash-tts، 3 محاولات واعتمدنا الثالثة (51.82 ث). RX 9060 XT انسمعت 960 ثم 6060 بكتابة 'تسعين ستين'، فصارت 'تسعة آلاف وستين' وطلعت صح (تعديل نطق بس، نفس المعنى، ومسجل في pronunciation.md). RTX 5060 Ti صح من أول مرة. 8 لقطات (flood/wipe/whip بالتناوب)، 15 جملة ترجمة، check pass بصفر مخالفات، final.mp4 بمدة 54.53 ث و1080x1920 و30fps و-13.3 LUFS. على الشاشة 1440p ما فيه 'ما تمشي' للـ 8GB، والحكم: 1080p وإعدادات أقل = 8GB تمشي، Ultra أو 1440p بسلاسة = 16GB."
+  },
+  {
+   "at": "2026-12-17T04:21:53+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 passed r1, scheduled TikTok+IG 23:00"
   }
  ],
- "updated_at": "2026-12-17T04:19:23+03:00"
+ "updated_at": "2026-12-17T04:22:33+03:00"
 }

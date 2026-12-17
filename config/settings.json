@@ -38,7 +38,7 @@
     "style_prompt": "",
     "tempo": 1.0,
     "_style_note": "Gemini TTS reads any instruction text aloud and these models reject systemInstruction, so send the spoken text only. Dialect comes from the wording itself (voice.txt).",
-    "words_per_second": 2.2
+    "words_per_second": 2.3
   },
   "video": {
     "skill": "glass-motion-skill",
@@ -46,17 +46,19 @@
     "height": 1920,
     "fps": 30,
     "target_duration_s": [
-      40,
-      55
+      25,
+      35
     ],
-    "max_duration_s": 60,
-    "min_duration_s": 25,
+    "max_duration_s": 38,
+    "min_duration_s": 22,
     "template": "templates/torbo-glass.html",
     "safe_zones_px": {
       "top": 230,
       "bottom": 380,
       "right": 130
-    }
+    },
+    "duration_tolerance_s": 3,
+    "_duration_note": "قرار صاحب الحساب 2026-12-17: المقطع النهائي (مع بطاقة النهاية) بين 25 و35 ث. فرق 3 ث مقبول (22–38)، وبرا هذا يرجع للإصلاح."
   },
   "publishing": {
     "auto_publish": true,

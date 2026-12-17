@@ -62,7 +62,7 @@ def main():
     else:
         checks["video_stream"] = {"value": None, "pass": False}
     checks["audio_stream"] = {"value": au[0]["codec_name"] if au else None, "pass": bool(au) and au[0]["codec_name"] == "aac"}
-    checks["duration_s"] = {"value": round(dur, 2), "pass": V["min_duration_s"] <= dur <= V["max_duration_s"] + 3}
+    checks["duration_s"] = {"value": round(dur, 2), "target": V["target_duration_s"], "pass": V["min_duration_s"] <= dur <= V["max_duration_s"]}  # 25–35 s ± 3 (owner, 2026-12-17)
     lufs, peak = loudness(a.video)
     lo, hi = S["qa"]["loudness_lufs"]
     checks["loudness_lufs"] = {"value": lufs, "pass": lufs is not None and lo <= lufs <= hi}

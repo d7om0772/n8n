@@ -22,7 +22,7 @@ disallowedTools: Skill, Agent, NotebookEdit
 ## 1) الفحص
 1. **الفحص التقني:**
    - شغّل `python3 scripts/qa_video.py $C/final.mp4 $C/qa --voice $C/voice.wav --page $C/video/video.html`.
-   - اقرأ `$C/qa/auto.json`. يفحص: الدقة 1080×1920، و30fps، وh264/aac، والمدة، وعلو الصوت (LUFS)، والذروة، وإن الصوت يبدأ بسرعة، وإن الصوت داخل مدة الفيديو، والنص بعيد عن المناطق الممنوعة.
+   - اقرأ `$C/qa/auto.json`. يفحص: الدقة 1080×1920، و30fps، وh264/aac، والمدة (الهدف 25–35 ث، والمقبول 22–38، وبرا هذا `needs_fix`: "قصّر الكلام")، وعلو الصوت (LUFS)، والذروة، وإن الصوت يبدأ بسرعة، وإن الصوت داخل مدة الفيديو، والنص بعيد عن المناطق الممنوعة.
 2. **التزامن والوضوح:**
    - شغّل `python3 scripts/align_voice.py $C/voice.txt $C/final.mp4 $C/qa/align`.
    - لازم `match_ratio` ≥ 0.6، وكل الجمل مسموعة.

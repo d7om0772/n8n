@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "fps-drops-thermal-throttling",
    "title": "الفريمات تنزل بعد دقايق لعب؟ جهازك يخفّض سرعته عشان الحرارة",
    "pillar": "مشكلة وحل",
@@ -55,13 +55,24 @@
     "final": "pipeline/2026-12-17/clip1/final.mp4"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797467598/torbo/2026-12-17/clip1-fps-throttling.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "732b1c70-9d3c-4dd2-9138-cfc179e2ecb7",
+     "scheduledAt": "2026-12-17T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "9c58edc0-364a-4fea-aeed-22776b7f07cc",
+     "scheduledAt": "2026-12-17T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   },
   {
    "id": "clip2",
@@ -182,7 +193,12 @@
    "at": "2026-12-17T03:30:47+03:00",
    "agent": "producer",
    "msg": "clip1 منتج: 56.0 ث (صوت Puck 53.3 ث، gemini-3.8-flash-tts، 3 محاولات واعتمدنا الثانية). تعديل نطق واحد: 'يحمى الجهاز' صارت 'يسخن الجهاز' (انسمعت 'يحمل جهاز'). ثروتلنق انسمعت Throttling بدون تعديل. 10 لقطات glass، 23 ترجمة، check pass، حرارة Task Manager مثال 'XX °C' بدون رقم."
+  },
+  {
+   "at": "2026-12-17T03:33:38+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 passed r1, scheduled TikTok+IG 17:00 (+03:00)"
   }
  ],
- "updated_at": "2026-12-17T03:30:47+03:00"
+ "updated_at": "2026-12-17T03:33:38+03:00"
 }

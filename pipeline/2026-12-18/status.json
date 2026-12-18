@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "sticky-keys-gaming",
    "title": "ضغطت Shift وسط اللعب وطلع لك مربع Sticky Keys؟ سكّره للأبد",
    "pillar": "مشكلة وحل",
@@ -34,7 +34,21 @@
     "caption_source": "المصدر: Microsoft Support و Windows Central"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 29.23,
+    "voice_s": 28.85,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "chosen_attempt": 1,
+    "pron_fixes": [],
+    "voice_tail_trimmed": "TTS noise burst after the last word (28.86-29.05 s, clipped) cut at 28.85 with a 40 ms fade",
+    "subs": 10,
+    "shots": 8,
+    "check": "pass",
+    "lufs": -13.5,
+    "true_peak_dbfs": -1.4,
+    "final": "pipeline/2026-12-18/clip1/final.mp4"
    },
    "qa": {
     "status": "pending",
@@ -150,7 +164,12 @@
    "at": "2026-12-17T15:57:56+03:00",
    "agent": "fact-checker",
    "msg": "clip1 معتمد (0 تعديل). clip2 معتمد (1: رجوعها ← ترجيعها). clip3 معتمد (3: الظلال ← الخامات، ممكن يصير تقطيع، 10x في بعض الألعاب؛ 74 كلمة). المصادر في sources.md"
+  },
+  {
+   "at": "2026-12-18T03:09:10+03:00",
+   "agent": "producer",
+   "msg": "clip1 (Sticky Keys) produced: Puck gemini-3.8-flash-tts, 2 attempts, used attempt 1 (attempt 2 'ضغطت على Shift' broke طلعك/للأبد, reverted; voice.txt unchanged). Full-scale TTS noise burst after the last word trimmed (voice 28.85 s). END 29.22 = last line 28.82 + 0.4, no end card; final 29.23 s 1080x1920 30fps, -13.5 LUFS, true peak -1.4 dBFS. 8 shots centred (flood/wipe/whip alternating), 11 title cards, 10 subtitles; build_clip check pass (0 violations, 0 off_center, 0 danger_zone)."
   }
  ],
- "updated_at": "2026-12-17T15:58:20+03:00"
+ "updated_at": "2026-12-18T03:09:10+03:00"
 }

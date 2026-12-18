@@ -73,7 +73,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "steam-refund-sale-rebuy",
    "title": "شريت لعبة قبل تخفيضات Steam بأيام؟ Valve تسمح لك ترجعها وتشتريها بالسعر الجديد",
    "pillar": "قرار شراء",
@@ -104,7 +104,22 @@
     "caption_source": "المصدر: Steam Refunds و Steamworks (Valve)"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 25.53,
+    "voice_s": 25.14,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 1,
+    "chosen_attempt": 1,
+    "pron_fixes": [],
+    "voice_tail_trimmed": "TTS noise burst after the last word (25.16-25.32 s, clipped) cut at 25.14 with a 40 ms fade",
+    "subs": 8,
+    "shots": 8,
+    "check": "pass",
+    "lufs": -13.4,
+    "true_peak_dbfs": -1.3,
+    "note": "no Refund button on screen (path Steam Support > Purchases > game), no logos, no game prices",
+    "final": "pipeline/2026-12-18/clip2/final.mp4"
    },
    "qa": {
     "status": "pending",
@@ -185,7 +200,12 @@
    "at": "2026-12-18T03:11:30+03:00",
    "agent": "qa-publisher",
    "msg": "clip1 passed r1; scheduled TikTok 98795799 + IG 449bb7d1 at 17:00+03:00"
+  },
+  {
+   "at": "2026-12-18T03:24:58+03:00",
+   "agent": "producer",
+   "msg": "clip2 (استرجاع Steam قبل التخفيض) produced: Puck gemini-3.8-flash-tts attempt 1/1, all terms right (Steam, Valve, Purchases, أربعطعش), no pronunciation fixes; TTS noise burst after the last word trimmed at 25.14 s; END 25.52, final.mp4 25.53 s 1080x1920 30fps, 8 shots centred, check pass, peak -1.3 dB, -13.4 LUFS."
   }
  ],
- "updated_at": "2026-12-18T03:11:30+03:00"
+ "updated_at": "2026-12-18T03:24:58+03:00"
 }

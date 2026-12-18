@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "windows-power-mode",
    "title": "جهازك قوي… بس ويندوز ماسكه؟ شيّك Power mode",
    "pillar": "مشكلة وحل",
@@ -34,7 +34,11 @@
      "https://www.asus.com/us/support/faq/1044699/"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "جهازك قوي، بس ويندوز ماسكه؟",
+    "words": 62,
+    "est_seconds": 27.5
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -54,7 +58,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "gpu-price-per-gb",
    "title": "كرتك غلا 400 دولار… والسبب ذاكرته مو قوته",
    "pillar": "أخبار مشروحة",
@@ -85,7 +89,11 @@
      "https://www.techpowerup.com/355336/gpu-prices-climbed-another-6-in-november-rtx-5090-got-cheaper"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "كرتك غلا خمسين بالمية، والسبب مو قوته.",
+    "words": 63,
+    "est_seconds": 27.9
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -105,7 +113,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "rx9060xt-vs-rtx5060-old-cpu",
    "title": "NVIDIA أسرع دايم؟ مع معالج قديم، RX 9060 XT يسبق RTX 5060",
    "pillar": "قرار شراء",
@@ -141,7 +149,11 @@
      "https://www.techspot.com/article/3084-nvidia-dlss-45-vs-amd-fsr-4/"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "NVIDIA أسرع دايم؟ مو دقيق.",
+    "words": 72,
+    "est_seconds": 31.8
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -164,7 +176,12 @@
    "at": "2026-12-18T20:04:28+03:00",
    "agent": "idea-researcher",
    "msg": "أول يوم وصفة AMD: clip1 Power mode (explore، اختبار هوك اتهام لطيف، 6.8)، clip2 غلاء الكروت مع حجم الذاكرة $25 لكل GB (explore، اختبار هوك رقم صادم، 8.4)، clip3 RX 9060 XT ضد RTX 5060 مع معالج قديم (amd-recipe، TechSpot 2026-11-06، 7.7). بدون Apify. TechPowerUp رجّع 403. البنك: 23 احتياط، واحتياط الوصفة 2 بس من 3 (ما لقيت اختبار ثالث بآخر 60 يوم من مصدر معروف)."
+  },
+  {
+   "at": "2026-12-18T20:06:31+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت سكربتات clip1 (Power mode, 62 كلمة) و clip2 (أسعار حسب الذاكرة, 63) و clip3 (وصفة AMD 9060 XT ضد 5060 مع 5600, 72)"
   }
  ],
- "updated_at": "2026-12-18T20:04:28+03:00"
+ "updated_at": "2026-12-18T20:06:31+03:00"
 }

@@ -180,7 +180,14 @@
     "voice": "Puck",
     "attempts": 1,
     "pron_fixes": [],
-    "audio_trim": "noise burst after last word cut at 34.04 (25ms fade) + 1ms click at start silenced"
+    "audio_trim": "noise burst after last word cut at 34.04 (25ms fade) + 1ms click at start silenced",
+    "fix_round": 1,
+    "fixed": [
+     "subs line 5: colon after Delivery replaced by Arabic comma, name joined with NBSP (Advanced Shader Delivery) and on its own LTR line, comma now after the name; timing unchanged 16.4-19.72 / 19.72-22.36",
+     "subs line 1: Compiling+NBSP+shaders; wraps as ليش اللعبة تقول | Compiling shaders وتنتظر دقايق؟ (42px)",
+     "title Advanced Shader Delivery split into two stacked centred cards at 84px (Advanced / Shader Delivery), was auto-shrunk to 51px",
+     "engine (this clip only): subWrap keeps NBSP-joined words together; subtitle line without Arabic letters is drawn LTR"
+    ]
    },
    "qa": {
     "status": "needs_fix",
@@ -241,7 +248,12 @@
    "at": "2026-12-18T03:48:30+03:00",
    "agent": "qa-publisher",
    "msg": "clip3 round1 needs_fix: subtitle bidi colon, Compiling/shaders wrap, small ASD title"
+  },
+  {
+   "at": "2026-12-18T03:58:01+03:00",
+   "agent": "producer",
+   "msg": "clip3 fix r1: subs line 1 (Compiling shaders unbroken via NBSP), subs line 5 (colon -> comma, Advanced Shader Delivery unbroken on its own line), title ASD split in two lines at 84px. Voice untouched. check pass (0 violations/off_center/danger_zone), final.mp4 34.43s 1080x1920 30fps, -13.7 LUFS. Note: NBSP needed a 2-line engine tweak in clip3 video.html (template subWrap splits on NBSP)."
   }
  ],
- "updated_at": "2026-12-18T03:48:30+03:00"
+ "updated_at": "2026-12-18T03:58:01+03:00"
 }

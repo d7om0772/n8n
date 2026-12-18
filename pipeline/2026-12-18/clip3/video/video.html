@@ -31,7 +31,9 @@ const TEXT = [
   { s:'تختلف لكل جهاز', a:7.9, b:10.2, kind:'title', hl:['تختلف'] },
   { s:'تتجهّز على جهازك', a:10.75, b:13.45, kind:'title', hl:['جهازك'] },
   { s:'ممكن يصير تقطيع', a:14.0, b:15.95, kind:'title', hl:['تقطيع'] },
-  { s:'Advanced Shader Delivery', a:16.5, b:19.2, kind:'title', hl:['Shader'] },
+  // QA fix r1: the long name in two stacked lines at the normal title size (one line auto-shrank it to 51 px)
+  { s:'Advanced', a:16.5, b:19.2, kind:'title', size:84 },
+  { s:'Shader Delivery', a:16.5, b:19.2, kind:'title', size:84, y:560, hl:['Shader'] },
   { s:'جاهزة مع التحميل', a:19.75, b:22.35, kind:'title', hl:['جاهزة'] },
   { s:'أول تشغيل أسرع', a:22.9, b:26.95, kind:'title', hl:['أسرع'] },
   { s:'متاح الحين', a:27.6, b:29.15, kind:'title', hl:['الحين'] },
@@ -230,7 +232,7 @@ const SHOTS = [
 // ╚══════════════════════════════ EDIT ▲ ══════════════════════════════╝
 // ── SUBS (auto) ── on-screen subtitles, one sentence at a time, in the bottom band.
 // Filled by scripts/make_subs.py from subs.txt + align/. Don't edit by hand (fix subs.txt and re-run the script).
-window.SUBS = [{"a": 0.0, "b": 3.84, "s": "ليش اللعبة تقول Compiling shaders وتنتظر دقايق؟"}, {"a": 3.84, "b": 7.82, "s": "الشيدرز برامج صغيرة تقول للكرت كيف يرسم الإضاءة والخامات."}, {"a": 7.82, "b": 10.7, "s": "وتختلف حسب اللعبة والكرت والتعريف،"}, {"a": 10.7, "b": 13.94, "s": "عشان كذا اللعبة تجهّزها على جهازك أول مرة."}, {"a": 13.94, "b": 16.4, "s": "وإذا جهّزتها وسط اللعب ممكن يصير تقطيع."}, {"a": 16.4, "b": 19.72, "s": "الجديد اسمه Advanced Shader Delivery:"}, {"a": 19.72, "b": 22.36, "s": "مايكروسوفت تجهّزها قبل وتوصلك مع التحميل."}, {"a": 22.82, "b": 23.82, "s": "وحسب مايكروسوفت،"}, {"a": 23.82, "b": 27.08, "s": "أول تشغيل في بعض الألعاب أسرع لين 10 مرات."}, {"a": 27.5, "b": 29.62, "s": "والحين من متجر مايكروسوفت وتطبيق Xbox،"}, {"a": 29.62, "b": 31.62, "s": "وSteam و Epic قريباً."}, {"a": 31.62, "b": 34.02, "s": "فالانتظار هذا مو عطل في جهازك."}]; // SUBS-AUTO
+window.SUBS = [{"a": 0.0, "b": 3.84, "s": "ليش اللعبة تقول Compiling shaders وتنتظر دقايق؟"}, {"a": 3.84, "b": 7.82, "s": "الشيدرز برامج صغيرة تقول للكرت كيف يرسم الإضاءة والخامات."}, {"a": 7.82, "b": 10.7, "s": "وتختلف حسب اللعبة والكرت والتعريف،"}, {"a": 10.7, "b": 13.94, "s": "عشان كذا اللعبة تجهّزها على جهازك أول مرة."}, {"a": 13.94, "b": 16.4, "s": "وإذا جهّزتها وسط اللعب ممكن يصير تقطيع."}, {"a": 16.4, "b": 19.72, "s": "الجديد اسمه Advanced Shader Delivery،"}, {"a": 19.72, "b": 22.36, "s": "مايكروسوفت تجهّزها قبل وتوصلك مع التحميل."}, {"a": 22.82, "b": 23.82, "s": "وحسب مايكروسوفت،"}, {"a": 23.82, "b": 27.08, "s": "أول تشغيل في بعض الألعاب أسرع لين 10 مرات."}, {"a": 27.5, "b": 29.62, "s": "والحين من متجر مايكروسوفت وتطبيق Xbox،"}, {"a": 29.62, "b": 31.62, "s": "وSteam و Epic قريباً."}, {"a": 31.62, "b": 34.02, "s": "فالانتظار هذا مو عطل في جهازك."}]; // SUBS-AUTO
 
 // ===== setup =====
 const W=1080,H=1920,q=new URLSearchParams(location.search),SC=parseFloat(q.get('scale')||'1'),GUIDES=q.has('guides');
@@ -414,7 +416,8 @@ function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;if(T.kind==='sub'&&(window
 
 // ===== subtitles: one sentence at a time in the bottom band, above the TikTok caption zone =====
 const SUB={size:50,lh:1.42,padX:34,padY:16,bottom:SAFE.bottom-36,maxW:2*HALF-40};
-function subWrap(c,s,maxW){const ws=s.split(/\s+/).filter(Boolean),lines=[];let cur='';
+// QA fix r1 (2026-12-18 clip3): words joined by a no-break space (U+00A0) in subs.txt stay on one line ("Compiling shaders", "Advanced Shader Delivery").
+function subWrap(c,s,maxW){const ws=s.split(/[^\S\u00A0]+/).filter(Boolean),lines=[];let cur='';
   for(const w of ws){const nx=cur?cur+' '+w:w;if(cur&&c.measureText(nx).width>maxW-2*SUB.padX){lines.push(cur);cur=w;}else cur=nx;}
   if(cur)lines.push(cur);
   if(lines.length===2){const all=ws;let best=null;for(let i=1;i<all.length;i++){const l1=all.slice(0,i).join(' '),l2=all.slice(i).join(' '),m=Math.max(c.measureText(l1).width,c.measureText(l2).width);
@@ -430,7 +433,8 @@ function subs(c,t){if(t>=B.ENDCARD-0.05)return;const S=subAt(t);if(!S)return;
   const cx=CX,y0=SUB.bottom-ph+(1-e)*10;
   c.save();c.translate(cx,y0+ph/2);glass(c,c=>c.roundRect(-pw/2,-ph/2,pw,ph,Math.min(34,ph/2)),{a:e,box:[-pw/2,-ph/2,pw,ph],tint:'rgba(255,255,255,0.74)',shadow:0.16,sb:30,sy:10});c.restore();
   c.globalAlpha=e;c.fillStyle=C.ink;c.direction='rtl';c.textAlign='center';c.textBaseline='middle';
-  lines.forEach((l,i)=>c.fillText(l,cx,y0+SUB.padY+lh*(i+0.5)));c.restore();
+  // QA fix r1: a line with no Arabic letters (only a Latin name + its comma) is laid out LTR, so the comma stays after the name instead of jumping to its left
+  lines.forEach((l,i)=>{c.direction=AR.test(l.replace(/[\u060C\u061B\u061F]/g,''))?'rtl':'ltr';c.fillText(l,cx,y0+SUB.padY+lh*(i+0.5));});c.restore();
   window.__boxes.push({s:'SUB: '+S.s,x:cx-pw/2,y:y0,w:pw,h:ph,sub:true});}
 
 // ===== end card (brand): RETIRED 2026-12-17 – the clip ends when the talk ends. Kept only for END_CARD=true. =====

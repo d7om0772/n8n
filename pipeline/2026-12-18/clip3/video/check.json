@@ -33,7 +33,12 @@
    "b": 15.95
   },
   {
-   "s": "Advanced Shader Delivery",
+   "s": "Advanced",
+   "a": 16.5,
+   "b": 19.2
+  },
+  {
+   "s": "Shader Delivery",
    "a": 16.5,
    "b": 19.2
   },

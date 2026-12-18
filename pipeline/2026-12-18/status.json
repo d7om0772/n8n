@@ -144,7 +144,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "shader-compilation-asd",
    "title": "ليش اللعبة الجديدة تقول Compiling shaders وتنتظر دقايق؟",
    "pillar": "كيف يشتغل",
@@ -174,7 +174,13 @@
     "caption_source": "المصدر: Microsoft (Windows Experience Blog و DirectX Developer Blog)"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 34.43,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 1,
+    "pron_fixes": [],
+    "audio_trim": "noise burst after last word cut at 34.04 (25ms fade) + 1ms click at start silenced"
    },
    "qa": {
     "status": "pending",
@@ -221,7 +227,12 @@
    "at": "2026-12-18T03:27:03+03:00",
    "agent": "qa-publisher",
    "msg": "clip2 passed r1; scheduled TikTok 11b7208c and IG fbaaf23b at 20:00"
+  },
+  {
+   "at": "2026-12-18T03:46:10+03:00",
+   "agent": "producer",
+   "msg": "clip3 (Compiling shaders + ASD): Puck gemini-3.8-flash-tts محاولة وحدة، كل المصطلحات صح بدون تعديل (الشيدرز، Compiling shaders، Advanced Shader Delivery، Xbox، Steam، Epic). قصّيت ضجة آخر الملف عند 34.04 وclick أول 1ms. END=34.42، final 34.43 ث، 9 لقطات (flood/wipe/whip بالتناوب)، اللقطة 2 خامة مو ظل وبدون 95%. check pass (0 off_center، 0 danger_zone)، ذروة -1.7 dB، بدون بطاقة نهاية."
   }
  ],
- "updated_at": "2026-12-18T03:27:03+03:00"
+ "updated_at": "2026-12-18T03:46:10+03:00"
 }

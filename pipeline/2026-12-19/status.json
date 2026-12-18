@@ -7,10 +7,33 @@
    "id": "clip1",
    "slot": "17:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "windows-power-mode",
+   "title": "جهازك قوي… بس ويندوز ماسكه؟ شيّك Power mode",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 6.8,
+    "scores": {
+     "demand": 8,
+     "timing": 5,
+     "motion": 7
+    },
+    "why": "إعداد رسمي في ويندوز 11 يحد من الأداء بدون ما ينتبه له المستخدم. طلب سابق: @compuae 22,141 مشاهدة و1,300 حفظ (13/12)، وأسئلة Microsoft Tech Community عن Balanced ضد Best performance. ومسارات الأزرار هي أعلى حفظ عندنا (50 و47 و34 و27).",
+    "test": "صيغة هوك: اتهام لطيف (المشاهد مقصّر بدون ما يدري)، أول مرة كهوك رئيسي",
+    "facts_to_verify": [
+     "المسار بالحرف: Settings > System > Power & battery > Power mode (وفي المكتبي ممكن Power)، وأسماء الخيارات Best power efficiency / Balanced / Best performance",
+     "الافتراضي غالباً Balanced: الهوك ما يقول إن ويندوز حاطه على التوفير كحقيقة للكل",
+     "Best power efficiency يقلل الطاقة by limiting background activity (Microsoft Support)",
+     "Energy saver إذا شغّال يقفل Power mode (Microsoft)",
+     "خطة طاقة مخصصة تمنع التغيير، والحل Balanced من Control Panel > Power Options (Microsoft)",
+     "برامج الشركات (MyASUS و Armoury Crate) ممكن تغيّر الوضع (ASUS FAQ)",
+     "بدون أرقام فريمات ولا وعود تسريع، وتنبيه البطارية والحرارة في اللابتوب"
+    ],
+    "sources": [
+     "https://support.microsoft.com/en-us/windows/experience/power-battery/power-settings-in-windows-11",
+     "https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/energy-saver",
+     "https://www.asus.com/us/support/faq/1044699/"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -32,10 +55,36 @@
    "id": "clip2",
    "slot": "20:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "gpu-price-per-gb",
+   "title": "كرتك غلا 400 دولار… والسبب ذاكرته مو قوته",
+   "pillar": "أخبار مشروحة",
+   "idea": {
+    "score": 8.4,
+    "scores": {
+     "demand": 9,
+     "timing": 9,
+     "motion": 7
+    },
+    "why": "تحليل TechSpot/Hardware Unboxed (14/12/2026): الكروت أغلى من سعرها الرسمي بحوالي 50% في 10 مناطق، والزيادة تمشي مع حجم الذاكرة: 8GB حوالي +200$، و16GB حوالي +400$، يعني حوالي 25$ لكل GB. فيديو HUB (6/12) جاب حوالي 228 ألف مشاهدة (Playboard)، وتغطية هالأسبوع من Tom s Hardware (Sapphire اليابان 14/12) و Notebookcheck (7/12) و TechPowerUp (30/11). كانت #1 في البنك (تشتري الحين ولا تنتظر) ومسموحة من 19/12.",
+    "test": "صيغة هوك: رقم صادم في أول جملة (حكم/رقم)",
+    "facts_to_verify": [
+     "الكروت 50% فوق السعر الرسمي كمتوسط في 10 مناطق (TechSpot 14/12)",
+     "8GB حوالي +200$ و16GB حوالي +400$ و roughly $25 more per GB (TechSpot 14/12)، وهذي أسعار أمريكا وتنقال كذا",
+     "الاستثناءات: RTX 5070 Ti (+650$) و RTX 5080 (+1,200$)، فالصوت يقول أغلب الكروت",
+     "سبب غلاء الذاكرة: طلب مراكز البيانات والذكاء الاصطناعي",
+     "NVIDIA و AMD يبيعون الكرت والذاكرة كحزمة ويحطون الهامش على الاثنين (تحليل TechSpot)",
+     "توقع TrendForce لأسعار DRAM (+10-15% الربع الرابع، +3-8% الربع الأول 2027، استقرار النص الثاني 2027) يبقى توقع",
+     "Sapphire اليابان: رفع أسعار Radeon مرة ثانية قريب (Tom s Hardware 14/12) إذا انذكر",
+     "أقصى 4 أسعار، وبدون أمر شراء أو انتظار"
+    ],
+    "sources": [
+     "https://www.techspot.com/article/3207-how-much-more-expensive-gpu/",
+     "https://playboard.co/en/channel/UCI8iQa1hv7oV_Z8D35vVuSg",
+     "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
+     "https://www.notebookcheck.net/Memory-crunch-could-double-GPU-prices-while-AMD-and-Nvidia-show-no-sign-to-ease-the-pain.1470965.0.html",
+     "https://www.techpowerup.com/355336/gpu-prices-climbed-another-6-in-november-rtx-5090-got-cheaper"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -57,10 +106,41 @@
    "id": "clip3",
    "slot": "23:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "rx9060xt-vs-rtx5060-old-cpu",
+   "title": "NVIDIA أسرع دايم؟ مع معالج قديم، RX 9060 XT يسبق RTX 5060",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.7,
+    "scores": {
+     "demand": 8,
+     "timing": 7,
+     "motion": 8
+    },
+    "why": "وصفة AMD على زوج جديد: اختبار TechSpot/Hardware Unboxed (6/11/2026، 10 ألعاب 1080p) يقول إن مع Ryzen 5 5600 الـ RX 9060 XT أسرع من RTX 5060 بـ 12% ويعادل RTX 5070 بسبب CPU overhead في تعريف NVIDIA، ومع معالج سريع الفرق 2% بس و RTX 5070 أسرع بـ 36-39%. noticias3d (4/11) غطّى الفيديو. ومقطع الوصفة الأصلي عندنا جاب 5,116 تيك توك و2,942 انستقرام.",
+    "recipe": {
+     "pair": "RTX 5060 ضد RX 9060 XT 8GB (RTX 5070 مرجع)",
+     "myth": "NVIDIA أسرع دايم",
+     "test_source": "https://www.techspot.com/review/3193-gpu-for-budget-pc-scaling-test/",
+     "test_date": "2026-11-06",
+     "twist": "مع Ryzen 5 5600: RX 9060 XT أسرع من RTX 5060 بـ 12% ويعادل RTX 5070 (متوسط 10 ألعاب 1080p)",
+     "fair_point": "مع 9800X3D الفرق 2% بس، و RTX 5070 أسرع بـ 36-39%، و DLSS 4.5 صورته أوضح من FSR 4 (TechSpot 4/2/2026)",
+     "verdict": "معالجك قديم مثل Ryzen 5 5600؟ RX 9060 XT. معالجك جديد وتبي DLSS؟ RTX 5060"
+    },
+    "facts_to_verify": [
+     "أرقام 10-Game Average: 9800X3D فرق 2%، Ryzen 5 7600 فرق 8%، Ryzen 5 5600 فرق 12% و able to match the RTX 5070، Ryzen 5 5500 فرق 24% و12% أسرع من RTX 5070",
+     "مع 9800X3D الـ RTX 5070 أسرع بـ 36-39%",
+     "جزء من فرق الـ 5500 من PCIe x8 في RTX 5060 و PCIe 3.0، والصوت يقول في متوسط 10 ألعاب",
+     "الكرت RX 9060 XT 8GB والدقة 1080p",
+     "السبب Nvidia CPU driver overhead ويصير مع Intel بعد (TechSpot)",
+     "DLSS 4.5 أوضح وأثبت من FSR 4 (TechSpot 4/2/2026): صورة أوضح مو أسرع",
+     "بدون أسعار، وبدون لغة تعصب، وبدون ذكر أدوات DLSS على Radeon"
+    ],
+    "sources": [
+     "https://www.techspot.com/review/3193-gpu-for-budget-pc-scaling-test/",
+     "https://www.noticias3d.com/noticia/101507/escalado-cpu-geforce-rtx-5070.html",
+     "https://www.techspot.com/article/3084-nvidia-dlss-45-vs-amd-fsr-4/"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -79,6 +159,12 @@
    "experiment": "amd-recipe"
   }
  ],
- "log": [],
- "updated_at": "2026-12-18T19:49:11+03:00"
+ "log": [
+  {
+   "at": "2026-12-18T20:04:28+03:00",
+   "agent": "idea-researcher",
+   "msg": "أول يوم وصفة AMD: clip1 Power mode (explore، اختبار هوك اتهام لطيف، 6.8)، clip2 غلاء الكروت مع حجم الذاكرة $25 لكل GB (explore، اختبار هوك رقم صادم، 8.4)، clip3 RX 9060 XT ضد RTX 5060 مع معالج قديم (amd-recipe، TechSpot 2026-11-06، 7.7). بدون Apify. TechPowerUp رجّع 403. البنك: 23 احتياط، واحتياط الوصفة 2 بس من 3 (ما لقيت اختبار ثالث بآخر 60 يوم من مصدر معروف)."
+  }
+ ],
+ "updated_at": "2026-12-18T20:04:28+03:00"
 }

@@ -183,9 +183,13 @@
     "audio_trim": "noise burst after last word cut at 34.04 (25ms fade) + 1ms click at start silenced"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "needs_fix",
+    "rounds": 1,
+    "issues": [
+     "16.4-22.3s subtitle line 5: colon after Delivery renders at start of 2nd line (:Shader Delivery); remove colon from subs.txt/keep name unbroken",
+     "0-3.86s subtitle line 1 breaks between Compiling and shaders; bind with NBSP or break before Compiling",
+     "16.5-19.2s title Advanced Shader Delivery is much smaller than other titles; enlarge or split on two lines, keep centred"
+    ]
    },
    "media_url": null,
    "captions": {},
@@ -232,7 +236,12 @@
    "at": "2026-12-18T03:46:10+03:00",
    "agent": "producer",
    "msg": "clip3 (Compiling shaders + ASD): Puck gemini-3.8-flash-tts محاولة وحدة، كل المصطلحات صح بدون تعديل (الشيدرز، Compiling shaders، Advanced Shader Delivery، Xbox، Steam، Epic). قصّيت ضجة آخر الملف عند 34.04 وclick أول 1ms. END=34.42، final 34.43 ث، 9 لقطات (flood/wipe/whip بالتناوب)، اللقطة 2 خامة مو ظل وبدون 95%. check pass (0 off_center، 0 danger_zone)، ذروة -1.7 dB، بدون بطاقة نهاية."
+  },
+  {
+   "at": "2026-12-18T03:48:30+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 round1 needs_fix: subtitle bidi colon, Compiling/shaders wrap, small ASD title"
   }
  ],
- "updated_at": "2026-12-18T03:46:10+03:00"
+ "updated_at": "2026-12-18T03:48:30+03:00"
 }

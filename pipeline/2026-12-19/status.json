@@ -1,12 +1,12 @@
 {
  "publish_date": "2026-12-19",
  "timezone": "Asia/Riyadh",
- "batch_state": "planning",
+ "batch_state": "checked",
  "clips": [
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "windows-power-mode",
    "title": "جهازك قوي… بس ويندوز ماسكه؟ شيّك Power mode",
    "pillar": "مشكلة وحل",
@@ -36,11 +36,13 @@
    },
    "script": {
     "hook": "جهازك قوي، بس ويندوز ماسكه؟",
-    "words": 62,
-    "est_seconds": 27.5
+    "words": 67,
+    "est_seconds": 29.5
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: Microsoft Support و ASUS"
    },
    "production": {
     "status": "pending"
@@ -58,7 +60,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "gpu-price-per-gb",
    "title": "كرتك غلا 400 دولار… والسبب ذاكرته مو قوته",
    "pillar": "أخبار مشروحة",
@@ -91,11 +93,13 @@
    },
    "script": {
     "hook": "كرتك غلا خمسين بالمية، والسبب مو قوته.",
-    "words": 63,
-    "est_seconds": 27.9
+    "words": 64,
+    "est_seconds": 28.3
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: TechSpot / Hardware Unboxed و TrendForce"
    },
    "production": {
     "status": "pending"
@@ -113,7 +117,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "rx9060xt-vs-rtx5060-old-cpu",
    "title": "NVIDIA أسرع دايم؟ مع معالج قديم، RX 9060 XT يسبق RTX 5060",
    "pillar": "قرار شراء",
@@ -151,11 +155,13 @@
    },
    "script": {
     "hook": "NVIDIA أسرع دايم؟ مو دقيق.",
-    "words": 72,
-    "est_seconds": 31.8
+    "words": 74,
+    "est_seconds": 32.7
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 6,
+    "caption_source": "المصدر: TechSpot / Hardware Unboxed"
    },
    "production": {
     "status": "pending"
@@ -181,7 +187,12 @@
    "at": "2026-12-18T20:06:31+03:00",
    "agent": "script-writer",
    "msg": "كتبت سكربتات clip1 (Power mode, 62 كلمة) و clip2 (أسعار حسب الذاكرة, 63) و clip3 (وصفة AMD 9060 XT ضد 5060 مع 5600, 72)"
+  },
+  {
+   "at": "2026-12-18T20:13:13+03:00",
+   "agent": "fact-checker",
+   "msg": "الثلاثة معتمدة. clip1 (3 تعديلات: Plugged in، Energy saver بصياغة ممكن، برنامج الشركة يرجّع الوضع حسب ASUS، 67 كلمة). clip2 (تعديلين: سبب الغلاء صار طلب سيرفرات الذكاء الاصطناعي بمصدر TrendForce، والشاشة +50% فوق الرسمي، 64 كلمة). clip3 وصفة AMD (6 تعديلات: 12% صارت أسرع من RTX 5060 صراحة، و2% صارت متقاربين مع أسرع معالج، والحكم قوي بدل جديد لأن مع 7600 الفرق 8%، والرقم المقلوب ينتهي عند الكلمة 30، 74 كلمة). الاختبار TechSpot 2026-11-06 داخل 60 يوم. TechPowerUp 403 وما انعتمد."
   }
  ],
- "updated_at": "2026-12-18T20:06:31+03:00"
+ "updated_at": "2026-12-18T20:13:50+03:00"
 }

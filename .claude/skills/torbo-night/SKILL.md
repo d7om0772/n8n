@@ -38,7 +38,7 @@ argument-hint: "[trial]"
 ## 3) لكل مقطع بالترتيب (clip1 ثم clip2 ثم clip3)
 - إذا مرحلته `scheduled` أو `draft` أو `not_published`، تجاوزه (إعادة تشغيل).
 - **الخطوات:**
-  1. `producer`: "DATE=$DATE، clipN. أنتج المقطع (صوت Puck + فيديو) حسب تعليماتك."
+  1. `producer`: "DATE=$DATE، clipN. أنتج المقطع (صوت Puck + فيديو) حسب تعليماتك." وإذا للمقطع وسم وصفة في `status.py show` (`[amd-recipe]` أو `[explore]`)، اذكره في طلب المنتج والفاحص.
      - إذا `production.status = failed`، سجّل وانتقل للمقطع اللي بعده.
   2. `qa-publisher`: "DATE=$DATE، clipN، MODE=$MODE، ROUND=1."
   3. إذا رجع `needs_fix`:

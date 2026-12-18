@@ -9,9 +9,13 @@
   python3 scripts/status.py log  <date> <agent> <message>
   python3 scripts/status.py ready <date> production|publish        clips allowed into the next stage (JSON list)
 
+Experiment (config/settings.json -> experiment): init tags every clip with "experiment": the experiment slot gets the
+experiment name (e.g. "amd-recipe"), the other slots get "explore". No tag before start, for trial batches, or for batches
+dated after decided_on when decision == "revert". Until a decision is written the split keeps going.
+
 Clip stages: idea -> scripted -> checked (factcheck approved|rejected) -> produced -> qa (passed|needs_fix|failed) -> scheduled|draft|not_published
 """
-import json, os, sys
+import json, os, re, sys
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -32,6 +36,16 @@ def save(date, d):
     tmp = path(date) + ".tmp"
     json.dump(d, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.replace(tmp, path(date))
+
+
+def experiment_role(date, slot):
+    """Experiment tag for a new clip in batch `date` at `slot`, or None (see docstring)."""
+    e = S.get("experiment") or {}
+    if not e.get("name") or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date) or date < e.get("start", "9999"):
+        return None
+    if e.get("decision") == "revert" and date > (e.get("decided_on") or e.get("end", "")):
+        return None
+    return e["name"] if slot == e.get("slot") else e.get("other_clips", "explore")
 
 
 def clip(d, cid):
@@ -73,13 +87,16 @@ def main():
                                "idea": {}, "script": {}, "factcheck": {"status": "pending"},
                                "production": {"status": "pending"}, "qa": {"status": "pending", "rounds": 0, "issues": []},
                                "media_url": None, "captions": {}, "posts": {}})
+            role = experiment_role(date, times[i])
+            if role:
+                d["clips"][-1]["experiment"] = role
         save(date, d); print(path(date))
     elif cmd == "show":
         d = load(a[1])
         print(f"{d['publish_date']}  batch={d['batch_state']}")
         for c in d["clips"]:
             print(f"  {c['id']} {c['slot']} stage={c['stage']:<13} fc={c['factcheck'].get('status'):<9} prod={c['production'].get('status'):<8} "
-                  f"qa={c['qa'].get('status')}(r{c['qa'].get('rounds',0)})  {c.get('title') or ''}")
+                  f"qa={c['qa'].get('status')}(r{c['qa'].get('rounds',0)})  " + (f"[{c['experiment']}] " if c.get("experiment") else "") + (c.get("title") or ""))
     elif cmd == "get":
         d = load(a[1]); c = clip(d, a[2])
         print(json.dumps(getp(c, a[3]) if len(a) > 3 else c, ensure_ascii=False, indent=1))

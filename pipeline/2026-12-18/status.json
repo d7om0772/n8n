@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "sticky-keys-gaming",
    "title": "ضغطت Shift وسط اللعب وطلع لك مربع Sticky Keys؟ سكّره للأبد",
    "pillar": "مشكلة وحل",
@@ -51,13 +51,24 @@
     "final": "pipeline/2026-12-18/clip1/final.mp4"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797552669/torbo/2026-12-18/clip1-sticky-keys.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "98795799-87d2-4df1-b52b-304a990efd0e",
+     "scheduledAt": "2026-12-18T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "449bb7d1-2126-43e7-9dc8-b023347c9727",
+     "scheduledAt": "2026-12-18T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   },
   {
    "id": "clip2",
@@ -169,7 +180,12 @@
    "at": "2026-12-18T03:09:10+03:00",
    "agent": "producer",
    "msg": "clip1 (Sticky Keys) produced: Puck gemini-3.8-flash-tts, 2 attempts, used attempt 1 (attempt 2 'ضغطت على Shift' broke طلعك/للأبد, reverted; voice.txt unchanged). Full-scale TTS noise burst after the last word trimmed (voice 28.85 s). END 29.22 = last line 28.82 + 0.4, no end card; final 29.23 s 1080x1920 30fps, -13.5 LUFS, true peak -1.4 dBFS. 8 shots centred (flood/wipe/whip alternating), 11 title cards, 10 subtitles; build_clip check pass (0 violations, 0 off_center, 0 danger_zone)."
+  },
+  {
+   "at": "2026-12-18T03:11:30+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 passed r1; scheduled TikTok 98795799 + IG 449bb7d1 at 17:00+03:00"
   }
  ],
- "updated_at": "2026-12-18T03:09:10+03:00"
+ "updated_at": "2026-12-18T03:11:30+03:00"
 }

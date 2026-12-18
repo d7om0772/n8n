@@ -104,6 +104,28 @@
     "decided_on": null,
     "_decision_note": "المحلل يكتب decision = keep أو revert وdecided_on = تاريخ التقييم. keep: نكمل نفس التقسيم (23:00 وصفة، والباقي استكشاف). revert: الدفعات اللي تاريخها بعد decided_on ترجع للنظام الأول (بدون وسم). لين ما ينكتب القرار، التقسيم يكمل زي ما هو."
   },
+  "comments": {
+    "_note": "موظف الردود (قرار صاحب الحساب 2026-12-18). كل ساعتين يجلب تعليقات انستقرام ويرد عليها، ويجرب يجلب تعليقات تيك توك. تعليماته في .claude/agents/community-manager.md، والحماية في scripts/hooks/comment_guard.py.",
+    "enabled": true,
+    "interval_hours": 2,
+    "reply_platforms": [
+      "instagram"
+    ],
+    "probe_platforms": [
+      "tiktok"
+    ],
+    "_probe_note": "Schedulin ما يرجّع تعليقات تيك توك حالياً (أدوات التعليقات لفيسبوك وانستقرام وثريدز ويوتيوب). كل تشغيل يجرب، وإذا رجعت تعليقات ومكتوب فيها إن الرد مسموح، تنعامل مثل انستقرام.",
+    "activated_at": "2026-12-18T18:52:27+03:00",
+    "backlog_per_day": 1,
+    "_backlog_note": "التعليقات اللي وصلت قبل activated_at (19 تعليق) يُرد عليها كلها، بس تعليق واحد في اليوم بتوقيت الرياض (الأحدث أول)، عشان ما يكون سبام. الإخفاء ما له حد.",
+    "max_replies_per_hour": 20,
+    "max_reply_chars": 300,
+    "hide_classes": [
+      "مسيء",
+      "سبام"
+    ],
+    "log_dir": "logs/comments"
+  },
   "git": {
     "branch": "claude/zealous-sagan-5sycjz",
     "commit_after_each_run": true
@@ -132,12 +154,17 @@
     "analyst": {
       "model": "opus",
       "effort": "high"
+    },
+    "community-manager": {
+      "model": "sonnet",
+      "effort": "medium"
     }
   },
   "schedule": {
     "_note": "مهام Claude المجدولة في السحابة (توقيت الرياض). تغييرها يحتاج تعديل المهام نفسها، مو بس هذا الملف.",
     "torbo-evening": "يومياً 19:47",
     "torbo-night": "يومياً 02:49",
-    "torbo-report": "كل أحد 09:42"
+    "torbo-report": "كل أحد 09:42",
+    "torbo-comments": "كل ساعتين"
   }
 }

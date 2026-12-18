@@ -14,3 +14,5 @@ __pycache__/
 *.tmp
 node_modules/
 .env
+# comment ids -> account cache for comment_guard.py (local only)
+logs/comment_cache.json

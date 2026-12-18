@@ -49,7 +49,19 @@
       "mcp__Schedulin_MCP__get_analytics_by_platform",
       "mcp__Schedulin_MCP__get_top_posts",
       "mcp__Schedulin_MCP__get_post_analytics_summary",
-      "mcp__Schedulin_MCP__get_post_analytics_series"
+      "mcp__Schedulin_MCP__get_post_analytics_series",
+      "mcp__Schedulin_MCP__list_comments",
+      "mcp__Schedulin_MCP__reply_to_comment",
+      "mcp__Schedulin_MCP__hide_comment",
+      "mcp__Schedulin_MCP__update_comment",
+      "mcp__schedulin__list_comments",
+      "mcp__schedulin__reply_to_comment",
+      "mcp__schedulin__hide_comment",
+      "mcp__schedulin__update_comment",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__list_comments",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__reply_to_comment",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__hide_comment",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__update_comment"
     ],
     "deny": [
       "mcp__schedulin__delete_post",
@@ -82,7 +94,9 @@
       "mcp__Schedulin_MCP__update_post_tags",
       "mcp__Schedulin_MCP__delete_tag",
       "mcp__Schedulin_MCP__update_tag",
-      "mcp__Schedulin_MCP__delete_comment"
+      "mcp__Schedulin_MCP__delete_comment",
+      "mcp__schedulin__delete_comment",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__delete_comment"
     ]
   },
   "hooks": {
@@ -93,6 +107,16 @@
           {
             "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/publish_guard.py\"",
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*(reply_to_comment|hide_comment|delete_comment)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/comment_guard.py\"",
             "timeout": 30
           }
         ]
@@ -115,6 +139,16 @@
           {
             "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/post_ledger.py\"",
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*(list_comments|reply_to_comment|hide_comment)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/comment_ledger.py\"",
             "timeout": 30
           }
         ]

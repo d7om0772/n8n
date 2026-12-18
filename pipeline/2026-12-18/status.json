@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-18",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -144,7 +144,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "shader-compilation-asd",
    "title": "ليش اللعبة الجديدة تقول Compiling shaders وتنتظر دقايق؟",
    "pillar": "كيف يشتغل",
@@ -190,17 +190,24 @@
     ]
    },
    "qa": {
-    "status": "needs_fix",
-    "rounds": 1,
-    "issues": [
-     "16.4-22.3s subtitle line 5: colon after Delivery renders at start of 2nd line (:Shader Delivery); remove colon from subs.txt/keep name unbroken",
-     "0-3.86s subtitle line 1 breaks between Compiling and shaders; bind with NBSP or break before Compiling",
-     "16.5-19.2s title Advanced Shader Delivery is much smaller than other titles; enlarge or split on two lines, keep centred"
-    ]
+    "status": "passed",
+    "rounds": 2,
+    "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797555603/torbo/2026-12-18/clip3-shader-compiling.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "9922ab2b-dd3e-4005-8c8b-1cfdb26a41cb",
+     "scheduledAt": "2026-12-18T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "b25b7eaf-752d-463b-bf8a-fa3f0a2e4f02",
+     "scheduledAt": "2026-12-18T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   }
  ],
  "log": [
@@ -253,7 +260,12 @@
    "at": "2026-12-18T03:58:01+03:00",
    "agent": "producer",
    "msg": "clip3 fix r1: subs line 1 (Compiling shaders unbroken via NBSP), subs line 5 (colon -> comma, Advanced Shader Delivery unbroken on its own line), title ASD split in two lines at 84px. Voice untouched. check pass (0 violations/off_center/danger_zone), final.mp4 34.43s 1080x1920 30fps, -13.7 LUFS. Note: NBSP needed a 2-line engine tweak in clip3 video.html (template subWrap splits on NBSP)."
+  },
+  {
+   "at": "2026-12-18T04:00:24+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 qa passed r2; scheduled TikTok+IG 23:00 (+03:00)"
   }
  ],
- "updated_at": "2026-12-18T03:58:01+03:00"
+ "updated_at": "2026-12-18T04:00:51+03:00"
 }

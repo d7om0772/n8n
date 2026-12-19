@@ -168,7 +168,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "rx9060xt-vs-rtx5060-old-cpu",
    "title": "NVIDIA أسرع دايم؟ مع معالج قديم، RX 9060 XT يسبق RTX 5060",
    "pillar": "قرار شراء",
@@ -215,7 +215,29 @@
     "caption_source": "المصدر: TechSpot / Hardware Unboxed"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 34.9,
+    "tts_model": "gemini-2.5-flash-preview-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 3,
+    "pron_fixes": [
+     "line 7 (verdict): comma after RX -> \"خذ RX، تسعة آلاف وستين XT.\" (attempts 1-2 on gemini-3.8 rushed the number and whisper heard RX 960 XT; attempt 3 heard RX 9060 XT both times; subs.txt without the comma, meaning unchanged)"
+    ],
+    "voice_fixes": [
+     "attempt 3 fell back to gemini-2.5-flash-preview-tts and ran 37.13 s; time-stretched with ffmpeg atempo=1.07 (pitch kept) to 34.71 s, names re-checked with whisper after the stretch",
+     "no start click and no tail noise burst on this model (first 10 ms at -50 dB, clean decay after the last word)"
+    ],
+    "end_s": 34.9,
+    "speech_end_s": 34.5,
+    "twist_ends_s": 13.07,
+    "engine_tweaks": [
+     "subWrap keeps NBSP-joined words together (Ryzen 5 5600, RX 9060 XT, RTX 5060/5070)",
+     "subtitle line without Arabic is laid out LTR"
+    ],
+    "page_check": "pass (0 violations, off_center 0, danger_zone 0)",
+    "loudness": "-13.1 LUFS, true peak -1.2 dBFS",
+    "final": "pipeline/2026-12-19/clip3/final.mp4"
    },
    "qa": {
     "status": "pending",
@@ -263,7 +285,12 @@
    "at": "2026-12-19T03:41:47+03:00",
    "agent": "qa-publisher",
    "msg": "clip2 passed r1; scheduled TikTok ed6fd9a4 + IG 05f9993e at 20:00"
+  },
+  {
+   "at": "2026-12-19T04:14:39+03:00",
+   "agent": "producer",
+   "msg": "clip3 (amd-recipe, RX 9060 XT 8GB vs RTX 5060 with Ryzen 5 5600): final.mp4 34.90 s (END 34.90 = last word 34.50 + 0.4), 1080x1920 30fps, -13.1 LUFS / -1.2 dBTP. Puck, 3 attempts: 1-2 on gemini-3.8-flash-tts rushed 'RX تسعة آلاف وستين XT' (whisper unprompted: RX 960 XT, twice in attempt 1, in the verdict in attempt 2); attempt 3 with a comma after RX in the verdict ran on gemini-2.5-flash-preview-tts (3.8 did not answer), both RX 9060 XT right, Ryzen 5 5600 right in all three; it was 37.13 s so time-stretched x1.07 (atempo) to 34.71 s. +12% ends at 13.07 s. 8 shots: two fixed sides (RTX 5060 blue, RX 9060 XT 8GB violet, RTX 5070 cyan reference), bars old->new, ember only on the +12% overhang and badge (soft_hit + camera push at 12.14), CPU die flips to 9800X3D for the 2%, DLSS picture sharpens, verdict = two capsules on a scale that levels, ends after the last word. No prices, no logos/brand colours. Subs NBSP + LTR-line tweak in this page only. check pass (0 off_center/danger_zone), qa_video pre-check pass."
   }
  ],
- "updated_at": "2026-12-19T03:41:47+03:00"
+ "updated_at": "2026-12-19T04:14:39+03:00"
 }

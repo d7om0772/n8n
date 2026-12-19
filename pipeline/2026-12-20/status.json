@@ -1,12 +1,12 @@
 {
  "publish_date": "2026-12-20",
  "timezone": "Asia/Riyadh",
- "batch_state": "planning",
+ "batch_state": "checked",
  "clips": [
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "windows-update-99-percent-fix",
    "title": "تحديث ويندوز يوقف عند 99% ويفشل؟ لا تفرمت جهازك",
    "pillar": "مشكلة وحل",
@@ -37,11 +37,13 @@
    },
    "script": {
     "hook": "لا تفرمت جهازك عشان تحديث ويندوز.",
-    "words": 66,
-    "est_seconds": 29.2
+    "words": 63,
+    "est_seconds": 27.9
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: Microsoft (Windows Release Health ودعم مايكروسوفت)"
    },
    "production": {
     "status": "pending"
@@ -59,7 +61,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "gpu-driver-before-after",
    "title": "تعريف كرتك الجديد ما يسرّع كرتك… بس يسرّع لعبتك الجديدة",
    "pillar": "كسر خرافة",
@@ -89,11 +91,13 @@
    },
    "script": {
     "hook": "تعريف الكرت الجديد ما يسرّع كرتك.",
-    "words": 69,
-    "est_seconds": 30.5
+    "words": 73,
+    "est_seconds": 32.3
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: ComputerBase و TheFPSReview"
    },
    "production": {
     "status": "pending"
@@ -111,7 +115,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "am4-vs-am5-5800x3d-9800x3d",
    "title": "AM4 انتهى؟ 5800X3D ضد 9800X3D",
    "pillar": "قرار شراء",
@@ -148,11 +152,13 @@
    },
    "script": {
     "hook": "AM4 انتهى؟ مو دقيق.",
-    "words": 68,
-    "est_seconds": 30.1
+    "words": 67,
+    "est_seconds": 29.7
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: TechSpot"
    },
    "production": {
     "status": "pending"
@@ -178,7 +184,12 @@
    "at": "2026-12-19T20:04:53+03:00",
    "agent": "script-writer",
    "msg": "كتبت 3 سكربتات: clip1 66 كلمة، clip2 69، clip3 68 (amd-recipe)"
+  },
+  {
+   "at": "2026-12-19T20:09:49+03:00",
+   "agent": "fact-checker",
+   "msg": "الثلاثة معتمدة. clip1 تعديل 1 (تحذير Reset this PC صار من مايكروسوفت نفسها بدل Windows Latest، 63 كلمة). clip2 تعديلات 3 (بعد قرابة سنتين، و126=126 متوسط 15 لعبة بدون راي تريسنق، ونص شاشة Forza على RTX 5080 وتعريفات 2026، 73 كلمة). clip3 تعديل 1 (35% صارت الثلث تقريباً لأن Ultra 33%، 67 كلمة)، والوصفة تتحقق: TechSpot 2026-12-09، 14 لعبة، 1080p، RTX 5090، CoD MW4 Extreme نفس المتوسط."
   }
  ],
- "updated_at": "2026-12-19T20:04:53+03:00"
+ "updated_at": "2026-12-19T20:10:17+03:00"
 }

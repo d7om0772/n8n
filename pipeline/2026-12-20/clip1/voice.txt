@@ -4,4 +4,4 @@
 ما اشتغل الإصلاح؟ افتح Settings، System، Recovery.
 اضغط Fix problems using Windows Update، وبعدها Reinstall now.
 حسب مايكروسوفت، برامجك وملفاتك وإعداداتك تبقى.
-وحسب Windows Latest، لا تختار Reset this PC من نفس الصفحة، لأنه يمسح برامجك.
+ولا تختار Reset this PC من نفس الصفحة، لأنه يمسح برامجك.

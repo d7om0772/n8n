@@ -1,0 +1,7 @@
+لا تفرمت جهازك عشان تحديث ويندوز.
+التحديث يوصل تسعة وتسعين بالمية ويفشل؟ هذي مشكلة رسمية في تحديث ديسمبر.
+أول شي: Settings، Windows Update، Check for updates. ويندوز يحاول يصلح نفسه.
+ما اشتغل الإصلاح؟ افتح Settings، System، Recovery.
+اضغط Fix problems using Windows Update، وبعدها Reinstall now.
+حسب مايكروسوفت، برامجك وملفاتك وإعداداتك تبقى.
+ولا تختار Reset this PC من نفس الصفحة، لأنه يمسح برامجك.

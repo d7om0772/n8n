@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "windows-power-mode",
    "title": "جهازك قوي… بس ويندوز ماسكه؟ شيّك Power mode",
    "pillar": "مشكلة وحل",
@@ -45,7 +45,19 @@
     "caption_source": "المصدر: Microsoft Support و ASUS"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 33.17,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "pron_fixes": [
+     "line 9: يرجع لحاله؟ -> يرجع من نفسه؟ (attempt 1 heard as يرجع الحالة؟; same meaning, subs.txt and script.md updated)"
+    ],
+    "audio_trim": "1 ms click at the start silenced (first 60 samples) + noise burst after the last word cut at 32.80 (30 ms fade); voice peak -1.0 dBFS",
+    "subs_nbsp": "Latin names joined with NBSP in subs.txt (Power mode, Power and battery, Best performance, Plugged in, Energy saver)",
+    "engine_tweak": "same 2-line subtitle tweak as 2026-12-18 clip3, this page only: subWrap keeps NBSP-joined words together; a subtitle line with no Arabic letters (Best performance.) is drawn LTR",
+    "check": "pass (0 violations, off_center 0, danger_zone 0)",
+    "loudness": "-13.3 LUFS, true peak -1.0 dBFS"
    },
    "qa": {
     "status": "pending",
@@ -192,7 +204,12 @@
    "at": "2026-12-18T20:13:13+03:00",
    "agent": "fact-checker",
    "msg": "الثلاثة معتمدة. clip1 (3 تعديلات: Plugged in، Energy saver بصياغة ممكن، برنامج الشركة يرجّع الوضع حسب ASUS، 67 كلمة). clip2 (تعديلين: سبب الغلاء صار طلب سيرفرات الذكاء الاصطناعي بمصدر TrendForce، والشاشة +50% فوق الرسمي، 64 كلمة). clip3 وصفة AMD (6 تعديلات: 12% صارت أسرع من RTX 5060 صراحة، و2% صارت متقاربين مع أسرع معالج، والحكم قوي بدل جديد لأن مع 7600 الفرق 8%، والرقم المقلوب ينتهي عند الكلمة 30، 74 كلمة). الاختبار TechSpot 2026-11-06 داخل 60 يوم. TechPowerUp 403 وما انعتمد."
+  },
+  {
+   "at": "2026-12-19T03:12:01+03:00",
+   "agent": "producer",
+   "msg": "clip1 (power-mode) produced: final.mp4 33.17s 1080x1920 30fps, -13.3 LUFS / -1.0 dBTP. Voice Puck gemini-3.8-flash-tts, attempt 3 of 3 (line 9 'يرجع لحاله؟' -> 'يرجع من نفسه؟' after whisper heard 'الحالة'; 'ماي أسوس' heard as My Asus in attempts 1 and 3, My Access in 2). Click at start + noise burst after last word trimmed. 8 shots, check pass (0 violations/off_center/danger_zone). subs: NBSP in Latin names + clip3's 2-line subWrap/LTR tweak in this page."
   }
  ],
- "updated_at": "2026-12-18T20:13:50+03:00"
+ "updated_at": "2026-12-19T03:12:01+03:00"
 }

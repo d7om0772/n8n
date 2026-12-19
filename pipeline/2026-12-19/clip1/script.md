@@ -25,7 +25,7 @@
 | 6 | اختر Power mode، وبعدها Best performance. | Best performance | المؤشر يتحرك للأداء مع chime، والكلمة برتقالي | 3.0 |
 | 7 | في اللابتوب اخترها تحت Plugged in، لأن الأداء يستهلك بطارية أكثر. | Plugged in | أيقونة شاحن وبطارية تنزل أسرع | 4.5 |
 | 8 | ما تقدر تغيّره؟ ممكن Energy saver شغّال. | Energy saver | قفل صغير على العداد | 2.8 |
-| 9 | يرجع لحاله؟ برنامج الشركة مثل ماي أسوس ممكن يغيّره. | برنامج الشركة (MyASUS) | المؤشر يرجع لحاله وسهم دائري صغير | 3.5 |
+| 9 | يرجع من نفسه؟ برنامج الشركة مثل ماي أسوس ممكن يغيّره. | برنامج الشركة (MyASUS) | المؤشر يرجع لحاله وسهم دائري صغير | 3.5 |
 
 ## الحقائق للتحقق
 1. المسار والأسماء بالحرف في Windows 11 الحالي: Settings > System > Power & battery > Power mode (وفي المكتبي ممكن "Power")، والخيارات Best power efficiency / Balanced / Best performance (Microsoft Support "Power settings in Windows 11").
@@ -42,3 +42,6 @@ est_seconds: 29.5
 - سطر 7: "اضبطها وهو على الشاحن" ← "اخترها تحت Plugged in" (ويندوز 11 فيه خيار منفصل لـ Plugged in و On battery حسب Microsoft Support).
 - سطر 8: "غالباً Energy saver شغّال، أو برنامج الشركة ماسكه" ← سطرين: Energy saver يقفل الإعداد (Microsoft Learn)، وبرنامج الشركة مثل MyASUS ممكن يرجّع الوضع (ASUS FAQ). "غالباً" صارت "ممكن" لأن ما فيه مصدر للنسبة.
 - التفاصيل في factcheck.md و ../sources.md.
+
+## تعديلات الإنتاج (2026-12-19)
+- سطر 9 (نطق فقط، نفس المعنى): "يرجع لحاله؟" ← "يرجع من نفسه؟". في محاولة الصوت الأولى whisper سمعها "يرجع الحالة؟". التفاصيل في docs/pronunciation.md. subs.txt مكتوب بنفس الصياغة.

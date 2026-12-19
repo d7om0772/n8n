@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "windows-update-99-percent-fix",
    "title": "تحديث ويندوز يوقف عند 99% ويفشل؟ لا تفرمت جهازك",
    "pillar": "مشكلة وحل",
@@ -35,7 +35,11 @@
      "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "لا تفرمت جهازك عشان تحديث ويندوز.",
+    "words": 66,
+    "est_seconds": 29.2
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -55,7 +59,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "gpu-driver-before-after",
    "title": "تعريف كرتك الجديد ما يسرّع كرتك… بس يسرّع لعبتك الجديدة",
    "pillar": "كسر خرافة",
@@ -83,7 +87,11 @@
      "https://www.thefpsreview.com/2026/12/05/nvidia-geforce-game-ready-driver-2026-performance-review/5/"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "تعريف الكرت الجديد ما يسرّع كرتك.",
+    "words": 69,
+    "est_seconds": 30.5
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -103,7 +111,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "am4-vs-am5-5800x3d-9800x3d",
    "title": "AM4 انتهى؟ 5800X3D ضد 9800X3D",
    "pillar": "قرار شراء",
@@ -138,7 +146,11 @@
      "https://playboard.co/en/channel/UCI8iQa1hv7oV_Z8D35vVuSg"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "AM4 انتهى؟ مو دقيق.",
+    "words": 68,
+    "est_seconds": 30.1
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -161,7 +173,12 @@
    "at": "2026-12-19T20:03:03+03:00",
    "agent": "idea-researcher",
    "msg": "ثاني يوم وصفة AMD: clip1 تحديث ديسمبر يوقف عند 99% وحل مايكروسوفت الرسمي Reinstall now (explore، اختبار هوك نهي مباشر، 8.0)، clip2 تعريف الكرت ما يسرّع الكرت بالمتوسط بس يسرّع اللعبة الجديدة (explore، اختبار شكل قبل وبعد، ComputerBase 18/12، 7.6)، clip3 AM4 ضد AM5 5800X3D ضد 9800X3D (amd-recipe، TechSpot 2026-12-09، AMD ضد AMD، و NVIDIA ضد AMD باقية 1 من 3، 7.7). بدون Apify. البنك: 22 احتياط، واحتياط الوصفة 4 (رجع فوق 3، وفكرة i3 ضد 5500F تطلع من النافذة بعد 21/12)."
+  },
+  {
+   "at": "2026-12-19T20:04:53+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت 3 سكربتات: clip1 66 كلمة، clip2 69، clip3 68 (amd-recipe)"
   }
  ],
- "updated_at": "2026-12-19T20:03:03+03:00"
+ "updated_at": "2026-12-19T20:04:53+03:00"
 }

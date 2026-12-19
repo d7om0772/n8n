@@ -1,0 +1,290 @@
+{
+ "publish_date": "2026-12-15",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "done",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "scheduled",
+   "slug": "task-manager-cpu-speed-bug",
+   "title": "Task Manager يقول معالجك واقف على سرعة وحدة؟ خلل عرض، مو عطل",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.8,
+    "demand": 6,
+    "timing": 10,
+    "motion": 8,
+    "why": "مايكروسوفت أكدت في Release Health (2026-12-11) إن Task Manager يعرض سرعة المعالج ثابتة بعد تحديث نوفمبر/ديسمبر، وإنه خلل عرض بس والأداء سليم، والإصلاح ما نزل. تغطية Windows Latest و Tom's Hardware و Neowin هالأسبوع، وعربياً ما انتشر (‎@al3mdah10 جاب 397 فقط).",
+    "facts_to_verify": [
+     "تأكيد مايكروسوفت بتاريخ 2026-12-11 ونصها إن الخلل في قراءة Task Manager بس وما يأثر على الأداء",
+     "رقم التحديث المسبب (KB5132057 في 25H2/26H2، ويختلف في 24H2 و26H1) والأفضل ما ينذكر في الصوت",
+     "هل الخلل باقي بعد تحديث ديسمبر 8/12",
+     "الإصدارات المتأثرة 24H2 و25H2 و26H1 و26H2",
+     "إن أدوات المراقبة الثانية تعرض السرعة صح (من نص مايكروسوفت)",
+     "الإصلاح مخطط في تحديث قادم"
+    ],
+    "sources": [
+     "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+     "https://www.windowslatest.com/2026/12/12/its-not-just-you-if-your-windows-11-pc-looks-underclocked-after-the-december-2026-update-its-a-task-manager-cpu-speed-bug-that-even-this-weeks-emergency-update-didnt-fix/",
+     "https://www.neowin.net/news/windows-11-task-manager-cpu-speed-bug-confirmed-by-microsoft/"
+    ]
+   },
+   "script": {
+    "hook": "معالجك مو مخنوق، الرقم اللي تشوفه غلط.",
+    "words": 95,
+    "est_seconds": 43.2
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: Microsoft (Windows Release Health)"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 43.07,
+    "voice_s": 40.34,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "pron_fixes": [
+     "HWiNFO -> إتش دبليو إنفو"
+    ],
+    "loudness_lufs": -13.6,
+    "final": "pipeline/2026-12-15/clip1/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797293267/torbo/2026-12-15/clip1-task-manager-cpu-speed-bug.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "08d65d50-b57b-4795-8ee8-965c81282864",
+     "scheduledAt": "2026-12-15T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "92deb141-ca9a-4328-9f05-fb15685930c6",
+     "scheduledAt": "2026-12-15T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "scheduled",
+   "slug": "gta6-pc-fake-downloads",
+   "title": "شفت GTA 6 شغالة على PC؟ هذي نسخة مسرّبة، والتحميلات فيروسات",
+   "pillar": "كسر خرافة / تحذير",
+   "idea": {
+    "score": 9.1,
+    "demand": 10,
+    "timing": 10,
+    "motion": 7,
+    "why": "مقاطع GTA 6 على PC منتشرة هالأسبوع: ‎@basharkk جاب 75,508 اليوم 14/12، و‎@kenryutech جاب 244,559، و‎@kyoraku_.shinsui جاب 82,182، و‎@lush.tech جاب 471,992. Rockstar ما أعلنت PC، واللي بالمقاطع port غير رسمي (Project Leonida) من نسخة Xbox مسرّبة شالته Take-Two بـ DMCA مع 3,007 مستودع، والتحميلات المزيفة فيها برامج سرقة (Huntress و TechRadar و McAfee و Malwarebytes).",
+    "facts_to_verify": [
+     "إطلاق GTA 6 في 19/11/2026 على PS5 و Xbox Series X|S بس (موقع Rockstar الرسمي)",
+     "ما فيه إعلان PC رسمي، وتقرير الربع الأول 2027 إشاعة",
+     "شكوى DMCA من Take-Two على Project Leonida في GitHub بتاريخ 2026-11-24 وعدد المستودعات 3,007",
+     "المثبّتات المزيفة تنشر infostealers و backdoors",
+     "ملف 113GB اللي 99.99% أصفار وفيه فيروس صغير",
+     "(اختياري) رقم Kaspersky 27,416 من المصدر الأصلي"
+    ],
+    "sources": [
+     "https://decrypt.co/383935/take-two-hits-gta-6-pc-port-leonida-takedown-3007-github-repos",
+     "https://huntress.com/blog/gta-vi-malware",
+     "https://techradar.com/pro/security/fake-gta-vi-pc-installers-seen-distributing-infostealers-and-backdoors",
+     "https://techradar.com/pro/of-course-this-fake-gta-vi-iso-download-is-malware-testers-reveal-113gb-download-is-99-99-empty-zeroes-with-a-tiny-virus-attached",
+     "https://www.pcgamer.com/no-gta-6-pc-release-announced"
+    ],
+    "rules": "بدون أي لقطة من اللعبة أو شعارها أو شعار Rockstar، وبدون أي إيحاء بالقرصنة"
+   },
+   "script": {
+    "hook": "شفت GTA 6 شغالة على PC؟",
+    "words": 108,
+    "est_seconds": 49.1
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: Rockstar Games و Huntress و TechRadar"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 49.17,
+    "voice_s": 46.47,
+    "tts_model": "gemini-2.5-flash-preview-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_take": 1,
+    "pron_fixes": [],
+    "pron_notes": [
+     "TechRadar/Take-Two/GitHub/Steam/Rockstar/PS5/Xbox/GTA 6 OK بالحروف اللاتينية",
+     "whisper يسمع \"بشكوى حقوق\" = \"بشك وحقوق\" (حدود كلمة، المعنى واضح بالسياق)؛ جربنا \"حقوق نشر\" في محاولتين وطلعت أسوأ، فاعتمدنا النص الأصلي"
+    ],
+    "loudness_lufs": -13.4,
+    "final": "pipeline/2026-12-15/clip2/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797314283/torbo/2026-12-15/clip2-gta6-pc-fake-leak.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "fc5269b4-0fa4-4cf8-a5b2-0f91241646d2",
+     "scheduledAt": "2026-12-15T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "1b154d9d-954d-406d-b2d2-8cab49ad865c",
+     "scheduledAt": "2026-12-15T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "policy_violation": {
+    "platform": "tiktok",
+    "at": "2026-12-15T20:00:00+03:00",
+    "restriction_until": "2026-12-18T20:00:00+03:00",
+    "note": "TikTok flagged the video; posting restricted 3 days"
+   }
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "scheduled",
+   "slug": "ram-one-vs-two-sticks",
+   "title": "32GB بشريحة وحدة ولا شريحتين؟ نفس الحجم، مو نفس السرعة",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 8.0,
+    "demand": 8,
+    "timing": 7,
+    "motion": 9,
+    "why": "‎@linkipite (1, 2 ou 4 barrettes) جاب 144,460 و2,894 حفظ (8/12)، و‎@slm9ny قيّم أحجام الرام وجاب 15,010 (13/12)، ومقاطع الرام عندنا ناجحة (شريت رام 6000؟ 530 و14 حفظ). أزمة الأسعار تخلي الناس يشترون شريحة وحدة. زاوية جديدة: عدد الشرائح ومكانها، مو XMP.",
+    "facts_to_verify": [
+     "منصات AM5 و Intel LGA 1851 المكتبية dual-channel",
+     "قناة وحدة = نص عرض النطاق النظري (Crucial أو Kingston)",
+     "AMD Ryzen 9000 رسمياً: 2x1R DDR5-5600 و 4x1R DDR5-3600",
+     "سرعة Intel Core Ultra 200S مع 1DPC و 2DPC (ark.intel.com) أو نكتفي بـ AMD",
+     "المنافذ A2/B2 من دليل مذربورد معروف، بصياغة: غالباً وشيّك دليل لوحتك",
+     "أي رقم فريمات لازم من مراجعة منشورة وإلا ما ينقال"
+    ],
+    "sources": [
+     "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x.html",
+     "https://www.kingston.com/en/blog/gaming/amd-ryzen-ddr5-memory-guide"
+    ],
+    "no_repeat": "لا تعيد شرح XMP/JEDEC (منشور 20/11 و 5/12)"
+   },
+   "script": {
+    "hook": "32GB رام، شريحة وحدة ولا شريحتين؟",
+    "words": 119,
+    "est_seconds": 54.1
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: AMD و Intel و Tom's Hardware"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 51.23,
+    "voice_s": 48.54,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_take": 1,
+    "pron_fixes": [],
+    "pron_notes": [
+     "DDR5 / AMD / رايزن تسعة آلاف / إيه تو وبي تو / اثنين وثلاثين قيقا: صح بدون تعديل",
+     "تيربو: الأولى تربو (اعتمدناها)، الثانية تيرو، الثالثة التربع"
+    ],
+    "loudness_lufs": -14.2,
+    "final": "pipeline/2026-12-15/clip3/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797328547/torbo/2026-12-15/clip3-ram-one-or-two-sticks.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "45d6383b-669e-40a3-80e2-dfb0541c4643",
+     "scheduledAt": "2026-12-15T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "575c0d59-ebbe-4bf6-b20d-683282ffbf3c",
+     "scheduledAt": "2026-12-15T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-14T21:42:52+03:00",
+   "agent": "idea-researcher",
+   "msg": "اخترت 3: clip1 17:00 خلل Task Manager بسرعة المعالج (7.8)، clip2 20:00 GTA 6 على PC نسخة مسرّبة والتحميلات فيروسات (9.1)، clip3 23:00 شريحة رام وحدة ولا شريحتين (8.0). البنك 21 فكرة احتياط. تيك توك: 4 بحوث SA و5 منافسين رجعت. ما اكتمل: نتائج يوتيوب وبحث تيك توك الإنجليزي (قراءة نتيجة التشغيل انرفضت صلاحياً)، وسحب حساب .torbo انرفض. كمّلت بـ WebSearch."
+  },
+  {
+   "at": "2026-12-14T21:44:20+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت سكربت وvoice لـ clip1 (95 كلمة) و clip2 (106) و clip3 (119)"
+  },
+  {
+   "at": "2026-12-14T21:49:32+03:00",
+   "agent": "fact-checker",
+   "msg": "اعتمدت الثلاثة. clip1: معتمد بدون تعديل (Microsoft Release Health تأكد الخلل وإنه عرض بس والإصلاح جاي). clip2: معتمد بتعديلين ('أبداً' صارت 'للحين' عن إعلان PC، وملف 113GB منسوب لـ TechRadar)، 108 كلمة. clip3: معتمد بدون تعديل (AMD و Intel و Tom's Hardware و ASUS/ASRock). المصادر في sources.md."
+  },
+  {
+   "at": "2026-12-15T03:05:52+03:00",
+   "agent": "producer",
+   "msg": "clip1 produced: Puck (gemini-3.8-flash-tts) 2 attempts, HWiNFO respelled 'إتش دبليو إنفو' (was heard 'HW Info 60'); voice 40.34s, final 43.07s 1080x1920 30fps, -13.6 LUFS, peak -1.0 dBFS; 9 shots (whip/flood/wipe varied), 22 text cards, check pass (0 violations)."
+  },
+  {
+   "at": "2026-12-15T08:35:11+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 passed r1, scheduled TikTok+IG 17:00"
+  },
+  {
+   "at": "2026-12-15T08:56:23+03:00",
+   "agent": "producer",
+   "msg": "clip2 (GTA 6 PC fake downloads): final.mp4 49.17s, Puck via gemini-2.5-flash-preview-tts (3 takes, kept take 1 with the fact-checked text unchanged), -13.4 LUFS, 8 shots glass light, check pass 0 violations. No GTA/Rockstar logos or game footage, names as plain text only. Pronunciation notes added to docs/pronunciation.md."
+  },
+  {
+   "at": "2026-12-15T12:27:52+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 qa passed r1; scheduled TikTok+IG 20:00"
+  },
+  {
+   "at": "2026-12-15T12:32:21+03:00",
+   "agent": "orchestrator",
+   "msg": "night (session 01HkQMRR): clip1+clip2 scheduled; clip3 producer stopped mid-way (voice done, scene not built) at owner/parent request, handed to new runner session"
+  },
+  {
+   "at": "2026-12-15T12:53:48+03:00",
+   "agent": "producer",
+   "msg": "clip3 produced from scratch: new Puck voice (gemini-3.8-flash-tts, 3 takes with the same text, take 1 chosen: all tech terms heard right, brand heard as تربو), 9 glass shots (wipe/flood/whip), check pass (0 violations), final.mp4 51.23 s, -14.2 LUFS. No pronunciation edits to voice.txt; notes added to docs/pronunciation.md."
+  },
+  {
+   "at": "2026-12-15T12:56:06+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 qa passed r1; scheduled TikTok+IG 23:00 Riyadh"
+  },
+  {
+   "at": "2026-12-15T20:33:12+03:00",
+   "agent": "manager",
+   "msg": "تيك توك سجّل مخالفة على clip2 (GTA 6 نسخة مسرّبة) الساعة 20:00 وقيّد النشر على .torbo لين 2026-12-18 20:00. صار فيه account_holds لتيك توك، ومواضيع القرصنة والتسريبات انمنعت في brand.md."
+  }
+ ],
+ "updated_at": "2026-12-15T20:33:12+03:00"
+}

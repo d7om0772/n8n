@@ -1,0 +1,272 @@
+{
+ "publish_date": "2026-12-17",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "done",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "scheduled",
+   "slug": "fps-drops-thermal-throttling",
+   "title": "الفريمات تنزل بعد دقايق لعب؟ جهازك يخفّض سرعته عشان الحرارة",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.5,
+    "demand": 9,
+    "timing": 5,
+    "motion": 8,
+    "why": "مشكلة يعيشها كل لاعب: cazasouq جاب 151,471 مشاهدة و10,945 حفظ بنفس الشكوى، وأعلى 3 حفظ عندنا كلها مشكلة وحل بمسار أزرار. الزاوية: الجهاز يخفّض سرعته بنفسه (throttling) حسب Intel، والفحص من Task Manager. بدون منحنى المراوح (30/11) ولا قراءة سرعة المعالج (15/12) ولا الطفي (25/11).",
+    "sources": [
+     "http://www.intel.com/content/www/us/en/support/articles/000088048/processors.html",
+     "https://www.tiktok.com/@cazasouq/video/7718849958849350964"
+    ],
+    "facts_to_verify": [
+     "تعريف Intel للـ throttling (تنزيل السرعة فوق TJ Max) وخطواته: مبرد متوافق ومركّب صح، معجون حراري، مراوح شغالة، تهوية الكيس، واللابتوب يراجع الشركة (Intel 000088048)",
+     "إن كروت الشاشة كمان تنزّل سرعتها عند حد الحرارة: من مصدر رسمي NVIDIA أو AMD، وإلا نقول المعالج بس",
+     "مكان GPU temperature في Task Manager: Performance ثم GPU، للكروت المنفصلة بس، من Windows 10 2004",
+     "Ctrl + Shift + Esc يفتح Task Manager (Microsoft Support)",
+     "نصيحة سطح اللابتوب الصلب وفتحات الهوا من صفحة دعم رسمية لشركة لابتوب، وإلا تنشال",
+     "بدون أرقام حرارة إلا من صفحة مواصفات رسمية، والتنظيف والجهاز طافي ومفصول"
+    ]
+   },
+   "script": {
+    "hook": "الفريمات زينة وبعد دقايق تطيح؟",
+    "words": 111,
+    "est_seconds": 50.5
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 7,
+    "caption_source": "المصدر: Intel و NVIDIA و Microsoft و Lenovo"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 56.0,
+    "voice_s": 53.3,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 2,
+    "pron_fixes": [
+     "يحمى الجهاز -> يسخن الجهاز (انسمعت يحمل جهاز)"
+    ],
+    "subs": 23,
+    "check": "pass",
+    "final": "pipeline/2026-12-17/clip1/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797467598/torbo/2026-12-17/clip1-fps-throttling.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "732b1c70-9d3c-4dd2-9138-cfc179e2ecb7",
+     "scheduledAt": "2026-12-17T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "9c58edc0-364a-4fea-aeed-22776b7f07cc",
+     "scheduledAt": "2026-12-17T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "scheduled",
+   "slug": "ram-prices-chips-vs-kits",
+   "title": "أسعار شرائح الرام نزلت 5 أسابيع… ليش الطقم ما رخص؟",
+   "pillar": "أخبار مشروحة",
+   "idea": {
+    "score": 8.3,
+    "demand": 8,
+    "timing": 9,
+    "motion": 8,
+    "why": "أزمة الرام أقوى موضوع أسعار هالشهر (مقاطع منافسين 61-142 ألف مشاهدة، ومقطع الرام عندنا 1,261 في انستقرام). الجديد هالأسبوع: أسعار الشرائح الفورية نزلت 5 أسابيع بس الأطقم في أعلى سعر، والـ 16 شريحة اللي داخل طقم 32GB سعرها الفوري حوالي 900 دولار، أكثر من الطقم كامل. مسموحة من 17/12 (آخر مقطع رام 15/12).",
+    "sources": [
+     "https://notebookcheck.net/DDR5-chip-prices-fall-for-five-weeks-in-a-row-but-don-t-get-your-hopes-up.1473946.0.html",
+     "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html",
+     "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/",
+     "https://www.tomshardware.com/pc-components/ram/ram-price-index-2026-lowest-price-on-ddr5-and-ddr4-memory-of-all-capacities"
+    ],
+    "facts_to_verify": [
+     "أرخص طقم 32GB DDR5-6000 حوالي 430-440 دولار في ديسمبر 2026، وحوالي 6 أضعاف أقل سعر سابق 72 دولار (تتبع Tom's Hardware عبر Notebookcheck 6/12)، والأرقام لأمريكا",
+     "أسعار شرائح DDR5 الفورية نزلت 5 أسابيع ورا بعض: 56.17 دولار لشريحة 16-Gbit يوم 9/12، و-5.9% في 4 أسابيع، والموديولات +0.3% (Notebookcheck 10/12 عن DDRWatcher)",
+     "حسبة 16 شريحة × السعر الفوري ≈ 900 دولار، أكثر من سعر الطقم في المتجر (Notebookcheck 10/12)",
+     "السبب: المخزون انشرى بأسعار أقدم والعقود لسا تطلع، والشركات تقدّم HBM والسيرفرات (Notebookcheck و Tom's Hardware)",
+     "توقع TrendForce: استقرار النص الثاني 2027 ونزول العقود من الربع الأول 2028 (أو الربع الرابع 2027)",
+     "4 أسعار بالكثير، وبدون أي صياغة استثمار أو اربح"
+    ]
+   },
+   "script": {
+    "hook": "طقم الرام أرخص من شرايحه؟",
+    "words": 114,
+    "est_seconds": 51.8
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 4,
+    "caption_source": "المصدر: Notebookcheck و Tom's Hardware (أسعار أمريكا، ديسمبر 2026)"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 50.57,
+    "voice_s": 47.87,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 3,
+    "pronunciation_fixes": [
+     "Tom's Hardware -> تومز هاردوير",
+     "انشرى -> اشتروه",
+     "ورا بعض -> متتالية"
+    ],
+    "loudness_lufs": -13.7,
+    "final": "pipeline/2026-12-17/clip2/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797469124/torbo/2026-12-17/clip2-ram-kit-vs-chips.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "f2a9402f-2e0f-4fce-98a2-f72ffc0afb13",
+     "scheduledAt": "2026-12-17T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "22d480d5-f520-46d5-9297-6f5ba06ec14c",
+     "scheduledAt": "2026-12-17T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "scheduled",
+   "slug": "8gb-vram-2026-verdict",
+   "title": "8GB VRAM في 2026: تكفي ولا انتهت؟",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.7,
+    "demand": 8,
+    "timing": 7,
+    "motion": 8,
+    "why": "مقارنة الكروت أمس جابت 1,454 مشاهدة (ثاني أعلى عندنا بالفترة)، وslm9ny أعطى 5060 Ti 8GB درجة 2/10 بمقطع 89,872. اختبار PC Gamer 2026: المتوسط شبه نفسه بين 8GB و16GB، بس التقطيع (1% low) أسوأ بوضوح، فالحكم يعتمد على الدقة والإعدادات. لازم يختم بقاعدة قرار تنحفظ، ويوضح إن VRAM غير رام الجهاز (clip2 عن الرام).",
+    "sources": [
+     "https://www.pcgamer.com/hardware/graphics-cards/my-real-world-testing-shows-8-gb-gpus-are-still-enough-for-gaming-in-2026-but-im-surprised-at-just-how-much-faster-the-16-gb-versions-are/",
+     "https://www.tomshardware.com/pc-components/gpus/geforce-rtx-5060-ti-8gb-vs-rtx-5060-ti-16gb-gpu-face-off"
+    ],
+    "facts_to_verify": [
+     "تاريخ مقال PC Gamer وأرقام Cyberpunk 2077 بالحرف: 1080p Ultra RT + Quality upscaling: 16GB = 84 متوسط و56 لـ 1% low، و8GB = 78 و42؛ 1440p: 55/41 و53/34",
+     "RX 9060 XT على 1440p: 16GB = 53/33 و8GB = 45/19",
+     "جملة الخلاصة playable performance على 1080p و1440p، وإن 16GB أسرع",
+     "RTX 5060 Ti بنسختين 8GB و16GB (NVIDIA)، و RX 9060 XT بنسختين (AMD)",
+     "تعريف 1% low المبسط",
+     "بدون أسعار، أو سعرين رسميين من NVIDIA بس؛ وخبر RTX 3070 Ti بـ 8GB بصيغة حسب التقارير أو ينشال"
+    ]
+   },
+   "script": {
+    "hook": "كرتك 8GB؟ متوسط الفريمات يخدعك.",
+    "words": 109,
+    "est_seconds": 49.5
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: PC Gamer (اختبار مارس 2026) و NVIDIA"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 54.53,
+    "voice_s": 51.82,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 3,
+    "pronunciation_fixes": [
+     "RX تسعين ستين XT -> RX تسعة آلاف وستين XT (انسمعت RX 960 XT ثم RX 6060 XT)"
+    ],
+    "subs": 15,
+    "check": "pass",
+    "loudness_lufs": -13.3,
+    "final": "pipeline/2026-12-17/clip3/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797470488/torbo/2026-12-17/clip3-vram-8gb-2026.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "e3b5e7d2-dffb-4a3b-9c94-1ed65c448858",
+     "scheduledAt": "2026-12-17T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "5c4c7389-33ed-442e-975d-1eabce427c1d",
+     "scheduledAt": "2026-12-17T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-17T02:56:43+03:00",
+   "agent": "idea-researcher",
+   "msg": "دفعة اليوم (وردية المساء ما اشتغلت): 3 أفكار من البنك بأدلة محدّثة: clip1 الفريمات تنزل بسبب الحرارة 7.5، clip2 الشرائح نزلت والطقم لا (رام) 8.3، clip3 8GB VRAM 7.7. Schedulin وWebSearch اشتغلوا؛ Digital Citizen وDell 403 وVideoCardz 402. البنك 20 فكرة (أضفت Xbox Mode)."
+  },
+  {
+   "at": "2026-12-17T02:58:37+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت سكربت وvoice لـ clip1 و clip2 و clip3 (111 و114 و109 كلمة)"
+  },
+  {
+   "at": "2026-12-17T03:07:22+03:00",
+   "agent": "fact-checker",
+   "msg": "اعتمدت الثلاثة بعد تعديل: clip1 (7 تعديلات: الكرت يثبت من NVIDIA NVML، الحرارة جنب GPU حسب Windows Insider، الأسباب من Intel 000005791، السرير من Lenovo، طفّ وافصل، وقاعدة الوقت=حرارة صارت نصيحة فحص)، clip2 (4: السوق الفوري، شيل أرخص طقم، قريب 900، توقع TrendForce تقريباً بداية 2028)، clip3 (3: إعدادات Ultra، صياغة 1% low، الحكم تنزّل الإعدادات شوي حسب PC Gamer؛ المقال 19 مارس 2026). AMD وHP رجّعت 503 فما انستخدمت."
+  },
+  {
+   "at": "2026-12-17T03:30:47+03:00",
+   "agent": "producer",
+   "msg": "clip1 منتج: 56.0 ث (صوت Puck 53.3 ث، gemini-3.8-flash-tts، 3 محاولات واعتمدنا الثانية). تعديل نطق واحد: 'يحمى الجهاز' صارت 'يسخن الجهاز' (انسمعت 'يحمل جهاز'). ثروتلنق انسمعت Throttling بدون تعديل. 10 لقطات glass، 23 ترجمة، check pass، حرارة Task Manager مثال 'XX °C' بدون رقم."
+  },
+  {
+   "at": "2026-12-17T03:33:38+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 passed r1, scheduled TikTok+IG 17:00 (+03:00)"
+  },
+  {
+   "at": "2026-12-17T03:56:24+03:00",
+   "agent": "producer",
+   "msg": "clip2 منتج: final.mp4 مدته 50.57 ث (الصوت 47.87 ث، Puck على gemini-3.8-flash-tts، 3 محاولات واعتمدنا الثالثة). تعديلات نطق في voice.txt بنفس المعنى: Tom's Hardware صارت تومز هاردوير، وانشرى صارت اشتروه، وورا بعض صارت متتالية (انبلعت في المحاولة الثانية). subs.txt فيه 10 أسطر، والترجمة 18 جملة. 9 لقطات (whip/flood/wipe) بدون كور. الفحص: pass وصفر violations. ملاحظات التحقق مطبقة: ما فيه أرخص طقم، و$430 معه من وفي أمريكا وسعر أمريكا، وكبسولة توقع TrendForce. الصوت -13.7 LUFS بدون موسيقى."
+  },
+  {
+   "at": "2026-12-17T03:59:02+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 passed r1, scheduled 20:00 TikTok+IG"
+  },
+  {
+   "at": "2026-12-17T04:19:23+03:00",
+   "agent": "producer",
+   "msg": "clip3 (8GB VRAM): صوت Puck بـ gemini-3.8-flash-tts، 3 محاولات واعتمدنا الثالثة (51.82 ث). RX 9060 XT انسمعت 960 ثم 6060 بكتابة 'تسعين ستين'، فصارت 'تسعة آلاف وستين' وطلعت صح (تعديل نطق بس، نفس المعنى، ومسجل في pronunciation.md). RTX 5060 Ti صح من أول مرة. 8 لقطات (flood/wipe/whip بالتناوب)، 15 جملة ترجمة، check pass بصفر مخالفات، final.mp4 بمدة 54.53 ث و1080x1920 و30fps و-13.3 LUFS. على الشاشة 1440p ما فيه 'ما تمشي' للـ 8GB، والحكم: 1080p وإعدادات أقل = 8GB تمشي، Ultra أو 1440p بسلاسة = 16GB."
+  },
+  {
+   "at": "2026-12-17T04:21:53+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 passed r1, scheduled TikTok+IG 23:00"
+  }
+ ],
+ "updated_at": "2026-12-17T04:22:33+03:00"
+}

@@ -1,0 +1,170 @@
+{
+  "_note": "إعدادات فريق تيربو. عدّل القيم هنا بس، وكل الوكلاء والسكربتات تقرأ منها.",
+  "timezone": "Asia/Riyadh",
+  "videos_per_day": 3,
+  "max_videos_per_day_hard_cap": 3,
+  "publish_times": [
+    "17:00",
+    "20:00",
+    "23:00"
+  ],
+  "accounts": {
+    "tiktok": {
+      "id": "90b9cfda-a33e-41d9-ae57-60ca73a8f0db",
+      "username": ".torbo"
+    },
+    "instagram": {
+      "id": "295b2580-150e-46cf-8931-ca5f754f06f8",
+      "username": "torbo_2026",
+      "placement": "reels"
+    }
+  },
+  "allowed_account_ids": [
+    "90b9cfda-a33e-41d9-ae57-60ca73a8f0db",
+    "295b2580-150e-46cf-8931-ca5f754f06f8"
+  ],
+  "voice": {
+    "provider": "gemini",
+    "voice_name": "Puck",
+    "models": [
+      "gemini-3.8-flash-tts",
+      "gemini-2.5-flash-preview-tts",
+      "gemini-3.1-flash-tts-preview"
+    ],
+    "api_key_env": [
+      "GEMINI_API_KEY",
+      "GOOGLE_API_KEY"
+    ],
+    "style_prompt": "",
+    "tempo": 1.0,
+    "_style_note": "Gemini TTS reads any instruction text aloud and these models reject systemInstruction, so send the spoken text only. Dialect comes from the wording itself (voice.txt).",
+    "words_per_second": 2.3
+  },
+  "video": {
+    "skill": "glass-motion-skill",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_s": [
+      25,
+      35
+    ],
+    "max_duration_s": 38,
+    "min_duration_s": 22,
+    "template": "templates/torbo-glass.html",
+    "safe_zones_px": {
+      "top": 300,
+      "bottom": 380,
+      "left": 146,
+      "right": 146,
+      "_note": "2026-12-17 (نصايح صاحب الحساب من مقطع مناطق الأمان): المنطقة الآمنة x من 146 إلى 934 وy من 300 إلى 1540. برا هذا منطقة خطر (واجهة تيك توك): لا نص ولا قطعة مهمة. الترجمة حوالي 69–78% من الارتفاع، والهوك المكتوب فوق عند حد المنطقة الآمنة."
+    },
+    "duration_tolerance_s": 3,
+    "_duration_note": "قرار صاحب الحساب 2026-12-17: المقطع بين 25 و35 ث وينتهي مع آخر كلمة (بدون بطاقة نهاية ولا CTA في الكلام). فرق 3 ث مقبول (22–38)، وبرا هذا يرجع للإصلاح."
+  },
+  "publishing": {
+    "auto_publish": true,
+    "pause_file": "PAUSE",
+    "ai_generated_label": true,
+    "tiktok_privacy": "PUBLIC_TO_EVERYONE",
+    "media_host": "cloudinary",
+    "cloudinary_folder": "torbo",
+    "account_holds": {
+      "_note": "إيقاف نشر مؤقت لحساب معيّن (غير ملف PAUSE اللي يوقف الكل). الحماية ترفض أي جدولة لهذا الحساب قبل until، والحسابات الثانية تكمل عادي."
+    }
+  },
+  "qa": {
+    "max_fix_rounds": 1,
+    "loudness_lufs": [
+      -18,
+      -12
+    ]
+  },
+  "ideas": {
+    "min_bank_size": 15
+  },
+  "experiment": {
+    "_note": "قرار صاحب الحساب 2026-12-18: أسبوع وصفة مقطع AMD (مو وضع trial) (pipeline/2026-12-16/clip3، 5,116 مشاهدة تيك توك). clip3 (23:00) يطبق الوصفة بالقواعد الجديدة (25–35 ث، بدون سؤال منطوق ولا بطاقة نهاية)، وclip1 وclip2 يمشون على النظام السابق ويستكشفون استراتيجيات جديدة. التفاصيل في docs/strategy.md قسم 9. status.py init يحط وسم experiment لكل مقطع تلقائياً.",
+    "name": "amd-recipe",
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "clip": "clip3",
+    "slot": "23:00",
+    "other_clips": "explore",
+    "reference_clip": "pipeline/2026-12-16/clip3",
+    "success": {
+      "metric": "tiktok_views",
+      "threshold": 5000,
+      "rule": "any",
+      "_note": "تنجح الوصفة إذا مقطع واحد على الأقل من مقاطع الوصفة (2026-12-19 إلى 2026-12-25) تجاوز 5,000 مشاهدة على تيك توك وقت التقييم."
+    },
+    "evaluate_on": "2026-12-27",
+    "evaluated_by": "torbo-report (المحلل)",
+    "decision": null,
+    "decided_on": null,
+    "_decision_note": "المحلل يكتب decision = keep أو revert وdecided_on = تاريخ التقييم. keep: نكمل نفس التقسيم (23:00 وصفة، والباقي استكشاف). revert: الدفعات اللي تاريخها بعد decided_on ترجع للنظام الأول (بدون وسم). لين ما ينكتب القرار، التقسيم يكمل زي ما هو."
+  },
+  "comments": {
+    "_note": "موظف الردود (قرار صاحب الحساب 2026-12-18). كل ساعتين يجلب تعليقات انستقرام ويرد عليها، ويجرب يجلب تعليقات تيك توك. تعليماته في .claude/agents/community-manager.md، والحماية في scripts/hooks/comment_guard.py.",
+    "enabled": true,
+    "interval_hours": 2,
+    "reply_platforms": [
+      "instagram"
+    ],
+    "probe_platforms": [
+      "tiktok"
+    ],
+    "_probe_note": "Schedulin ما يرجّع تعليقات تيك توك حالياً (أدوات التعليقات لفيسبوك وانستقرام وثريدز ويوتيوب). كل تشغيل يجرب، وإذا رجعت تعليقات ومكتوب فيها إن الرد مسموح، تنعامل مثل انستقرام.",
+    "activated_at": "2026-12-18T18:52:27+03:00",
+    "backlog_per_day": 1,
+    "_backlog_note": "التعليقات اللي وصلت قبل activated_at (19 تعليق) يُرد عليها كلها، بس تعليق واحد في اليوم بتوقيت الرياض (الأحدث أول)، عشان ما يكون سبام. الإخفاء ما له حد.",
+    "max_replies_per_hour": 20,
+    "max_reply_chars": 300,
+    "hide_classes": [
+      "مسيء",
+      "سبام"
+    ],
+    "log_dir": "logs/comments"
+  },
+  "git": {
+    "branch": "claude/zealous-sagan-5sycjz",
+    "commit_after_each_run": true
+  },
+  "agents": {
+    "idea-researcher": {
+      "model": "opus",
+      "effort": "xhigh"
+    },
+    "script-writer": {
+      "model": "sonnet",
+      "effort": "medium"
+    },
+    "fact-checker": {
+      "model": "opus",
+      "effort": "high"
+    },
+    "producer": {
+      "model": "opus",
+      "effort": "xhigh"
+    },
+    "qa-publisher": {
+      "model": "sonnet",
+      "effort": "medium"
+    },
+    "analyst": {
+      "model": "opus",
+      "effort": "high"
+    },
+    "community-manager": {
+      "model": "sonnet",
+      "effort": "medium"
+    }
+  },
+  "schedule": {
+    "_note": "مهام Claude المجدولة في السحابة (توقيت الرياض). تغييرها يحتاج تعديل المهام نفسها، مو بس هذا الملف.",
+    "torbo-evening": "يومياً 19:47",
+    "torbo-night": "يومياً 02:49",
+    "torbo-report": "كل أحد 09:42",
+    "torbo-comments": "كل ساعتين"
+  }
+}

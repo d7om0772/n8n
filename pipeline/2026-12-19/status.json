@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "windows-power-mode",
    "title": "جهازك قوي… بس ويندوز ماسكه؟ شيّك Power mode",
    "pillar": "مشكلة وحل",
@@ -60,13 +60,24 @@
     "loudness": "-13.3 LUFS, true peak -1.0 dBFS"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797639216/torbo/2026-12-19/clip1-windows-power-mode.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "218124ef-40ef-425a-9abe-1531c49ca062",
+     "scheduledAt": "2026-12-19T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "dc2adea5-1c37-47c0-ba15-d300af0cdcdd",
+     "scheduledAt": "2026-12-19T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -209,7 +220,12 @@
    "at": "2026-12-19T03:12:01+03:00",
    "agent": "producer",
    "msg": "clip1 (power-mode) produced: final.mp4 33.17s 1080x1920 30fps, -13.3 LUFS / -1.0 dBTP. Voice Puck gemini-3.8-flash-tts, attempt 3 of 3 (line 9 'يرجع لحاله؟' -> 'يرجع من نفسه؟' after whisper heard 'الحالة'; 'ماي أسوس' heard as My Asus in attempts 1 and 3, My Access in 2). Click at start + noise burst after last word trimmed. 8 shots, check pass (0 violations/off_center/danger_zone). subs: NBSP in Latin names + clip3's 2-line subWrap/LTR tweak in this page."
+  },
+  {
+   "at": "2026-12-19T03:13:54+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 power-mode: qa passed (جولة 1)، رُفع لـ Cloudinary، مجدول 17:00 على TikTok و Instagram. list_posts SCHEDULED كان فاضي قبل الإنشاء."
   }
  ],
- "updated_at": "2026-12-19T03:12:01+03:00"
+ "updated_at": "2026-12-19T03:13:54+03:00"
 }

@@ -83,7 +83,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "gpu-price-per-gb",
    "title": "كرتك غلا 400 دولار… والسبب ذاكرته مو قوته",
    "pillar": "أخبار مشروحة",
@@ -145,13 +145,24 @@
     "final": "pipeline/2026-12-19/clip2/final.mp4"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797640869/torbo/2026-12-19/clip2-gpu-price-per-gb.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "ed6fd9a4-86d0-41b8-baa0-993ed1f8aed2",
+     "scheduledAt": "2026-12-19T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "05f9993e-7286-46c3-9de7-f47209e2fa8c",
+     "scheduledAt": "2026-12-19T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -247,7 +258,12 @@
    "at": "2026-12-19T03:39:23+03:00",
    "agent": "producer",
    "msg": "clip2 (GPU prices follow memory size, explore): produced final.mp4 at 27.17 s (END 27.16 = last word 26.76 + 0.4), 1080x1920, 30fps, -13.4 LUFS, true peak -1.5. Puck on gemini-3.8-flash-tts, 3 tries with the same text, kept the third (the first heard 'أغلب' as 'أغرب' and 'مناطق' as 'مناطب'; the second was too fast at 23.7 s and heard 'ذاكرتها'). No spelling changes; 'سيرفرات' and 'هاردوير أنبوكسد' came out right in all three. 1 ms click silenced and the tail noise burst cut at 26.866. 7 shots (flood/wipe/whip, none repeated back to back). Ember only on '+50%' (hook) and 'الذاكرة' (verdict); US prices labelled 'أسعار أمريكا'. Prices only, no performance numbers. Subtitles from subs.txt (NBSP + LTR line fix as in clip1). build_clip check pass (0 off_center, 0 danger_zone). qa_video pre-check pass."
+  },
+  {
+   "at": "2026-12-19T03:41:47+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 passed r1; scheduled TikTok ed6fd9a4 + IG 05f9993e at 20:00"
   }
  ],
- "updated_at": "2026-12-19T03:39:23+03:00"
+ "updated_at": "2026-12-19T03:41:47+03:00"
 }

@@ -74,9 +74,11 @@
     "notes": "Voice from the 12-20 run (attempt 1 of 3, start click and end noise burst already cleaned). Unprompted whisper hears التحديث at the start of line 2 as التقديث (short ح); meaning clear and subtitle shows التحديث, kept. The 7.42-11.04 subtitle wraps to 3 lines at the smaller font (engine fallback, NBSP keeps the English names whole), readable and clear of the scene. No end card. Page keeps the subWrap NBSP and LTR-line engine tweaks (page only)."
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "needs_fix",
+    "rounds": 1,
+    "issues": [
+     "7.42-11.04: الترجمة على 3 أسطر وبخط أصغر (الحد سطرين). اقسمها: \"أول شي: Settings، Windows Update،\" 7.42-10.30 ثم \"Check for updates.\" 10.30-11.44"
+    ]
    },
    "media_url": null,
    "captions": {},
@@ -226,7 +228,12 @@
    "at": "2026-12-23T02:57:29+03:00",
    "agent": "producer",
    "msg": "clip1 produced from the unpublished 2026-12-20/clip1 run (same voice.txt; voice.wav, align, subs.txt and video.html copied, then everything re-checked: Puck voice, clean start/tail, alignment identical, subs ok, page check pass, stills reviewed). Final re-rendered: 30.07 s, END 30.08 (talk 29.68 + 0.4), no end card, no new TTS call. pipeline/2026-12-23/clip1/final.mp4"
+  },
+  {
+   "at": "2026-12-23T02:59:15+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 round 1: needs_fix (3-line subtitle 7.42-11.04). no upload, no scheduling"
   }
  ],
- "updated_at": "2026-12-23T02:57:29+03:00"
+ "updated_at": "2026-12-23T02:59:15+03:00"
 }

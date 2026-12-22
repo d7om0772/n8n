@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "windows-update-99-percent-fix",
    "title": "تحديث ويندوز يوقف عند 99% ويفشل؟ لا تفرمت جهازك",
    "pillar": "مشكلة وحل",
@@ -46,7 +46,32 @@
     "caption_source": "المصدر: Microsoft (Windows Release Health ودعم مايكروسوفت)"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 30.07,
+    "end_s": 30.08,
+    "talk_end_s": 29.68,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "new_tts_calls": 0,
+    "reused_from": "2026-12-20/clip1",
+    "reused": [
+     "voice.wav",
+     "align (re-run on 12-23, identical)",
+     "subs.txt",
+     "video/video.html"
+    ],
+    "reverified_2026_12_23": [
+     "voice.txt identical to 12-20 (diff)",
+     "voice.wav: 48 kHz mono 16-bit, pitch matches the earlier Puck files, first 10 ms clean (first 60 samples zero), last 0.3 s speech tail with no noise burst, peak -1.1 dB, 0 clipped",
+     "align_voice.py re-run: lines.json and transcript.txt identical to 12-20; unprompted whisper has every term right",
+     "subs.txt: 7 lines, same sentence marks as voice.txt; make_subs ok (11 cues, same as 12-20)",
+     "video.html matches the 12-23 script.md shot table (only the facts section changed in script.md)",
+     "build_clip check pass (0 violations, 0 off_center, 0 danger_zone, fonts loaded)",
+     "stills sheet reviewed",
+     "final re-rendered on 12-23; qa_video pre-check pass (30.07 s, -12.9 LUFS, true peak -1.3, ends 0.39 s after the last word)"
+    ],
+    "notes": "Voice from the 12-20 run (attempt 1 of 3, start click and end noise burst already cleaned). Unprompted whisper hears التحديث at the start of line 2 as التقديث (short ح); meaning clear and subtitle shows التحديث, kept. The 7.42-11.04 subtitle wraps to 3 lines at the smaller font (engine fallback, NBSP keeps the English names whole), readable and clear of the scene. No end card. Page keeps the subWrap NBSP and LTR-line engine tweaks (page only)."
    },
    "qa": {
     "status": "pending",
@@ -196,7 +221,12 @@
    "at": "2026-12-22T20:08:24+03:00",
    "agent": "fact-checker",
    "msg": "التحقق انعاد من الصفر (2026-12-22). clip1 معتمد بدون تعديل: Release Health لسا Mitigated (آخر تحديث 12-18) وما نزل حل نهائي، والمسار وتحذير Reset this PC من صفحات مايكروسوفت، وKB5127936 للكابشن. clip2 معتمد بدون تعديل: ComputerBase B580 (12-22) +16%/+29% على 1080p، و5070 Ti 126.2←126.4، وRX 9070 XT فرق 1% بالكثير (السطر باقي)، ونصيحة Arc حدّث دايم من Fazit. clip3 (وصفة) معتمد بتعديل واحد في نص الشاشة (0% ← ≈ 0%): TechSpot 12-09، 14 لعبة، 1080p، RTX 5090، كل الأرقام ثابتة."
+  },
+  {
+   "at": "2026-12-23T02:57:29+03:00",
+   "agent": "producer",
+   "msg": "clip1 produced from the unpublished 2026-12-20/clip1 run (same voice.txt; voice.wav, align, subs.txt and video.html copied, then everything re-checked: Puck voice, clean start/tail, alignment identical, subs ok, page check pass, stills reviewed). Final re-rendered: 30.07 s, END 30.08 (talk 29.68 + 0.4), no end card, no new TTS call. pipeline/2026-12-23/clip1/final.mp4"
   }
  ],
- "updated_at": "2026-12-22T20:08:57+03:00"
+ "updated_at": "2026-12-23T02:57:29+03:00"
 }

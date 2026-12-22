@@ -7,10 +7,34 @@
    "id": "clip1",
    "slot": "17:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "windows-update-99-percent-fix",
+   "title": "تحديث ويندوز يوقف عند 99% ويفشل؟ لا تفرمت جهازك",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.4,
+    "scores": {
+     "demand": 8,
+     "timing": 7,
+     "motion": 7
+    },
+    "why": "إعادة فكرة دفعة 12-20 (انعتمدت وما انشرت بسبب الفجوة). مايكروسوفت Release Health (انفتح 2026-12-22): خلل 0x800f081f في تحديث ديسمبر KB5135566 يوصل 99% ويفشل، الحالة Mitigated وآخر تحديث 2026-12-18، والحل إصلاح تلقائي ثم Reinstall now من Recovery مع بقاء البرامج والملفات. أكثر من 10 مواقع غطته. وأعلى حفظ عندنا مسارات ويندوز (UEFI 50، SSD 47).",
+    "test": "صيغة هوك نهي مباشر (يبدأ بـ لا): لا تفرمت جهازك عشان تحديث ويندوز. ما انعرضت قبل (اختبار 12-20 ما انشر)، والباقي ثابت: مشكلة وحل + مسار أزرار رسمي",
+    "reused_from": "2026-12-20/clip1 (معتمدة، ما انشرت). التحقق ينعاد كامل",
+    "sources": [
+     "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+     "https://www.techrepublic.com/article/news-windows-11-december-2026-security-update-failure/",
+     "https://www.windowslatest.com/2026/12/18/microsoft-warns-users-to-reinstall-windows-11-after-an-update-bug-accidentally-blocks-security-updates-since-december/"
+    ],
+    "facts_to_verify": [
+     "نص Release Health بالحرف: 0x800f081f و99% و KB5135566 والارتباط بـ KB5127936 (تحديث أكتوبر الاختياري)، والنسخ 24H2 و25H2 و26H2",
+     "الحالة وتاريخ آخر تحديث وقت التحقق (2026-12-22: Mitigated، 2026-12-18). إذا صارت Resolved قل للمنسق",
+     "الإصلاح التلقائي عن طريق Windows Update بصياغة يحاول",
+     "المسار Settings > System > Recovery > Fix problems using Windows Update > Reinstall now ويحافظ على apps, personal files, settings",
+     "تحذير Reset this PC من صفحة مايكروسوفت",
+     "0x800f081f على الشاشة بس",
+     "بدون ثغرات أو اختراق"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -32,10 +56,37 @@
    "id": "clip2",
    "slot": "20:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "gpu-driver-before-after",
+   "title": "تعريف كرتك الجديد ما يسرّع كرتك… إلا إذا كان Intel Arc",
+   "pillar": "كسر خرافة",
+   "idea": {
+    "score": 7.9,
+    "scores": {
+     "demand": 7,
+     "timing": 9,
+     "motion": 8
+    },
+    "why": "إعادة فكرة دفعة 12-20 (انعتمدت وما انشرت) مع دليل جديد. ComputerBase 2026-12-18: RTX 5070 Ti بتعريف الإطلاق 572.47 نفس سرعة آخر تعريف 621.24 (126.2 ضد 126.4، 1440p بدون راي تريسنق)، و RX 9070 XT فرق 1% بالكثير (2026-12-14). والجديد ComputerBase 2026-12-22: Arc B580 أسرع 16% (Rasterizer) و29% (راي تريسنق) من تعريف الإطلاق، والمقال الأكثر قراءة في الموقع اليوم و57 تعليق. ومقاطع الكروت أعلى ظهور تيك توك عندنا.",
+    "test": "شكل قبل وبعد: نفس الكرت بتعريف أول يوم وآخر تعريف جنب بعض. ما انعرض قبل (اختبار 12-20 ما انشر). الهوك ادعاء يكسر معتقد والركيزة كسر خرافة، فالمتغير الوحيد هو الشكل",
+    "reused_from": "2026-12-20/clip2 (معتمدة، ما انشرت) + اختبار B580 الجديد. التحقق ينعاد كامل",
+    "not_recipe": "قبل وبعد لنفس الكرت، والحكم عن متى تحدّث مو وش تشتري. ممنوع صياغة NVIDIA ضد AMD ضد Intel",
+    "sources": [
+     "https://www.computerbase.de/artikel/grafikkarten/geforce-rtx-5070-ti-treiber-test.100677/",
+     "https://www.computerbase.de/artikel/grafikkarten/radeon-rx-9070-xt-fine-wine-treiber-test.100542/",
+     "https://www.computerbase.de/artikel/grafikkarten/arc-b580-treiber-test.100780/",
+     "https://www.thefpsreview.com/2026/12/05/nvidia-geforce-game-ready-driver-2026-performance-review/5/"
+    ],
+    "facts_to_verify": [
+     "ComputerBase RTX 5070 Ti seite-2: 126.2 (572.47) و126.4 (621.24) متوسط 1440p بدون راي تريسنق، بدون عبارة 20 لعبة",
+     "572.47 فبراير 2025 و621.24 نوفمبر 2026، وقرابة سنتين",
+     "جملة gleich schnell و generell schneller nicht geworden",
+     "Arc B580: +16% Rasterizer و+29% Raytracing على 1080p، والتعريفات 6257 (يناير 2025، تعريف إطلاق B570) ثم 9175 (نوفمبر 2026)",
+     "نصيحة ComputerBase: مع Intel Arc حدّث دايم، والسبب نقص التعريفات وقت الإطلاق",
+     "تعريف إطلاق 5070 Ti يطيح في الألعاب الجديدة إذا انذكر",
+     "Forza Horizon 6 +20.2% من TheFPSReview إذا انذكر",
+     "بدون ما يزيد أبداً، وبدون لا تحدّث، وبدون Intel أحسن"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -57,10 +108,43 @@
    "id": "clip3",
    "slot": "23:00",
    "stage": "idea",
-   "slug": null,
-   "title": null,
-   "pillar": null,
-   "idea": {},
+   "slug": "am4-vs-am5-5800x3d-9800x3d",
+   "title": "AM4 انتهى؟ 5800X3D ضد 9800X3D",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.7,
+    "scores": {
+     "demand": 8,
+     "timing": 8,
+     "motion": 7
+    },
+    "why": "إعادة فكرة وصفة دفعة 12-20 (انعتمدت وما انشرت). اختبار TechSpot / Hardware Unboxed 2026-12-09 (14 لعبة، 1080p، RTX 5090): في CoD MW4 على Extreme نفس متوسط الفريمات، و5800X3D شغّل RTX 5090 لآخره على 4K في 007 First Light، والـ 9800X3D أسرع بحوالي 40% في الألعاب اللي تعتمد على المعالج. فيديو HUB كان حوالي 346 ألف مشاهدة (Playboard، رصد 12-19). والتوقيت: DDR5 في أعلى سعر (PCGH ديسمبر 2026). أعلى درجة من 4 مرشحات وصفة.",
+    "reused_from": "2026-12-20/clip3 (معتمدة، ما انشرت). التحقق ينعاد كامل",
+    "recipe": {
+     "pair": "Ryzen 7 5800X3D (AM4) ضد Ryzen 7 9800X3D (AM5)",
+     "myth": "AM4 انتهى، لازم تنقل AM5",
+     "test_source": "https://www.techspot.com/review/3206-amd-am4-vs-am5-upgrade/",
+     "test_date": "2026-12-09",
+     "twist": "في CoD Modern Warfare 4 على Extreme نفس متوسط الفريمات حتى مع RTX 5090، وعلى 4K الـ 5800X3D شغّل RTX 5090 لآخره في 007 First Light (Ultra)",
+     "fair_point": "لما اللعبة تعتمد على المعالج الـ 9800X3D أسرع بحوالي 40%: متوسط 14 لعبة +33-35% و1% lows +43-48%",
+     "verdict": "تلعب بإعدادات عالية على 1440p أو 4K؟ خلك على AM4. تبي أعلى فريمات لشاشة سريعة؟ خذ AM5",
+     "companies": "AMD ضد AMD (أول مرة منشورة هالأسبوع)، و NVIDIA ضد AMD باقية 1 من 3",
+     "candidates": [
+      "5800X3D ضد 9800X3D 7.7 (اختيرت)",
+      "RX 9070 XT ضد RTX 5070 Ti 7.4",
+      "7900 XTX ضد RX 9070 XT 5.9",
+      "Windows 11 ضد Linux 5.5"
+     ]
+    },
+    "facts_to_verify": [
+     "CoD MW4 Extreme: neutralized the margins for the average frame rate، و1% lows لسا +18%، فالصوت يقول نفس متوسط الفريمات بس",
+     "كول أوف ديوتي في الصوت و CoD MW4 على الشاشة",
+     "007 First Light: max out the RTX 5090 at 4K, Ultra",
+     "متوسط 14 لعبة: Medium +35% (1% lows +43%) و Ultra +33% (1% lows +48%)، والصياغة بالثلث تقريباً، و around 40% faster in CPU-bound gaming",
+     "تاريخ الاختبار 2026-12-09 (datePublished)",
+     "بدون أسعار وبدون اشتر AM5 الحين وبدون GTA"
+    ]
+   },
    "script": {},
    "factcheck": {
     "status": "pending"
@@ -79,6 +163,12 @@
    "experiment": "amd-recipe"
   }
  ],
- "log": [],
- "updated_at": "2026-12-22T19:49:55+03:00"
+ "log": [
+  {
+   "at": "2026-12-22T20:02:40+03:00",
+   "agent": "idea-researcher",
+   "msg": "بعد الفجوة رجعت أفكار دفعة 12-20 الثلاث (ما انشرت) وكلها تحتاج تحقق من جديد: clip1 تحديث ويندوز 99% (7.4، هوك نهي مباشر، Release Health لسا Mitigated 12-18)، clip2 تعريف الكرت قبل/بعد + اختبار ComputerBase الجديد لـ Arc B580 يوم 12-22 (7.9)، clip3 وصفة 5800X3D ضد 9800X3D (7.7، TechSpot 12-09، AMD ضد AMD). Playboard طلب تسجيل دخول و WebFetch رجّع 403 لـ TechSpot (انفتح بـ fetch_page). البنك: 25 احتياط و3 وصفة (فكرة i3 انشالت لأن اختبارها كمّل 60 يوم)."
+  }
+ ],
+ "updated_at": "2026-12-22T20:02:40+03:00"
 }

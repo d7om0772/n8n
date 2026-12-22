@@ -1,12 +1,12 @@
 {
  "publish_date": "2026-12-23",
  "timezone": "Asia/Riyadh",
- "batch_state": "planning",
+ "batch_state": "checked",
  "clips": [
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "windows-update-99-percent-fix",
    "title": "تحديث ويندوز يوقف عند 99% ويفشل؟ لا تفرمت جهازك",
    "pillar": "مشكلة وحل",
@@ -41,7 +41,9 @@
     "est_seconds": 27.9
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: Microsoft (Windows Release Health ودعم مايكروسوفت)"
    },
    "production": {
     "status": "pending"
@@ -59,7 +61,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "gpu-driver-before-after",
    "title": "تعريف كرتك الجديد ما يسرّع كرتك… إلا إذا كان Intel Arc",
    "pillar": "كسر خرافة",
@@ -97,7 +99,9 @@
     "est_seconds": 30.5
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: ComputerBase"
    },
    "production": {
     "status": "pending"
@@ -115,7 +119,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "scripted",
+   "stage": "checked",
    "slug": "am4-vs-am5-5800x3d-9800x3d",
    "title": "AM4 انتهى؟ 5800X3D ضد 9800X3D",
    "pillar": "قرار شراء",
@@ -159,7 +163,9 @@
     "est_seconds": 29.6
    },
    "factcheck": {
-    "status": "pending"
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: TechSpot / Hardware Unboxed"
    },
    "production": {
     "status": "pending"
@@ -185,7 +191,12 @@
    "at": "2026-12-22T20:04:13+03:00",
    "agent": "script-writer",
    "msg": "سكربتات الثلاث جاهزة: clip1 (63 كلمة، 27.9 ث) وclip3 (67، 29.6 ث) من نسخ 12-20 المعتمدة، وclip2 (69، 30.5 ث) مكتوب من جديد بزاوية Arc B580. كلها تحتاج تحقق من الصفر."
+  },
+  {
+   "at": "2026-12-22T20:08:24+03:00",
+   "agent": "fact-checker",
+   "msg": "التحقق انعاد من الصفر (2026-12-22). clip1 معتمد بدون تعديل: Release Health لسا Mitigated (آخر تحديث 12-18) وما نزل حل نهائي، والمسار وتحذير Reset this PC من صفحات مايكروسوفت، وKB5127936 للكابشن. clip2 معتمد بدون تعديل: ComputerBase B580 (12-22) +16%/+29% على 1080p، و5070 Ti 126.2←126.4، وRX 9070 XT فرق 1% بالكثير (السطر باقي)، ونصيحة Arc حدّث دايم من Fazit. clip3 (وصفة) معتمد بتعديل واحد في نص الشاشة (0% ← ≈ 0%): TechSpot 12-09، 14 لعبة، 1080p، RTX 5090، كل الأرقام ثابتة."
   }
  ],
- "updated_at": "2026-12-22T20:04:13+03:00"
+ "updated_at": "2026-12-22T20:08:57+03:00"
 }

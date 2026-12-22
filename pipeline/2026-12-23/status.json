@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "windows-update-99-percent-fix",
    "title": "تحديث ويندوز يوقف عند 99% ويفشل؟ لا تفرمت جهازك",
    "pillar": "مشكلة وحل",
@@ -35,7 +35,11 @@
      "بدون ثغرات أو اختراق"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "لا تفرمت جهازك عشان تحديث ويندوز.",
+    "words": 63,
+    "est_seconds": 27.9
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -55,7 +59,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "gpu-driver-before-after",
    "title": "تعريف كرتك الجديد ما يسرّع كرتك… إلا إذا كان Intel Arc",
    "pillar": "كسر خرافة",
@@ -87,7 +91,11 @@
      "بدون ما يزيد أبداً، وبدون لا تحدّث، وبدون Intel أحسن"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "تعريف كرتك ما يسرّعه، إلا Intel Arc.",
+    "words": 69,
+    "est_seconds": 30.5
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -107,7 +115,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "idea",
+   "stage": "scripted",
    "slug": "am4-vs-am5-5800x3d-9800x3d",
    "title": "AM4 انتهى؟ 5800X3D ضد 9800X3D",
    "pillar": "قرار شراء",
@@ -145,7 +153,11 @@
      "بدون أسعار وبدون اشتر AM5 الحين وبدون GTA"
     ]
    },
-   "script": {},
+   "script": {
+    "hook": "AM4 انتهى؟ مو دقيق.",
+    "words": 67,
+    "est_seconds": 29.6
+   },
    "factcheck": {
     "status": "pending"
    },
@@ -168,7 +180,12 @@
    "at": "2026-12-22T20:02:40+03:00",
    "agent": "idea-researcher",
    "msg": "بعد الفجوة رجعت أفكار دفعة 12-20 الثلاث (ما انشرت) وكلها تحتاج تحقق من جديد: clip1 تحديث ويندوز 99% (7.4، هوك نهي مباشر، Release Health لسا Mitigated 12-18)، clip2 تعريف الكرت قبل/بعد + اختبار ComputerBase الجديد لـ Arc B580 يوم 12-22 (7.9)، clip3 وصفة 5800X3D ضد 9800X3D (7.7، TechSpot 12-09، AMD ضد AMD). Playboard طلب تسجيل دخول و WebFetch رجّع 403 لـ TechSpot (انفتح بـ fetch_page). البنك: 25 احتياط و3 وصفة (فكرة i3 انشالت لأن اختبارها كمّل 60 يوم)."
+  },
+  {
+   "at": "2026-12-22T20:04:13+03:00",
+   "agent": "script-writer",
+   "msg": "سكربتات الثلاث جاهزة: clip1 (63 كلمة، 27.9 ث) وclip3 (67، 29.6 ث) من نسخ 12-20 المعتمدة، وclip2 (69، 30.5 ث) مكتوب من جديد بزاوية Arc B580. كلها تحتاج تحقق من الصفر."
   }
  ],
- "updated_at": "2026-12-22T20:02:40+03:00"
+ "updated_at": "2026-12-22T20:04:13+03:00"
 }

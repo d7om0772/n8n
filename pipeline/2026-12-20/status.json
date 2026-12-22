@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "not_published",
    "slug": "windows-update-99-percent-fix",
    "title": "تحديث ويندوز يوقف عند 99% ويفشل؟ لا تفرمت جهازك",
    "pillar": "مشكلة وحل",
@@ -56,12 +56,13 @@
    "media_url": null,
    "captions": {},
    "posts": {},
-   "experiment": "explore"
+   "experiment": "explore",
+   "not_published_reason": "توقف التشغيل بسبب حد الاستخدام الأسبوعي (2026-12-20 لين 2026-12-22)، وفات وقت النشر"
   },
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "not_published",
    "slug": "gpu-driver-before-after",
    "title": "تعريف كرتك الجديد ما يسرّع كرتك… بس يسرّع لعبتك الجديدة",
    "pillar": "كسر خرافة",
@@ -110,12 +111,13 @@
    "media_url": null,
    "captions": {},
    "posts": {},
-   "experiment": "explore"
+   "experiment": "explore",
+   "not_published_reason": "توقف التشغيل بسبب حد الاستخدام الأسبوعي (2026-12-20 لين 2026-12-22)، وفات وقت النشر"
   },
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "not_published",
    "slug": "am4-vs-am5-5800x3d-9800x3d",
    "title": "AM4 انتهى؟ 5800X3D ضد 9800X3D",
    "pillar": "قرار شراء",
@@ -171,7 +173,8 @@
    "media_url": null,
    "captions": {},
    "posts": {},
-   "experiment": "amd-recipe"
+   "experiment": "amd-recipe",
+   "not_published_reason": "توقف التشغيل بسبب حد الاستخدام الأسبوعي (2026-12-20 لين 2026-12-22)، وفات وقت النشر"
   }
  ],
  "log": [
@@ -189,7 +192,12 @@
    "at": "2026-12-19T20:09:49+03:00",
    "agent": "fact-checker",
    "msg": "الثلاثة معتمدة. clip1 تعديل 1 (تحذير Reset this PC صار من مايكروسوفت نفسها بدل Windows Latest، 63 كلمة). clip2 تعديلات 3 (بعد قرابة سنتين، و126=126 متوسط 15 لعبة بدون راي تريسنق، ونص شاشة Forza على RTX 5080 وتعريفات 2026، 73 كلمة). clip3 تعديل 1 (35% صارت الثلث تقريباً لأن Ultra 33%، 67 كلمة)، والوصفة تتحقق: TechSpot 2026-12-09، 14 لعبة، 1080p، RTX 5090، CoD MW4 Extreme نفس المتوسط."
+  },
+  {
+   "at": "2026-12-22T19:49:48+03:00",
+   "agent": "runner",
+   "msg": "وردية الليل توقفت: حد الاستخدام الأسبوعي خلص أثناء إنتاج clip1. فات وقت النشر، فما انشر أي مقطع من الدفعة."
   }
  ],
- "updated_at": "2026-12-19T20:10:17+03:00"
+ "updated_at": "2026-12-22T19:49:48+03:00"
 }

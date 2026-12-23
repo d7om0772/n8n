@@ -107,7 +107,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "gpu-driver-before-after",
    "title": "تعريف كرتك الجديد ما يسرّع كرتك… إلا إذا كان Intel Arc",
    "pillar": "كسر خرافة",
@@ -150,7 +150,55 @@
     "caption_source": "المصدر: ComputerBase"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 30.37,
+    "end_s": 30.38,
+    "talk_end_s": 29.98,
+    "speech_audio_end_s": 30.16,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "chosen_attempt": 1,
+    "new_tts_calls": 2,
+    "pronunciation_edits": [],
+    "voice_fixes": [
+     "tail noise burst from 30.19 s (clipped) cut at 30.18 s with a 20 ms fade (after the end of دايم)",
+     "start click (-0.8 dBFS on sample 0) zeroed: first 60 samples + 2 ms fade-in; first 10 ms of final audio -33.8 dB"
+    ],
+    "pronunciation_checked": [
+     "RX تسعة آلاف وسبعين XT -> RX 9070 XT (unprompted whisper, full file)",
+     "Arc B خمسمية وثمانين -> ARK B580",
+     "RTX خمسين سبعين تي آي -> RTX 5070 Ti",
+     "Intel Arc -> انت لارك in Arabic, Intel ARC in English (split by whisper, pronounced right)"
+    ],
+    "notes": [
+     "attempt 2 rejected: حدّث للألعاب heard حدث الألعاب (meaning change)",
+     "model says تعريفاتها for تعريفاته in both attempts (pronoun swap, same meaning); subtitles keep the script text"
+    ],
+    "subs": {
+     "cues": 7,
+     "max_lines": 2,
+     "nbsp_joined": [
+      "Intel Arc",
+      "RTX 5070 Ti",
+      "RX 9070 XT",
+      "Arc B580",
+      "راي تريسنق"
+     ]
+    },
+    "page_engine_tweaks": [
+     "subWrap keeps NBSP-joined words on one line",
+     "subtitle line with no Arabic letters laid out LTR"
+    ],
+    "check": {
+     "pass": true,
+     "violations": 0,
+     "off_center": 0,
+     "danger_zone": 0
+    },
+    "loudness_lufs": -14.2,
+    "true_peak_dbfs": -1.2,
+    "final": "pipeline/2026-12-23/clip2/final.mp4"
    },
    "qa": {
     "status": "pending",
@@ -262,7 +310,12 @@
    "at": "2026-12-23T03:04:23+03:00",
    "agent": "qa-publisher",
    "msg": "clip1 round 2: passed. uploaded to Cloudinary and scheduled TikTok b232e128 + Instagram 0b20f3fc at 2026-12-23 17:00 Riyadh"
+  },
+  {
+   "at": "2026-12-23T03:21:59+03:00",
+   "agent": "producer",
+   "msg": "clip2 produced: Puck gemini-3.8-flash-tts, 2 attempts (kept #1; #2 dropped the lam in حدّث للألعاب). 30.37 s (talk ends 29.98, END 30.38). RX 9070 XT, Arc B580, RTX 5070 Ti all heard right without edits. Tail burst cut at 30.18, start click zeroed. 7 shots before/after per card (no brand comparison, neutral colours), ember only on Arc +16%. check pass (0 violations), -14.2 LUFS, -1.2 dBTP."
   }
  ],
- "updated_at": "2026-12-23T03:04:23+03:00"
+ "updated_at": "2026-12-23T03:21:59+03:00"
 }

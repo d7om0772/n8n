@@ -1,0 +1,188 @@
+{
+ "publish_date": "2026-12-24",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "checked",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "checked",
+   "slug": "amd-driver-video-loop-fix",
+   "title": "يوتيوب يعيد نفس اللقطة والصوت ماشي؟ 3 علامات إنه تعريف AMD",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.9,
+    "scores": {
+     "demand": 7,
+     "timing": 9,
+     "motion": 8
+    },
+    "why": "تعريف AMD 26.12.1 (16/12) يخلي الفيديو يعيد نفسه والصوت ماشي على RX 7000 وبعض RX 6000. الجديد: ممثل AMD أكد إنهم يتابعونها (VideoCardz 20/12، Club386، TheFPSReview 21/12)، وما نزل إصلاح لين 12-23. الحل: الرجوع لـ 26.11.2 مع AMD Cleanup Utility.",
+    "test": "شكل جديد: تشخيص بثلاث علامات (الصوت ماشي، كرتك Radeon، تعريفك 26.12.1) وبعدها الحل، بدل مسار أزرار على طول. الهوك مشكلة طارئة عادي، فالمتغير الوحيد هو الشكل",
+    "facts_to_verify": [
+     "أول شي: هل نزل 26.12.2 أو hotfix وقت التحقق؟ لو نزل يتغير الحل",
+     "الصياغة: ممثل AMD أكد إنهم يتابعونها. الخلل مو في Known Issues، ومختبر Vanguard واحد شافه",
+     "الموديلات: RX 7900 XTX و7900 GRE و7800 XT و7700 XT و7600 XT و7600 و RX 6750 XT (بدون RX 9000)",
+     "الرجوع لـ 26.11.2 (2026-11-18) و AMD Cleanup Utility من ملاحظات AMD",
+     "إطفاء Hardware acceleration في المتصفح يوقف التكرار ويزيد شغل المعالج",
+     "مكان رقم التعريف في AMD Software",
+     "بدون ذكر تبديل ملفات DLL"
+    ]
+   },
+   "script": {
+    "hook": "الفيديو يعيد نفس اللقطة والصوت ماشي؟",
+    "words": 71,
+    "est_seconds": 31.3
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: AMD و VideoCardz و TheFPSReview",
+    "recheck_before_schedule": "صفحة تعريفات AMD: إذا نزل أحدث من 26.12.1 ويصلح الفيديو، لا ينجدول بدون تعديل الأسطر 6-8"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "checked",
+   "slug": "rtx-3070-ti-returns-verdict",
+   "title": "كرت 2021 رجع للسوق جديد… وما يستاهل (RTX 3070 Ti)",
+   "pillar": "أخبار هاردوير مشروحة",
+   "idea": {
+    "score": 8.0,
+    "scores": {
+     "demand": 8,
+     "timing": 9,
+     "motion": 7
+    },
+    "why": "RTX 3070 Ti (2021) رجع ينباع جديد: Gainward في الصين (VideoCardz 18/12)، و Gigabyte و MSI مدرجينه عالمياً (19 و21/12). 320 واط ضد 145 للـ RTX 5060، و PCGH (21/12) يقول أداؤه بين RTX 5060 و RTX 5060 Ti 8GB باستهلاك قرابة الضعف ونصيحتهم Finger weg. مقاطع الكروت أعلى ظهور عندنا.",
+    "test": "صيغة هوك الحكم أول: الحكم في أول جملة وبعدها السبب (كرت 2021 رجع جديد، وما يستاهل). ما تبدأ بـ لا، ولا برقم صادم. الشكل والركيزة عاديين، فالمتغير الوحيد هو الهوك",
+    "facts_to_verify": [
+     "320 واط (Gainward و MSI حسب VideoCardz، وصفحات MSI و Gigabyte ترجع 403) ضد 145 واط لـ RTX 5060 (صفحة NVIDIA)",
+     "الأداء تقدير من PCGH مو اختبار للكرت الجديد: الصياغة أداؤه المتوقع",
+     "بدون Frame Generation رسمي على RTX 30",
+     "NVIDIA ما أكدت التوفر برا الصين، ولا تقول إنه متوفر في السعودية",
+     "السعر: 544 دولار ضد 529 لـ RTX 5060 في الصين (سعرين بالكثير)",
+     "سبب الرجوع وتخفيض التوزيع 20-30% حسب التقارير، مو مؤكد من NVIDIA"
+    ]
+   },
+   "script": {
+    "hook": "كرت قديم رجع جديد، وما يستاهل.",
+    "words": 74,
+    "est_seconds": 32.7
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: NVIDIA و PCGH و VideoCardz"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "checked",
+   "slug": "intel-arc-g3-vs-ryzen-z2-extreme-handhelds",
+   "title": "Intel ضعيف بالأجهزة المحمولة؟ Arc G3 Extreme ضد Ryzen Z2 Extreme",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.2,
+    "scores": {
+     "demand": 6,
+     "timing": 8,
+     "motion": 8
+    },
+    "why": "اختبار Tom's Hardware 2026-12-18: في Cyberpunk على 1200p جهاز Intel على البطارية 49 فريم، وأجهزة AMD على الكهرب 46 و34. أول Intel ضد AMD في التجربة ومجال جديد. RX 9070 XT ضد RTX 5070 Ti أعلى درجة (7.4) بس ما ينفع اليوم: البنك مانعه بنفس يوم مقطع تعريفات، ونفس الكرتين كانوا في clip2 يوم 12-23. نقطة الضعف: ما عندنا رقم طلب من حسابنا عن الأجهزة المحمولة.",
+    "recipe": {
+     "pair": "Intel Arc G3 Extreme (Acer Predator Atlas 8) ضد AMD Ryzen Z2 Extreme (Lenovo Legion Go 2 و ROG Xbox Ally X)",
+     "myth": "Intel ضعيف بالأجهزة المحمولة",
+     "test_source": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+     "test_date": "2026-12-18",
+     "twist": "Cyberpunk 2077 على 1200p: Intel على البطارية 49 فريم، و AMD على الكهرب 46 (Ally X) و34 (Legion Go 2)",
+     "fair_point": "ROG Xbox Ally X أرخص بـ 450 دولار (999.99 ضد 1449.99) و Tom's يسميه solid choice، و Legion Go 2 شاشته OLED",
+     "verdict": "تبي أعلى فريمات في جهاز محمول؟ Intel. تبي توفر 450 دولار؟ AMD",
+     "companies": "Intel ضد AMD = 1 من 3 (أول مرة). NVIDIA ضد AMD = 1، و AMD ضد AMD = 1",
+     "candidates": [
+      "RX 9070 XT ضد RTX 5070 Ti 7.4 (ما ينفع اليوم)",
+      "Arc G3 Extreme ضد Ryzen Z2 Extreme 7.2 (اختيرت)",
+      "7900 XTX ضد RX 9070 XT 5.9",
+      "Windows 11 ضد Linux 5.5",
+      "RTX 5060 Ti 8GB ضد RX 9060 XT 8GB (ما تحقق الوصفة)"
+     ]
+    },
+    "facts_to_verify": [
+     "أرقام Cyberpunk من مراجعة Atlas 8: 54 على الكهرب و49 على البطارية، ضد 46 و34 (Ally X) و34 و30 (Legion Go 2)",
+     "Ally X شاشته 1080p و Tom's يختبره على 1080p حسب مراجعة Claw: لا تقول نفس الدقة",
+     "وضع الطاقة لكل جهاز (25 أو 35 واط): لا تقول نفس الاستهلاك",
+     "الصياغة: في اختبار Tom's Hardware، مو كل أجهزة Intel",
+     "أصل الخرافة: أول MSI Claw كان أبطأ من أجهزة Ryzen Z1 Extreme (Windows Central)",
+     "السعرين 999.99 و1449.99 دولار (أمريكا، وقت المراجعة)",
+     "الاسم: Ryzen AI Z2 Extreme في Ally X و Ryzen Z2 Extreme في Legion Go 2"
+    ]
+   },
+   "script": {
+    "hook": "Intel ضعيف بالأجهزة المحمولة؟ هذا كلام قديم.",
+    "words": 74,
+    "est_seconds": 32.7
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 6,
+    "caption_source": "المصدر: Tom's Hardware و Gamers Nexus"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-23T19:57:46+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 تعريف AMD 26.12.1 يعيد الفيديو (7.9، اختبار شكل تشخيص بثلاث علامات)، clip2 رجوع RTX 3070 Ti (8.0، اختبار هوك الحكم أول)، clip3 وصفة Arc G3 Extreme ضد Ryzen Z2 Extreme (7.2، Tom's 2026-12-18). 9070 XT ضد 5070 Ti أعلى (7.4) بس ممنوعة بنفس يوم مقطع تعريفات. البنك 29 + 3 احتياط وصفة. تعطل: MSI/Gigabyte/Intel 403 و TechPowerUp فحص bot"
+  },
+  {
+   "at": "2026-12-23T19:59:07+03:00",
+   "agent": "script-writer",
+   "msg": "3 سكربتات: clip1 69 كلمة/30.5ث، clip2 72/31.8ث، clip3 (amd-recipe) 65/28.8ث. بانتظار التحقق"
+  },
+  {
+   "at": "2026-12-23T20:04:34+03:00",
+   "agent": "fact-checker",
+   "msg": "3 معتمدة: clip1 (تعديلين، ما نزل 26.12.2 لين 12-23، ينعاد الفحص قبل الجدولة)، clip2 (3 تعديلات: 320 واط لنسخة MSI، و DLSS Frame Generation)، clip3 (6 تعديلات: رقم قديم من Gamers Nexus 30 ضد 59، وحذف 'أحسن AMD'، والحكم بين الجهازين)"
+  }
+ ],
+ "updated_at": "2026-12-23T20:05:00+03:00"
+}

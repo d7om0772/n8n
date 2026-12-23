@@ -16,8 +16,13 @@
  },
  {
   "a": 7.42,
-  "b": 11.04,
-  "s": "أول شي: Settings، Windows Update، Check for updates."
+  "b": 10.24,
+  "s": "أول شي: Settings، Windows Update،"
+ },
+ {
+  "a": 10.24,
+  "b": 11.44,
+  "s": "Check for updates."
  },
  {
   "a": 11.44,

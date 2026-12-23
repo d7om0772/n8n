@@ -224,7 +224,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "am4-vs-am5-5800x3d-9800x3d",
    "title": "AM4 انتهى؟ 5800X3D ضد 9800X3D",
    "pillar": "قرار شراء",
@@ -273,7 +273,19 @@
     "caption_source": "المصدر: TechSpot / Hardware Unboxed"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 28.83,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "kept_attempt": 2,
+    "talk_end_s": 28.42,
+    "end_s": 28.82,
+    "edits": "start click zeroed (60 samples + 2 ms fade-in), tail burst cut at 28.58 s (20 ms fade)",
+    "pronunciation_fixes": [],
+    "loudness_lufs": -13.1,
+    "true_peak_dbfs": -1.5,
+    "check": "pass (0 violations, 0 off_center, 0 danger_zone)"
    },
    "qa": {
     "status": "pending",
@@ -331,7 +343,12 @@
    "at": "2026-12-23T03:24:16+03:00",
    "agent": "qa-publisher",
    "msg": "clip2: qa passed (الجولة 1)، مجدول TikTok a9dce24d و Instagram 4300b950 الساعة 20:00"
+  },
+  {
+   "at": "2026-12-23T03:40:45+03:00",
+   "agent": "producer",
+   "msg": "clip3 (amd-recipe) produced: Puck gemini-3.8-flash-tts, 2 attempts same text (kept #2: #1 heard TechSpot/CoD/خذ less clearly). RTX خمسين تسعين heard RTX 5090 in both (no RX mix-up). 28.83 s (talk ends 28.42, END 28.82); twist 'نفس متوسط الفريمات' 13.07-14.29. Start click zeroed, tail burst cut at 28.58. AM4 violet / AM5 blue fixed panes, bars old (+33-35%) -> new (CoD MW4 Extreme ≈ 0%, only ember) -> GPU ceiling -> CPU-bound +40% -> verdict capsules on a scale. Subs max 2 lines at 50 (no subs.json split), NBSP + LTR-line tweak in page. check pass, -13.1 LUFS, -1.5 dBTP."
   }
  ],
- "updated_at": "2026-12-23T03:24:16+03:00"
+ "updated_at": "2026-12-23T03:40:45+03:00"
 }

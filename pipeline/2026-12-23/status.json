@@ -107,7 +107,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "gpu-driver-before-after",
    "title": "تعريف كرتك الجديد ما يسرّع كرتك… إلا إذا كان Intel Arc",
    "pillar": "كسر خرافة",
@@ -201,13 +201,24 @@
     "final": "pipeline/2026-12-23/clip2/final.mp4"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797985431/torbo/2026-12-23/clip2-gpu-driver-before-after.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "a9dce24d-9f0d-4ee2-8ff6-df60a0bc6f3d",
+     "scheduledAt": "2026-12-23T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "4300b950-38b2-408d-8429-47eaa080539c",
+     "scheduledAt": "2026-12-23T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -315,7 +326,12 @@
    "at": "2026-12-23T03:21:59+03:00",
    "agent": "producer",
    "msg": "clip2 produced: Puck gemini-3.8-flash-tts, 2 attempts (kept #1; #2 dropped the lam in حدّث للألعاب). 30.37 s (talk ends 29.98, END 30.38). RX 9070 XT, Arc B580, RTX 5070 Ti all heard right without edits. Tail burst cut at 30.18, start click zeroed. 7 shots before/after per card (no brand comparison, neutral colours), ember only on Arc +16%. check pass (0 violations), -14.2 LUFS, -1.2 dBTP."
+  },
+  {
+   "at": "2026-12-23T03:24:16+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2: qa passed (الجولة 1)، مجدول TikTok a9dce24d و Instagram 4300b950 الساعة 20:00"
   }
  ],
- "updated_at": "2026-12-23T03:21:59+03:00"
+ "updated_at": "2026-12-23T03:24:16+03:00"
 }

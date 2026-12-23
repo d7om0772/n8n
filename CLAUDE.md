@@ -30,7 +30,7 @@
 - `content/ideas.md`: بنك الأفكار (15 فكرة احتياط على الأقل).
 - `content/published.md`: كل اللي انتشر (مرجع منع التكرار + معرّفات المنشورات).
 - `templates/torbo-glass.html`: قالب الفيديو (Glass فاتح بهوية تيربو).
-- **أسبوع وصفة AMD (دفعات 2026-12-19 إلى 2026-12-25، والقرار في تقرير 2026-12-27):** clip3 (23:00) يطبّق وصفة مقطع AMD، وclip1 وclip2 استكشاف. الوسم في `status.json` → `clips[].experiment`، والتفاصيل في `docs/strategy.md` قسم 9 و`config/settings.json` → `experiment`. **هذا مو وضع trial:** المقاطع تنشر عادي.
+- **أسبوع وصفة AMD (دفعات 2026-12-19 إلى 2026-12-28 بعد التمديد، والقرار في تقرير 2027-01-03):** clip3 (23:00) يطبّق وصفة مقطع AMD، وclip1 وclip2 استكشاف. الوسم في `status.json` → `clips[].experiment`، والتفاصيل في `docs/strategy.md` قسم 9 و`config/settings.json` → `experiment`. **هذا مو وضع trial:** المقاطع تنشر عادي.
 
 ## مجلد الدفعة: `pipeline/<تاريخ النشر>/`
 ```

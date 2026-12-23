@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "windows-update-99-percent-fix",
    "title": "تحديث ويندوز يوقف عند 99% ويفشل؟ لا تفرمت جهازك",
    "pillar": "مشكلة وحل",
@@ -84,15 +84,24 @@
     ]
    },
    "qa": {
-    "status": "needs_fix",
-    "rounds": 1,
-    "issues": [
-     "7.42-11.04: الترجمة على 3 أسطر وبخط أصغر (الحد سطرين). اقسمها: \"أول شي: Settings، Windows Update،\" 7.42-10.30 ثم \"Check for updates.\" 10.30-11.44"
-    ]
+    "status": "passed",
+    "rounds": 2,
+    "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797984240/torbo/2026-12-23/clip1-windows-update-99-percent-fix.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "b232e128-36eb-4cf5-a65c-ecfbcd82392a",
+     "scheduledAt": "2026-12-23T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "0b20f3fc-be61-46e6-9202-f77189c5af2d",
+     "scheduledAt": "2026-12-23T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -248,7 +257,12 @@
    "at": "2026-12-23T03:02:33+03:00",
    "agent": "producer",
    "msg": "clip1 إصلاح الجولة 1: ترجمة 7.42-11.04 انقسمت جزئين بخط 50 (أول شي: Settings، Windows Update، 7.42-10.24 سطرين، ثم Check for updates. 10.24-11.44 سطر واحد، القطع على بداية Check). كل الجمل سطرين بالكثير. الصوت نفسه، check pass (0 violations/off_center/danger_zone)، final.mp4 جديد 30.07 ث."
+  },
+  {
+   "at": "2026-12-23T03:04:23+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 round 2: passed. uploaded to Cloudinary and scheduled TikTok b232e128 + Instagram 0b20f3fc at 2026-12-23 17:00 Riyadh"
   }
  ],
- "updated_at": "2026-12-23T03:02:33+03:00"
+ "updated_at": "2026-12-23T03:04:23+03:00"
 }

@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-23",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -224,7 +224,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "am4-vs-am5-5800x3d-9800x3d",
    "title": "AM4 انتهى؟ 5800X3D ضد 9800X3D",
    "pillar": "قرار شراء",
@@ -288,13 +288,24 @@
     "check": "pass (0 violations, 0 off_center, 0 danger_zone)"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797986580/torbo/2026-12-23/clip3-am4-vs-am5-5800x3d-9800x3d.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "6b904309-5625-4f67-bea7-4d4c790d21fb",
+     "scheduledAt": "2026-12-23T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "47e6c71a-0db0-4318-baf0-f863c9d46aed",
+     "scheduledAt": "2026-12-23T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "amd-recipe"
   }
  ],
@@ -348,7 +359,12 @@
    "at": "2026-12-23T03:40:45+03:00",
    "agent": "producer",
    "msg": "clip3 (amd-recipe) produced: Puck gemini-3.8-flash-tts, 2 attempts same text (kept #2: #1 heard TechSpot/CoD/خذ less clearly). RTX خمسين تسعين heard RTX 5090 in both (no RX mix-up). 28.83 s (talk ends 28.42, END 28.82); twist 'نفس متوسط الفريمات' 13.07-14.29. Start click zeroed, tail burst cut at 28.58. AM4 violet / AM5 blue fixed panes, bars old (+33-35%) -> new (CoD MW4 Extreme ≈ 0%, only ember) -> GPU ceiling -> CPU-bound +40% -> verdict capsules on a scale. Subs max 2 lines at 50 (no subs.json split), NBSP + LTR-line tweak in page. check pass, -13.1 LUFS, -1.5 dBTP."
+  },
+  {
+   "at": "2026-12-23T03:43:23+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 (amd-recipe): الفحص passed (جولة 1)، انرفع لـ Cloudinary وانجدول 23:00 على TikTok 6b904309 و Instagram 47e6c71a"
   }
  ],
- "updated_at": "2026-12-23T03:40:45+03:00"
+ "updated_at": "2026-12-23T03:43:43+03:00"
 }

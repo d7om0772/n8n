@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-24",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -156,7 +156,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "intel-arc-g3-vs-ryzen-z2-extreme-handhelds",
    "title": "Intel ضعيف بالأجهزة المحمولة؟ Arc G3 Extreme ضد Ryzen Z2 Extreme",
    "pillar": "قرار شراء",
@@ -206,16 +206,38 @@
     "caption_source": "المصدر: Tom's Hardware و Gamers Nexus"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 32.45,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "note": "المحاولة الثانية مع السطر 2 من الأولى (تركيب داخل السكوت)، والملف كامل مسرّع 4%. رقم 49 ينقال عند 14.28 ث. بدايات الأسطر في align مصححة على الموجة: 3.12، 8.82، 12.71، 20.47، 24.18، 27.90. إعادة whisper في الفحص ممكن ترجع القيم القديمة",
+    "voice_txt_changes": [
+     "السطر 2: MSI صارت إم إس آي (كتابة نطق بس)"
+    ]
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {},
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798075432/torbo/2026-12-24/clip3-intel-arc-g3-vs-ryzen-z2-extreme-handhelds.mp4",
+   "captions": {
+    "tiktok": "caption_tiktok.txt",
+    "instagram": "caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "8c487084-4f16-4ed0-8a00-ad79f0fca452",
+     "scheduledAt": "2026-12-24T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "f8d84cf0-fd52-4657-ba00-35e19fc84904",
+     "scheduledAt": "2026-12-24T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "amd-recipe"
   }
  ],
@@ -264,7 +286,17 @@
    "at": "2026-12-24T03:58:37+03:00",
    "agent": "qa-publisher",
    "msg": "clip2: QA passed (جولة 1)، وانجدول 20:00 على TikTok (f37da1c7) و Instagram (5b77b717)"
+  },
+  {
+   "at": "2026-12-24T04:21:14+03:00",
+   "agent": "producer",
+   "msg": "clip3 جاهز: 32.45 ث، Puck (gemini-3.8-flash-tts، محاولتين، السطر 2 مركب من الأولى)، رقم 49 عند 14.28 ث، check pass=true"
+  },
+  {
+   "at": "2026-12-24T04:24:15+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 [amd-recipe]: QA passed (جولة 1)، مجدول 23:00 على TikTok 8c487084 و Instagram f8d84cf0"
   }
  ],
- "updated_at": "2026-12-24T03:58:37+03:00"
+ "updated_at": "2026-12-24T04:24:35+03:00"
 }

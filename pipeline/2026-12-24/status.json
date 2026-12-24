@@ -84,7 +84,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "rtx-3070-ti-returns-verdict",
    "title": "كرت 2021 رجع للسوق جديد… وما يستاهل (RTX 3070 Ti)",
    "pillar": "أخبار هاردوير مشروحة",
@@ -117,16 +117,40 @@
     "caption_source": "المصدر: NVIDIA و PCGH و VideoCardz"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 30.47,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "note": "الأسطر 1-7 من المحاولة الأولى والسطر 8 من الثانية، مركبة عند السكوت (26.46 ث). بدايات الأسطر في align مصححة على بداية الصوت المقاسة: السطر 2 من 2.72 إلى 3.06، و3 من 5.90 إلى 6.12، و4 من 10.24 إلى 10.44، و8 من 26.36 إلى 26.53. إعادة whisper في الفحص ممكن ترجع القيم القديمة",
+    "punctuation_only": [
+     "السطر 3",
+     "السطر 5",
+     "السطر 8"
+    ]
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {},
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798073890/torbo/2026-12-24/clip2-rtx-3070-ti-returns-verdict.mp4",
+   "captions": {
+    "tiktok": "pipeline/2026-12-24/clip2/caption_tiktok.txt",
+    "instagram": "pipeline/2026-12-24/clip2/caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "f37da1c7-3dd4-4bc0-92ac-76f15bca8df3",
+     "scheduledAt": "2026-12-24T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "5b77b717-f242-4deb-9d38-f49482a39245",
+     "scheduledAt": "2026-12-24T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -230,7 +254,17 @@
    "at": "2026-12-24T03:26:54+03:00",
    "agent": "qa-publisher",
    "msg": "clip1 جولة 2: passed. مجدول TikTok 70b6719d و IG 6d9e942e على 17:00. تعريف AMD لسا 26.12.1"
+  },
+  {
+   "at": "2026-12-24T03:53:47+03:00",
+   "agent": "producer",
+   "msg": "clip2: صوت Puck وفيديو 30.47 ث، check وqa_video نجحوا؛ السطر 8 من المحاولة الثانية، وبدايات الأسطر مصححة على موجة الصوت"
+  },
+  {
+   "at": "2026-12-24T03:58:37+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2: QA passed (جولة 1)، وانجدول 20:00 على TikTok (f37da1c7) و Instagram (5b77b717)"
   }
  ],
- "updated_at": "2026-12-24T03:26:54+03:00"
+ "updated_at": "2026-12-24T03:58:37+03:00"
 }

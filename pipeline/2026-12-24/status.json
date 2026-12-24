@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "amd-driver-video-loop-fix",
    "title": "يوتيوب يعيد نفس اللقطة والصوت ماشي؟ 3 علامات إنه تعريف AMD",
    "pillar": "مشكلة وحل",
@@ -41,16 +41,44 @@
     "recheck_before_schedule": "صفحة تعريفات AMD: إذا نزل أحدث من 26.12.1 ويصلح الفيديو، لا ينجدول بدون تعديل الأسطر 6-8"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 29.73,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "note": "المحاولة الأولى + عبارة (اطفي Hardware acceleration في المتصفح) من المحاولة الثانية، مركبة عند السكوت (24.80 و27.15 ث)",
+    "pronunciation_fix": [
+     "اطفِ ← اطفي"
+    ],
+    "fix_round": 1,
+    "fixed": [
+     "بداية السطر 2: 2.16 ← 2.56 (بداية الصوت المقاسة 2.565)",
+     "بداية السطر 6: 14.90 ← 15.22 (المقاسة 15.225؛ whisper في الفحص يعطي 14.92 وهي داخل سكوت 14.35-15.22، فالفرق 0.30 من whisper)",
+     "بداية السطر 8: 23.78 ← 24.04 (المقاسة 24.045)"
+    ]
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 2,
     "issues": []
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {},
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798071990/torbo/2026-12-24/clip1-amd-driver-video-loop-fix.mp4",
+   "captions": {
+    "tiktok": "pipeline/2026-12-24/clip1/caption_tiktok.txt",
+    "instagram": "pipeline/2026-12-24/clip1/caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "70b6719d-37dc-40b2-a2bb-a077d69d7763",
+     "scheduledAt": "2026-12-24T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "6d9e942e-86e9-4d9e-9b92-93a4737b804d",
+     "scheduledAt": "2026-12-24T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -182,7 +210,27 @@
    "at": "2026-12-23T20:04:34+03:00",
    "agent": "fact-checker",
    "msg": "3 معتمدة: clip1 (تعديلين، ما نزل 26.12.2 لين 12-23، ينعاد الفحص قبل الجدولة)، clip2 (3 تعديلات: 320 واط لنسخة MSI، و DLSS Frame Generation)، clip3 (6 تعديلات: رقم قديم من Gamers Nexus 30 ضد 59، وحذف 'أحسن AMD'، والحكم بين الجهازين)"
+  },
+  {
+   "at": "2026-12-24T03:13:53+03:00",
+   "agent": "producer",
+   "msg": "clip1 جاهز: 29.73 ث، Puck (3 محاولات، الأولى مع عبارة من الثانية عند السكوت)، فحص الصفحة pass بدون مخالفات. نطق معدّل: اطفِ ← اطفي. باقي: إعادة فحص صفحة تعريفات AMD قبل الجدولة"
+  },
+  {
+   "at": "2026-12-24T03:18:33+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 جولة 1: needs_fix (توقيت السطر 2). تعريف AMD لسا 26.12.1. بدون رفع ولا جدولة"
+  },
+  {
+   "at": "2026-12-24T03:22:23+03:00",
+   "agent": "producer",
+   "msg": "clip1 إصلاح 1: صححت بدايات الأسطر 2 و6 و8 في align (lines+words) على الصوت المقاس، وأعدت الترجمة والرندر. المدة 29.73 ث، الصوت والنص والمشاهد بدون تغيير"
+  },
+  {
+   "at": "2026-12-24T03:26:54+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 جولة 2: passed. مجدول TikTok 70b6719d و IG 6d9e942e على 17:00. تعريف AMD لسا 26.12.1"
   }
  ],
- "updated_at": "2026-12-23T20:05:00+03:00"
+ "updated_at": "2026-12-24T03:26:54+03:00"
 }

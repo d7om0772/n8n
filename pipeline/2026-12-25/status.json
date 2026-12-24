@@ -1,0 +1,185 @@
+{
+ "publish_date": "2026-12-25",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "checked",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "checked",
+   "slug": "folder-in-use-file-locksmith",
+   "title": "الفولدر ما ينحذف ومفتوح في برنامج ثاني؟ مين ماسكه؟",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.4,
+    "scores": {
+     "demand": 8,
+     "timing": 6,
+     "motion": 8
+    },
+    "why": "ويندوز يرفض حذف الفولدر ويقول مفتوح في برنامج ثاني وما يقول مين. ملاحظات Microsoft الرسمية للنسخة التجريبية 26340.10147 (4/12/2026) تضيف اسم البرنامج للرسالة، وغطاها Windows Latest (7/12) و TechSpot وغيرهم. والحل الموجود اليوم رسمي: File Locksmith في PowerToys (Microsoft Learn). مشاكل ويندوز تمشي عندنا: تحديث 99% (نزل 12-23) جاب 745 تيك توك و1,452 انستقرام.",
+    "test": "شكل جديد: كشف الفاعل (تحقيق قصير: الفولدر مقفول، 3 برامج مشتبه فيها، وبعدها ينكشف الاسم). الهوك مشكلة طارئة والركيزة مشكلة وحل عاديين، فالمتغير الوحيد هو الشكل",
+    "facts_to_verify": [
+     "نص رسالة ويندوز بالضبط (Folder In Use)",
+     "المسار: كليك يمين ثم Show more options ثم Unlock with File Locksmith (https://learn.microsoft.com/en-us/windows/powertoys/file-locksmith)",
+     "File Locksmith يفحص اللي داخل الفولدر، وبرامج مستخدم ثاني تحتاج Restart as administrator",
+     "End task يقفل بالقوة: تنبيه احفظ شغلك قبل",
+     "الميزة الجديدة تجريبية (Experimental) وبدون موعد رسمي. فبراير أو مارس 2027 توقع Windows Latest بس",
+     "متطلبات PowerToys: ويندوز 11 أو ويندوز 10 نسخة 2004 وأحدث",
+     "بدون كلمة ببلاش أو مجاناً"
+    ]
+   },
+   "script": {
+    "hook": "فولدرك ما ينحذف؟ مين ماسكه؟",
+    "words": 70,
+    "est_seconds": 30.8
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: Microsoft Learn"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "checked",
+   "slug": "native-nvme-windows-11-explained",
+   "title": "ويندوز يكلم الـ SSD بلغة قديمة… ومايكروسوفت بتغيّرها (Native NVMe)",
+   "pillar": "كيف يشتغل",
+   "idea": {
+    "score": 8.3,
+    "scores": {
+     "demand": 8,
+     "timing": 9,
+     "motion": 8
+    },
+    "why": "Windows Latest و VideoCardz (2026-12-24): مهندس التخزين في مايكروسوفت أكد إن Native NVMe بيجي لويندوز 11 بنفس كود السيرفر. اليوم ويندوز يترجم أوامر SCSI إلى NVMe (جدول رسمي في Microsoft Learn)، والجديد يشيل الترجمة: +34% عمليات قراءة عشوائية على Windows Server 2025. أقرب مقاطعنا: UEFI جاب 4,141 تيك توك ولسا يكبر، وصحة الـ SSD جابت 1,481 انستقرام.",
+    "test": "شكل جديد: تشبيه واحد من أول المقطع لآخره (ويندوز والـ SSD بينهم مترجم). الهوك ادعاء يكسر معتقد من الصيغ المجربة، فالمتغير الوحيد هو الشكل",
+    "facts_to_verify": [
+     "الصياغة تخطط تجيبها: planning on bringing it to client، وما فيه موعد رسمي لويندوز 11",
+     "+34% عمليات قراءة عشوائية 4K (من 10 إلى 13.4 مليون) على Windows Server 2025 وأربع SSD سيرفرات: مو سرعة ألعاب ولا سرعة القرص",
+     "SCSI: a method traditionally used for older, slower drives (إعلان Microsoft لـ Windows Server 2025)",
+     "ما انذكرت في ملاحظات النسخ التجريبية لين 29728.1002 (14/12/2026): يتأكد إذا نزلت نسخة أحدث",
+     "مكان SSD (NVMe) في Task Manager ثم Performance",
+     "ممنوع ذكر التفعيل بالريجستري أو أدوات خارجية"
+    ]
+   },
+   "script": {
+    "hook": "ويندوز يكلم الـ SSD بلغة قديمة.",
+    "words": 63,
+    "est_seconds": 27.8
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 5,
+    "caption_source": "المصدر: Microsoft و Windows Latest و VideoCardz"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "checked",
+   "slug": "rx-9070-xt-vs-rtx-5070-ti",
+   "title": "الـ Ti أقوى بمراحل؟ RX 9070 XT ضد RTX 5070 Ti",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.4,
+    "scores": {
+     "demand": 8,
+     "timing": 6,
+     "motion": 8
+    },
+    "why": "اختبار ComputerBase 2026-11-27: على 1440p بدون راي تريسنق أبطأ اللحظات 103.1 ضد 102.7 (تعادل) والمتوسط +4% للـ Ti بس، والفرق ينقاس وما ينحس. مقطعنا RTX 5070 ضد RX 9070 أعلى مقطع عندنا (7,550 تيك توك). كانت المرشح الأول وتأجلت 12-23 و12-24 بسبب مقاطع التعريفات بنفس اليوم.",
+    "recipe": {
+     "pair": "RX 9070 XT ضد RTX 5070 Ti",
+     "myth": "الـ RTX 5070 Ti أقوى بمراحل",
+     "test_source": "https://www.computerbase.de/artikel/grafikkarten/radeon-rx-9070-xt-geforce-rtx-5070-ti-benchmark-2026.100412/",
+     "test_date": "2026-11-27",
+     "twist": "1440p بدون راي تريسنق، 1% lows: 102.7 للـ RX 9070 XT ضد 103.1 للـ RTX 5070 Ti (تعادل)، والمتوسط 120.3 ضد 125.2 (4% بس)",
+     "fair_point": "RTX 5070 Ti أسرع مع الراي تريسنق (5% على 1440p و9% على 4K) وميزات DLSS أكثر (Ray Reconstruction و Multi Frame Generation)",
+     "verdict": "تبي راي تريسنق ثقيل وميزات DLSS؟ RTX 5070 Ti. تبي نفس الأداء العادي وتدفع أقل؟ RX 9070 XT",
+     "companies": "NVIDIA ضد AMD = 2 من 3. AMD ضد AMD = 1، و Intel ضد AMD = 1",
+     "candidates": [
+      "RX 9070 XT ضد RTX 5070 Ti 7.4 (اختيرت)",
+      "Ryzen 5 3600 ضد Ryzen 7 5800X3D 6.5 (جديدة، احتياط)",
+      "RX 7900 XTX ضد RX 9070 XT 5.9 (الأفضل 12-26)",
+      "Windows 11 ضد Linux 5.5"
+     ]
+    },
+    "facts_to_verify": [
+     "103.1 ضد 102.7 (1% lows) و125.2 ضد 120.3 (المتوسط)، 1440p Rasterizer، صفحة seite-2. الـ Ti متقدم بـ 0.4 فريم: قل تعادل مو AMD أسرع",
+     "متوسط بدون راي تريسنق من 16 لعبة، والاختبار كله 20 لعبة",
+     "الاختبار مع upscaling (FSR 4.1 و DLSS)",
+     "الراي تريسنق: +5% (1440p) و+9% (4K) لصالح RTX 5070 Ti",
+     "السعر 1349 ضد 945 يورو (ألمانيا، 2026-11-26): سطر واحد بالكثير وبدون تحويل للريال",
+     "لا تذكر تعريف 26.12.1 ولا أرقام التعريفات"
+    ]
+   },
+   "script": {
+    "hook": "خمسين سبعين تي آي أقوى بمراحل؟ مو دقيق.",
+    "words": 75,
+    "est_seconds": 33.0
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 6,
+    "caption_source": "المصدر: ComputerBase"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-24T19:57:21+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 الفولدر مفتوح في برنامج ثاني (7.4، اختبار: كشف الفاعل)، clip2 Native NVMe لويندوز 11 (8.3، اختبار: تشبيه واحد)، clip3 RX 9070 XT ضد RTX 5070 Ti (7.4، NVIDIA ضد AMD = 2 من 3). زوج وصفة جديد في البنك: Ryzen 5 3600 ضد 5800X3D (6.5)، و7900 XTX ضد 9070 XT مقترح لـ 12-26. البنك 32 احتياط + 3 وصفة. تعطل: Pureinfotech 403، وبدون Apify"
+  },
+  {
+   "at": "2026-12-24T19:59:04+03:00",
+   "agent": "script-writer",
+   "msg": "سكربتات 3 مقاطع: clip1 67 كلمة (29.6 ث)، clip2 61 كلمة (27 ث)، clip3 وصفة 74 كلمة (32.7 ث، رقم 103 عند الكلمة 34)"
+  },
+  {
+   "at": "2026-12-24T20:03:22+03:00",
+   "agent": "fact-checker",
+   "msg": "اعتماد 3 من 3 بعد تعديل: clip1 (3) المسار يغطي القائمتين، clip2 (5) بدون كل/لازم وأضفنا كخيار وغالباً، clip3 (6) تصحيح 'لين 9%' إلى متوسط 9% على 4K وتأريخ السعر"
+  }
+ ],
+ "updated_at": "2026-12-24T20:03:51+03:00"
+}

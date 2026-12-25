@@ -70,7 +70,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "native-nvme-windows-11-explained",
    "title": "ويندوز يكلم الـ SSD بلغة قديمة… ومايكروسوفت بتغيّرها (Native NVMe)",
    "pillar": "كيف يشتغل",
@@ -103,16 +103,31 @@
     "caption_source": "المصدر: Microsoft و Windows Latest و VideoCardz"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 29.97,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798158831/torbo/2026-12-25/clip2-nvme-scsi-translator.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "906f23e9-f461-4182-8a0f-7ce2912d07f6",
+     "scheduledAt": "2026-12-25T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "2da4bbb7-ef04-4028-a1f7-f55c96f7d4a7",
+     "scheduledAt": "2026-12-25T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -204,7 +219,17 @@
    "at": "2026-12-25T03:11:59+03:00",
    "agent": "qa-publisher",
    "msg": "clip1: QA passed (جولة 1)، مجدول 17:00 على TikTok 4bfca800 وInstagram 52534e6e. أول محاولة create_post رفضها publish_guard لأن media_url ما كان مسجل بعد الرفع؛ سجلته وأعدت الطلب."
+  },
+  {
+   "at": "2026-12-25T03:31:29+03:00",
+   "agent": "producer",
+   "msg": "clip2: صوت Puck (المحاولة 2 من 3، سكازي طلعت صح) وفيديو 29.97 ث بتشبيه المترجم. توقيت الأسطر مصحح على موجة الصوت. check و qa_video pass"
+  },
+  {
+   "at": "2026-12-25T03:34:11+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 passed QA (r1) and scheduled 20:00 Riyadh: TikTok 906f23e9-f461-4182-8a0f-7ce2912d07f6, Instagram 2da4bbb7-ef04-4028-a1f7-f55c96f7d4a7. qa/align lines 2 and 5 differ 0.26/0.33s from align/ (whisper starts early; voice.wav waveform matches align/)."
   }
  ],
- "updated_at": "2026-12-25T03:11:59+03:00"
+ "updated_at": "2026-12-25T03:34:11+03:00"
 }

@@ -1,0 +1,160 @@
+{
+ "publish_date": "2026-12-26",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "checked",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "checked",
+   "slug": "laptop-lid-hibernate-not-sleep",
+   "title": "تقفل لابتوبك وتنام؟ هو ما ينام (Hibernate بدل Sleep)",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 8.3,
+    "why": "خبر هالأسبوع لف مواقع كثيرة (TechSpot و Wccftech و TweakTown): لابتوب قيمنق ذابت أزراره وهو مقفول على إنه نايم، والمشتبه الأول Modern Standby. ومايكروسوفت غيّرت القاعدة فصار اللابتوب يبقى نص صاحي أكثر إذا بطاريته عالية. الحل إعداد رسمي واحد: قفل الغطا = Hibernate",
+    "test": "مجال جديد: لابتوبات",
+    "facts_to_verify": [
+     "السبب ما تأكد: Modern Standby مشتبه أول بس، والقصة رواية صاحب الجهاز، وما نذكر اسم الشركة",
+     "وصف الضرر: warped, bubbled, and melted، وبدون أي درجة حرارة",
+     "المسار من Microsoft Support: Control Panel ثم Power Options ثم Choose what closing the lid does ثم When I close the lid ثم Hibernate، وهل لازم تفعيل Hibernate أول",
+     "رقم 80%: في Windows Latest و TechSpot، ومدونة Microsoft تقول high charge بدون رقم",
+     "Hibernate يستهلك طاقة شبه معدومة ويفتح أبطأ (مدونة Microsoft 2026-11-11)",
+     "مو كل لابتوب فيه Modern Standby (powercfg /a)"
+    ]
+   },
+   "script": {
+    "hook": "لابتوبك المقفول؟ ممكن يكون صاحي.",
+    "words": 73,
+    "est_seconds": 32.2
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: Microsoft و TechSpot"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "checked",
+   "slug": "gpu-warranty-denied-scratch-bent-pcb",
+   "title": "كرته بـ 1,700 دولار… والضمان رفضه",
+   "pillar": "أخبار هاردوير مشروحة",
+   "idea": {
+    "score": 8.0,
+    "why": "الكروت أقوى موضوع عندنا (7,550 و3,313 تيك توك)، وحالتين رفض ضمان منشورة 2026-12-18 (TheFPSReview)، وشروط ASUS و ASRock الرسمية تقول إن خدش الأطراف الذهبية أو ضرر اللوحة برا الضمان",
+    "test": "شكل جديد: قصة حقيقية (شخص ومشكلة ورد الشركة والدرس)",
+    "facts_to_verify": [
+     "القصتين رواية مستخدمين: قل حسب صاحب الكرت، وما نذكر اسم الشركة ولا نتهمها",
+     "RTX 4090 انشرى قبل سنتين بـ 1,700 دولار، والرفض بسبب PCB deformation",
+     "صفحة ASUS: Cracks or damage للوحة و damaged gold plating للأطراف الذهبية، وما كتبت bent",
+     "وثيقة ASRock (نوفمبر 2023، لأمريكا بس): خدش الأطراف الذهبية واللوحة المعوجة = Out of Warranty",
+     "الصور تقوي موقفك وما تضمن حقك (صاحب الـ 4090 صوّر قبل الإرسال وانرفض)",
+     "فك الكرت قبل شحن الجهاز: نصيحة منا إلا إذا لقينا مصدر رسمي"
+    ]
+   },
+   "script": {
+    "hook": "كرته بـ 1,700 دولار، والضمان رفضه.",
+    "words": 70,
+    "est_seconds": 30.8
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: VideoCardz، وشروط ASUS و ASRock (أمريكا)"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "checked",
+   "slug": "rx-7900-xtx-vs-rx-9070-xt",
+   "title": "الكرت الجديد أسرع دايم؟ RX 7900 XTX ضد RX 9070 XT",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.0,
+    "why": "اختبار TechSpot لـ 51 لعبة: تعادل بالمتوسط، والكرت القديم أسرع بـ 32% في Counter-Strike 2 على 4K. و12-26 آخر يوم للاختبار داخل نافذة الـ 60 يوم. ومقطع كرت قديم (RTX 3070 Ti) جاب 3,313 تيك توك في يوم",
+    "facts_to_verify": [
+     "32% = Counter-Strike 2 على 4K بإعدادات Very High، و25% على Medium",
+     "nearly identical في متوسط 51 لعبة، و5 ألعاب بس فرقها فوق 10%",
+     "Forza Horizon 6: الجديد أسرع بـ 23% (تأكد من إعداد الراي تريسنق)",
+     "مع FSR 4.1 الجديد أسرع 9% على 1440p و11% على 4K، متوسط 15 لعبة مو 51",
+     "تاريخ الاختبارين 2026-10-28 و2026-12-02",
+     "ما نذكر GTA أبداً ولا أسعار"
+    ],
+    "recipe": {
+     "pair": "RX 7900 XTX ضد RX 9070 XT",
+     "myth": "الكرت الجديد أسرع دايم",
+     "test_source": "https://www.techspot.com/review/3191-radeon-9070-xt-vs-radeon-7900-xtx/",
+     "test_date": "2026-10-28",
+     "twist": "الكرت القديم أسرع بـ 32% في Counter-Strike 2 على 4K، والمتوسط في 51 لعبة تعادل"
+    }
+   },
+   "script": {
+    "hook": "الكرت الجديد أسرع دايم؟ مو دقيق.",
+    "words": 73,
+    "est_seconds": 32.2
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: TechSpot (أكتوبر وديسمبر 2026)"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-25T20:00:00+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 لابتوب مقفول ويسخن/Hibernate (8.3، اختبار مجال لابتوبات)، clip2 ضمان الكرت المرفوض (8.0، اختبار شكل قصة حقيقية)، clip3 وصفة 7900 XTX ضد 9070 XT (7.0). البنك 34 + 4 للوصفة. زوج 12-28: RTX 5080 ضد 9070 XT (اختباره المباشر قديم، يحتاج تأكيد) أو RTX 5060 Ti 16GB ضد 9060 XT 16GB (PCGH 2026-11-04). تعطل: TechPowerUp و MSI و Gigabyte و Pureinfotech 403، و Reddit فاضي"
+  },
+  {
+   "at": "2026-12-25T20:01:51+03:00",
+   "agent": "script-writer",
+   "msg": "3 سكربتات جاهزة: clip1 73 كلمة (~32 ث)، clip2 67 كلمة (~30 ث)، clip3 amd-recipe 69 كلمة (~30 ث)"
+  },
+  {
+   "at": "2026-12-25T20:06:48+03:00",
+   "agent": "fact-checker",
+   "msg": "اعتماد الثلاثة: clip1 معتمد (3 تعديلات، Hibernate متوفر على Modern Standby والتفعيل صار بالأمر powercfg /hibernate on)، clip2 معتمد (تعديل واحد، فك الكرت صار الأسلم مو نهي مطلق)، clip3 معتمد (تعديلين، 11% من اختبار ثاني بـ 15 لعبة، والرقم 32% يخلص حوالي 14 ث)"
+  }
+ ],
+ "updated_at": "2026-12-25T20:07:13+03:00"
+}

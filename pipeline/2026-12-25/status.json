@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "folder-in-use-file-locksmith",
    "title": "الفولدر ما ينحذف ومفتوح في برنامج ثاني؟ مين ماسكه؟",
    "pillar": "مشكلة وحل",
@@ -40,16 +40,31 @@
     "caption_source": "المصدر: Microsoft Learn"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 31.8,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798157475/torbo/2026-12-25/clip1-folder-in-use-file-locksmith.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "4bfca800-71b7-468a-b8f4-822a3e9ac7e5",
+     "scheduledAt": "2026-12-25T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "52534e6e-03cb-419f-bd9e-e73f71eb6154",
+     "scheduledAt": "2026-12-25T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -179,7 +194,17 @@
    "at": "2026-12-24T20:03:22+03:00",
    "agent": "fact-checker",
    "msg": "اعتماد 3 من 3 بعد تعديل: clip1 (3) المسار يغطي القائمتين، clip2 (5) بدون كل/لازم وأضفنا كخيار وغالباً، clip3 (6) تصحيح 'لين 9%' إلى متوسط 9% على 4K وتأريخ السعر"
+  },
+  {
+   "at": "2026-12-25T03:08:55+03:00",
+   "agent": "producer",
+   "msg": "clip1: صوت Puck (المحاولة 1 من 3، وجملة 'يطلع لك اسم الفاعل' مبطّأة 10%) وفيديو 31.8 ث. توقيت الأسطر مصحح على موجة الصوت. check و qa_video pass"
+  },
+  {
+   "at": "2026-12-25T03:11:59+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1: QA passed (جولة 1)، مجدول 17:00 على TikTok 4bfca800 وInstagram 52534e6e. أول محاولة create_post رفضها publish_guard لأن media_url ما كان مسجل بعد الرفع؛ سجلته وأعدت الطلب."
   }
  ],
- "updated_at": "2026-12-24T20:03:51+03:00"
+ "updated_at": "2026-12-25T03:11:59+03:00"
 }

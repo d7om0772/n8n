@@ -52,6 +52,10 @@
     "max_duration_s": 38,
     "min_duration_s": 22,
     "template": "templates/torbo-glass.html",
+    "no_faces_or_heads": {
+      "_note": "قرار صاحب الحساب 2026-12-25: ممنوع العيون والوجوه والرؤوس، حتى على الجماد. اليد والأصابع مسموحة (CLAUDE.md قاعدة 11). publish_guard يرفض أي مقطع من هذا التاريخ إذا qa.no_faces_or_heads مو true.",
+      "enforced_from": "2026-12-26"
+    },
     "safe_zones_px": {
       "top": 300,
       "bottom": 380,

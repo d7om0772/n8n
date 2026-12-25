@@ -88,11 +88,18 @@ const srv = http.createServer((q, r) => { const p = path.join(root, decodeURICom
       const text = (typeof TEXT !== 'undefined') ? TEXT.map(x => ({ s: x.s, a: x.a, b: x.b })) : [];
       return { total: window.TOTAL, frames, fonts, violations: viol, text, centring };
     }, step);
+    // owner's rule 2026-12-25: no eyes, faces or heads, not even on objects (hands are fine). A helper that draws one is caught by its name; QA's eyes are the real check.
+    const src = fs.readFileSync(page, 'utf8'), HEADS = new Set('face faces eye eyes blink mouth smile nose head person people human man woman boy girl kid user avatar silhouette bust hider mascot character robot monster animal cat dog bird insect bug spider emoji skull'.split(' '));
+    for (const m of src.matchAll(/(?:function\s+(\w+)\s*\(\s*c\s*[,)]|(?:const|let|var|,)\s*(\w+)\s*=\s*\(?\s*c\s*[,)=])/g)) {
+      const name = m[1] || m[2], hit = name.replace(/([a-z0-9])([A-Z])/g, '$1 $2').toLowerCase().split(/[\s_]+/).map(w => w.replace(/\d+$/, '')).find(w => HEADS.has(w));
+      if (hit) res.violations.push({ t: 0, text: name, zones: [`face_or_head: ${name}() draws eyes, a face or a head (CLAUDE.md rule 11: forbidden, even on objects). Replace the drawing itself, don't rename it`] }); }
+    for (const m of new Set(src.match(/[\u{1F400}-\u{1F43F}\u{1F440}\u{1F441}\u{1F464}-\u{1F482}\u{1F600}-\u{1F64F}\u{1F910}-\u{1F917}\u{1F920}-\u{1F93E}\u{1F970}-\u{1F97A}\u{1F980}-\u{1F9AE}\u{1F9D0}-\u{1F9DF}]/gu) || []))
+      res.violations.push({ t: 0, text: m, zones: ['face_or_head: emoji with eyes, a face, a person or an animal (CLAUDE.md rule 11)'] });
     res.page_errors = errors;
     res.pass = res.violations.length === 0 && res.fonts.Rx && res.fonts.Px && errors.length === 0;
     fs.writeFileSync(out, JSON.stringify(res, null, 1));
     const offc = res.violations.filter(v => v.zones.some(z => /off_center/.test(z))).length, dz = res.violations.filter(v => v.zones.some(z => /danger_zone/.test(z))).length;
-    console.log(JSON.stringify({ pass: res.pass, violations: res.violations.length, off_center: offc, danger_zone: dz, fonts: res.fonts, errors: errors.length, total: res.total }));
+    console.log(JSON.stringify({ pass: res.pass, violations: res.violations.length, off_center: offc, danger_zone: dz, face_or_head: res.violations.filter(v => v.zones.some(z => /face_or_head/.test(z))).length, fonts: res.fonts, errors: errors.length, total: res.total }));
   }
   await browser.close(); srv.close();
 })().catch(e => { console.error('FAILED', e.message); process.exit(1); });

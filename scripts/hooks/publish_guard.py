@@ -9,6 +9,8 @@
     (17:00/20:00/23:00 Riyadh) in the future, that account has fewer than the hard cap (3) for that Riyadh date, the slot
     is not taken yet, the AI-generated label is on, and every media URL belongs to a clip that the fact-checker
     approved AND QA passed (pipeline/<date>/status.json, same publish date)
+  * from settings.video.no_faces_or_heads.enforced_from on: QA must also have certified qa.no_faces_or_heads = true
+    (owner's rule 2026-12-25: no eyes, faces or heads, not even on objects)
 Blocks by exiting 2 with the reason on stderr (Claude Code shows it to the agent).
 """
 import glob, json, os, sys
@@ -112,6 +114,10 @@ def main():
             deny(f"{c['id']} is not approved by the fact-checker")
         if (c.get("qa") or {}).get("status") != "passed":
             deny(f"{c['id']} has not passed QA")
+        since = (S["video"].get("no_faces_or_heads") or {}).get("enforced_from")
+        if since and date >= since and (c.get("qa") or {}).get("no_faces_or_heads") is not True:
+            deny(f"{c['id']}: QA has not certified qa.no_faces_or_heads = true (CLAUDE.md rule 11). Look at every frame in qa/contact.jpg "
+                 "for eyes, faces or heads (people, animals, robots, silhouettes, faces on objects); if there is any, the clip is needs_fix")
         if c.get("slot") != local.strftime("%H:%M"):
             deny(f"{c['id']} belongs to slot {c.get('slot')}, not {local:%H:%M}")
 

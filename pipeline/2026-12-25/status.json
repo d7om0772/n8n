@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-25",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -133,7 +133,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "rx-9070-xt-vs-rtx-5070-ti",
    "title": "الـ Ti أقوى بمراحل؟ RX 9070 XT ضد RTX 5070 Ti",
    "pillar": "قرار شراء",
@@ -181,16 +181,31 @@
     "caption_source": "المصدر: ComputerBase"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 28.5,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 1
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
+    "status": "passed",
+    "rounds": 1,
     "issues": []
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798159639/torbo/2026-12-25/clip3-rx-9070-xt-vs-rtx-5070-ti.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "fe552d48-9f33-4728-aa91-5816a07beeee",
+     "scheduledAt": "2026-12-25T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "99474bc2-2328-4047-92ee-b3e9e7e957c6",
+     "scheduledAt": "2026-12-25T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "amd-recipe"
   }
  ],
@@ -229,7 +244,17 @@
    "at": "2026-12-25T03:34:11+03:00",
    "agent": "qa-publisher",
    "msg": "clip2 passed QA (r1) and scheduled 20:00 Riyadh: TikTok 906f23e9-f461-4182-8a0f-7ce2912d07f6, Instagram 2da4bbb7-ef04-4028-a1f7-f55c96f7d4a7. qa/align lines 2 and 5 differ 0.26/0.33s from align/ (whisper starts early; voice.wav waveform matches align/)."
+  },
+  {
+   "at": "2026-12-25T03:44:36+03:00",
+   "agent": "producer",
+   "msg": "clip3 (amd-recipe): final.mp4 28.5s, Puck gemini-3.8-flash-tts محاولة 1، check pass، 103 تنقال عند 11.36 ث"
+  },
+  {
+   "at": "2026-12-25T03:47:45+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 [amd-recipe]: QA passed (r1)، مجدول 23:00 على TikTok (fe552d48) وInstagram (99474bc2)"
   }
  ],
- "updated_at": "2026-12-25T03:34:11+03:00"
+ "updated_at": "2026-12-25T03:48:05+03:00"
 }

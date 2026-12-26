@@ -69,7 +69,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "gpu-warranty-denied-scratch-bent-pcb",
    "title": "كرته بـ 1,700 دولار… والضمان رفضه",
    "pillar": "أخبار هاردوير مشروحة",
@@ -97,16 +97,32 @@
     "caption_source": "المصدر: VideoCardz، وشروط ASUS و ASRock (أمريكا)"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 31.97,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798244930/torbo/2026-12-26/clip2-rtx-4090-warranty-rejected.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "e6f67481-ab32-4153-a5cd-8a09c093539c",
+     "scheduledAt": "2026-12-26T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "adc6b112-0337-4959-8044-e306f7695d09",
+     "scheduledAt": "2026-12-26T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -189,7 +205,17 @@
    "at": "2026-12-26T03:06:55+03:00",
    "agent": "qa-publisher",
    "msg": "clip1: passed (جولة 1)، مجدول 17:00 على TikTok b829390b و Instagram 7c38b72e"
+  },
+  {
+   "at": "2026-12-26T03:26:34+03:00",
+   "agent": "producer",
+   "msg": "clip2 جاهز: 31.97 ث، Puck (gemini-3.8-flash-tts، المحاولة 2 مع السطر الأخير من 3 لأن 'تقوّي' انسمعت 'تقول')، check نجح، والقصة بالأشياء بدون أي شخص، والشارتين موجودين"
+  },
+  {
+   "at": "2026-12-26T03:29:19+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2: passed (الجولة 1) وانجدول 20:00 على TikTok (e6f67481) وInstagram (adc6b112). ملاحظة: السطر الأخير أعلى طبقة من باقي الصوت."
   }
  ],
- "updated_at": "2026-12-26T03:06:55+03:00"
+ "updated_at": "2026-12-26T03:29:19+03:00"
 }

@@ -1,0 +1,165 @@
+{
+ "publish_date": "2026-12-27",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "checked",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "checked",
+   "slug": "cooler-plastic-film-left-on",
+   "title": "مبردك جديد والمعالج حار؟ شيّك على البلاستيك",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 8.2,
+    "why": "ط7 ت9 م9. Tom's Hardware (2026-12-25) و VideoCardz: كرت Radeon VII لقوا داخله بلاستيك مكتوب عليه REMOVE من أكثر من 7 سنين. و NZXT و XPG رسمياً: حرارة عالية بعد تركيب مبرد جديد، دوّر على البلاستيك أول.",
+    "test": "هوك جديد: \"موقف المشاهد\" (توّه مركّب مبرد جديد والحرارة طالعة)",
+    "facts_to_verify": [
+     "70 درجة أو أعلى = حرارة الخمول في BIOS حسب NZXT، مو وقت اللعب",
+     "ما تأكد إن البلاستيك سبب مشاكل الـ Radeon VII، والبلاستيك كان على وسادات VRM",
+     "15 و30 درجة في RTX 3070 نتيجة شيل البلاستيك والمعجون الجديد مع بعض",
+     "بلاستيك وسادة مبرد الـ SSD: دليل Lenovo LOQ و iFixit",
+     "لازم معجون جديد بعد فك المبرد (NZXT)",
+     "البلاستيك مو على كل مبرد، وجهاز جاهز بضمان يكلّم الشركة أول"
+    ]
+   },
+   "script": {
+    "hook": "ركّبت مبرد جديد والمعالج لسا حار؟",
+    "words": 69,
+    "est_seconds": 30.5
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: NZXT و XPG و Tom's Hardware"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "checked",
+   "slug": "750hz-monitor-only-at-720p",
+   "title": "شاشة 750 هرتز؟ بس على دقة 720",
+   "pillar": "أخبار هاردوير مشروحة",
+   "idea": {
+    "score": 8.5,
+    "why": "ط7 ت10 م9. MSI (2026-12-18) و ASUS (2026-12-22) أعلنوا شاشات OLED بـ 750 هرتز قبل CES، والرقم على 1280x720 بس، وعلى 1440p هي 400. مصدر ASUS الرسمي انفتح، وغطّاه Tom's Hardware و TFTCentral و KitGuru و Notebookcheck و HWBusters.",
+    "test": "مجال جديد: شراء الشاشات (كيف تقرا المواصفات)",
+    "facts_to_verify": [
+     "750Hz على HD و520 على FHD و400 على QHD: موديلات MSI 271QPDX40 و271QEDX40 و ASUS XG27AQDNG Gen2 بس",
+     "720p = ربع بكسلات 1440p (921,600 ضد 3,686,400)",
+     "1.33 ملي ثانية ضد 2.5 (حساب 1000 على الهرتز)",
+     "لا يقال أسرع شاشة في العالم: ASUS عندها IPS بـ 920Hz على HD",
+     "السعر وموعد البيع لموديلات 27 بوصة ما انعلنوا",
+     "الشركات كاتبة الأوضاع بوضوح، فما نقول خدعة"
+    ]
+   },
+   "script": {
+    "hook": "شاشة 750 هرتز؟ فيها شرط.",
+    "words": 65,
+    "est_seconds": 28.8
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: ASUS ROG و TFTCentral و Notebookcheck"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "checked",
+   "slug": "rtx-5060-ti-16gb-vs-rx-9060-xt-16gb",
+   "title": "تدفع أكثر تاخذ أكثر؟ RTX 5060 Ti 16GB ضد RX 9060 XT 16GB",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 8.3,
+    "why": "ط8 ت9 م8. PCGH نشر اختبار مباشر 2026-12-24 (43 اختبار): الـ Ti أغلى بـ 25% في ألمانيا، والفرق بدون راي تريسنق حوالي 4% في مؤشر PCGH (نوفمبر). ووصفات NVIDIA ضد AMD هي الأعلى عندنا (1,129 و1,502 تيك توك).",
+    "facts_to_verify": [
+     "4% من مؤشر PCGH بتاريخ 2026-11-04 (41.6 ضد 40.1، بدون راي تريسنق)، مو من اختبار 24 ديسمبر",
+     "السعرين 680 و850 يورو في ألمانيا وقت الاختبار، بدون تحويل للريال",
+     "مع الراي تريسنق RTX يبتعد، وما له رقم نصي في المقال",
+     "كفاءة NVIDIA أعلى بحوالي 10%",
+     "Multi Frame Generation لين 5 فريمات ضد فريم واحد عند AMD، وهي فريمات مولّدة",
+     "النسختين 16GB مو 8GB"
+    ],
+    "recipe": {
+     "pair": "RTX 5060 Ti 16GB ضد RX 9060 XT 16GB",
+     "myth": "تدفع أكثر تاخذ أكثر",
+     "test_source": "https://www.pcgameshardware.de/Geforce-RTX-5060-Ti-16GB-Grafikkarte-281131/Tests/RX-9060-XT-vs-RTX-5060-Ti-Grafikkarte-mit-16GB-fuer-WQHD-1562790/",
+     "test_date": "2026-12-24",
+     "twist": "تدفع 25% زيادة وتاخذ حوالي 4% بس بدون راي تريسنق"
+    }
+   },
+   "script": {
+    "hook": "تدفع أكثر، تاخذ أكثر؟ مو دقيق.",
+    "words": 72,
+    "est_seconds": 31.8
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 4,
+    "caption_source": "المصدر: PCGH (ديسمبر 2026)، والأسعار في ألمانيا وقت الاختبار"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-26T19:57:52+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 بلاستيك المبرد (8.2، هوك موقف المشاهد)، clip2 شاشة 750 هرتز على 720p (8.5، مجال الشاشات)، clip3 وصفة RTX 5060 Ti 16GB ضد RX 9060 XT 16GB (8.3، PCGH 2026-12-24). NVIDIA ضد AMD وصلت 3 من 3. البنك 35 + 3 للوصفة. بدون Apify. تعطل: MSI و Guru3D و Igor's Lab 403"
+  },
+  {
+   "at": "2026-12-26T19:59:52+03:00",
+   "agent": "script-writer",
+   "msg": "3 سكربتات: clip1 65 كلمة، clip2 65 كلمة، clip3 (وصفة) 18 كلمة. ما فيه commit"
+  },
+  {
+   "at": "2026-12-26T19:59:55+03:00",
+   "agent": "script-writer",
+   "msg": "تصحيح العدد: clip3 = 70 كلمة و30.9 ث (السطر السابق كتب 18 بالغلط)"
+  },
+  {
+   "at": "2026-12-26T20:04:17+03:00",
+   "agent": "fact-checker",
+   "msg": "3 معتمدة: clip1 (تعديلين: ممكن تنساه، ولو لقيته)، clip2 (بدون تعديل، 750 متفق عليها في ASUS و4 نواقل لبيان MSI)، clip3 (4 تعديلات: مؤشر PCGH 2026-12-12 على 20 لعبة، وغالباً، وشرط الأرخص، و+11% RT على الشاشة). msi.com رجّع 403"
+  }
+ ],
+ "updated_at": "2026-12-26T20:04:39+03:00"
+}

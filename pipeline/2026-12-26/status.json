@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "laptop-lid-hibernate-not-sleep",
    "title": "تقفل لابتوبك وتنام؟ هو ما ينام (Hibernate بدل Sleep)",
    "pillar": "مشكلة وحل",
@@ -34,16 +34,36 @@
     "caption_source": "المصدر: Microsoft و TechSpot"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 34.87,
+    "tts_model": "gemini-2.5-flash-preview-tts",
+    "voice": "Puck",
+    "attempts": 1,
+    "note": "قاعدة 11: الشخص اللي نام مرسوم بالأشياء (لابتوب ينقفل، هلال، شمس) بدون رأس. الأمر powercfg /hibernate on كامل من 27.17 إلى نهاية السطر 7"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {},
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798243584/torbo/2026-12-26/clip1-laptop-lid-hibernate-not-sleep.mp4",
+   "captions": {
+    "tiktok": "caption_tiktok.txt",
+    "instagram": "caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "b829390b-bad7-4a3c-b736-4d2c8e765165",
+     "scheduledAt": "2026-12-26T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "7c38b72e-21c3-4c5a-90c3-9597fd4eae9a",
+     "scheduledAt": "2026-12-26T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -159,7 +179,17 @@
    "at": "2026-12-26T02:50:09+03:00",
    "agent": "qa-publisher",
    "msg": "تعبئة روابط 2026-12-25: 3 مقاطع (6 منشورات) حالتها منشور على TikTok و Instagram"
+  },
+  {
+   "at": "2026-12-26T03:03:39+03:00",
+   "agent": "producer",
+   "msg": "clip1: 34.87 ث، Puck (gemini-2.5-flash-preview-tts) من أول محاولة بدون تعديل نطق، check pass (صفر مخالفات)، بدايات الأسطر مصححة على الموجة، وبدون أي شخص أو رأس"
+  },
+  {
+   "at": "2026-12-26T03:06:55+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1: passed (جولة 1)، مجدول 17:00 على TikTok b829390b و Instagram 7c38b72e"
   }
  ],
- "updated_at": "2026-12-26T02:50:09+03:00"
+ "updated_at": "2026-12-26T03:06:55+03:00"
 }

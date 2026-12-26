@@ -1,0 +1,73 @@
+{
+ "video": "pipeline/2026-12-26/clip3/final.mp4",
+ "pass": true,
+ "checks": {
+  "resolution": {
+   "value": "1080x1920",
+   "pass": true
+  },
+  "fps": {
+   "value": 30.0,
+   "pass": true
+  },
+  "video_codec": {
+   "value": "h264",
+   "pass": true
+  },
+  "audio_stream": {
+   "value": "aac",
+   "pass": true
+  },
+  "duration_s": {
+   "value": 29.23,
+   "target": [
+    25,
+    35
+   ],
+   "pass": true
+  },
+  "loudness_lufs": {
+   "value": -13.2,
+   "pass": true
+  },
+  "true_peak_dbfs": {
+   "value": -1.2,
+   "pass": true
+  },
+  "voice_starts_within_s": {
+   "value": 0.0,
+   "pass": true
+  },
+  "voice_fits_video": {
+   "value": "talk ends 28.83s / video 29.23s",
+   "pass": true
+  },
+  "ends_with_talk": {
+   "value": 0.4,
+   "pass": true,
+   "note": "the clip ends right after the last word (no end card, no tail)"
+  },
+  "overlay_text_safe_zones": {
+   "value": {
+    "pass": true,
+    "violations": 0,
+    "off_center": 0,
+    "danger_zone": 0,
+    "face_or_head": 0,
+    "fonts": {
+     "Rx": true,
+     "Px": true
+    },
+    "errors": 0,
+    "total": 29.23
+   },
+   "pass": true
+  }
+ },
+ "frames": 34,
+ "sheets": [
+  "contact.jpg",
+  "safezones.jpg",
+  "phone.png"
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-26",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -128,7 +128,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "rx-7900-xtx-vs-rx-9070-xt",
    "title": "الكرت الجديد أسرع دايم؟ RX 7900 XTX ضد RX 9070 XT",
    "pillar": "قرار شراء",
@@ -162,16 +162,36 @@
     "caption_source": "المصدر: TechSpot (أكتوبر وديسمبر 2026)"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 29.23,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "note": "المعتمد المحاولة الأولى. 32% ينقال من 12.64 إلى 13.86 ث. الرقم الأخير 9070 XT مبطّأ 20% بدون تغيير الطبقة. قاعدة 11: بدون أي عين أو وجه أو رأس"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {},
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798246108/torbo/2026-12-26/clip3-rx-7900-xtx-vs-rx-9070-xt.mp4",
+   "captions": {
+    "tiktok": "caption_tiktok.txt",
+    "instagram": "caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "33b19ec2-fda6-4b8b-adb4-38efdde46537",
+     "scheduledAt": "2026-12-26T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "008c1d89-61de-45f9-b9c7-6f9aeffdbfee",
+     "scheduledAt": "2026-12-26T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "amd-recipe"
   }
  ],
@@ -215,7 +235,17 @@
    "at": "2026-12-26T03:29:19+03:00",
    "agent": "qa-publisher",
    "msg": "clip2: passed (الجولة 1) وانجدول 20:00 على TikTok (e6f67481) وInstagram (adc6b112). ملاحظة: السطر الأخير أعلى طبقة من باقي الصوت."
+  },
+  {
+   "at": "2026-12-26T03:43:48+03:00",
+   "agent": "producer",
+   "msg": "clip3 جاهز: 29.23 ث، Puck (gemini-3.8-flash-tts، المحاولة 1 مع تبطيء الرقم الأخير 9070)، 32% ينقال 12.64-13.86 ث، check نجح (صفر مخالفات)، بدايات الأسطر مصححة على الموجة، وبدون أي عين أو وجه أو رأس"
+  },
+  {
+   "at": "2026-12-26T03:48:59+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3: passed (جولة 1)، مجدول 23:00 على TikTok 33b19ec2 و Instagram 008c1d89. ملاحظة: اسم 9070 في الحكم يُسمع صح على السطر الكامل، والقصاصات القصيرة تعطي قراءات مختلفة"
   }
  ],
- "updated_at": "2026-12-26T03:29:19+03:00"
+ "updated_at": "2026-12-26T03:49:21+03:00"
 }

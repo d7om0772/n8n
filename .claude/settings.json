@@ -1,0 +1,158 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "WebSearch",
+      "WebFetch",
+      "Agent",
+      "Skill",
+      "TodoWrite",
+      "mcp__schedulin__list_social_accounts",
+      "mcp__schedulin__get_platform_requirements",
+      "mcp__schedulin__get_tiktok_creator_info",
+      "mcp__schedulin__create_post",
+      "mcp__schedulin__get_post",
+      "mcp__schedulin__list_posts",
+      "mcp__schedulin__get_analytics_overview",
+      "mcp__schedulin__get_analytics_by_platform",
+      "mcp__schedulin__get_top_posts",
+      "mcp__schedulin__get_post_analytics_summary",
+      "mcp__schedulin__get_post_analytics_series",
+      "mcp__Cloudinary__sign-upload",
+      "mcp__Cloudinary__get-asset-details",
+      "ToolSearch",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__sign-upload",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__get-asset-details",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__list_social_accounts",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__create_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_platform_requirements",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_tiktok_creator_info",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__list_posts",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_analytics_overview",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_analytics_by_platform",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_top_posts",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_post_analytics_summary",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__get_post_analytics_series",
+      "mcp__Schedulin_MCP__list_social_accounts",
+      "mcp__Schedulin_MCP__get_platform_requirements",
+      "mcp__Schedulin_MCP__get_tiktok_creator_info",
+      "mcp__Schedulin_MCP__create_post",
+      "mcp__Schedulin_MCP__get_post",
+      "mcp__Schedulin_MCP__list_posts",
+      "mcp__Schedulin_MCP__get_analytics_overview",
+      "mcp__Schedulin_MCP__get_analytics_by_platform",
+      "mcp__Schedulin_MCP__get_top_posts",
+      "mcp__Schedulin_MCP__get_post_analytics_summary",
+      "mcp__Schedulin_MCP__get_post_analytics_series",
+      "mcp__Schedulin_MCP__list_comments",
+      "mcp__Schedulin_MCP__reply_to_comment",
+      "mcp__Schedulin_MCP__hide_comment",
+      "mcp__Schedulin_MCP__update_comment",
+      "mcp__schedulin__list_comments",
+      "mcp__schedulin__reply_to_comment",
+      "mcp__schedulin__hide_comment",
+      "mcp__schedulin__update_comment",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__list_comments",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__reply_to_comment",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__hide_comment",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__update_comment"
+    ],
+    "deny": [
+      "mcp__schedulin__delete_post",
+      "mcp__schedulin__publish_post",
+      "mcp__schedulin__update_post",
+      "mcp__schedulin__update_post_tags",
+      "mcp__schedulin__delete_tag",
+      "mcp__Cloudinary__delete-asset",
+      "mcp__Cloudinary__delete-folder",
+      "mcp__Cloudinary__delete-derived-assets",
+      "mcp__ElevenLabs",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__delete_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__publish_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__update_post",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__update_post_tags",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__delete_tag",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__update_tag",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__delete-asset",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__delete-folder",
+      "mcp__f9150534-222a-48ff-8848-4d91797aacb1__delete-derived-assets",
+      "mcp__schedulin__update_tag",
+      "mcp__tiktok_scraper",
+      "mcp__youtube_scraper",
+      "mcp__pintrest_tool",
+      "mcp__b34e1787-6150-4b76-8268-0ff5acf4ed3c",
+      "mcp__9bea1f38-6c89-442e-8427-203ecd871726",
+      "mcp__Schedulin_MCP__delete_post",
+      "mcp__Schedulin_MCP__publish_post",
+      "mcp__Schedulin_MCP__update_post",
+      "mcp__Schedulin_MCP__update_post_tags",
+      "mcp__Schedulin_MCP__delete_tag",
+      "mcp__Schedulin_MCP__update_tag",
+      "mcp__Schedulin_MCP__delete_comment",
+      "mcp__schedulin__delete_comment",
+      "mcp__3965ffd3-c19a-49df-8392-c3bf0520e097__delete_comment"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*(create_post|update_post|publish_post|delete_post|update_post_tags|delete_tag|update_tag)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/publish_guard.py\"",
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*(reply_to_comment|hide_comment|delete_comment)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/comment_guard.py\"",
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/secret_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__.*create_post",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/post_ledger.py\"",
+            "timeout": 30
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*(list_comments|reply_to_comment|hide_comment)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/comment_ledger.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

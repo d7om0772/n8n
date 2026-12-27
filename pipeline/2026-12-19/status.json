@@ -1,0 +1,312 @@
+{
+ "publish_date": "2026-12-19",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "done",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "scheduled",
+   "slug": "windows-power-mode",
+   "title": "جهازك قوي… بس ويندوز ماسكه؟ شيّك Power mode",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 6.8,
+    "scores": {
+     "demand": 8,
+     "timing": 5,
+     "motion": 7
+    },
+    "why": "إعداد رسمي في ويندوز 11 يحد من الأداء بدون ما ينتبه له المستخدم. طلب سابق: @compuae 22,141 مشاهدة و1,300 حفظ (13/12)، وأسئلة Microsoft Tech Community عن Balanced ضد Best performance. ومسارات الأزرار هي أعلى حفظ عندنا (50 و47 و34 و27).",
+    "test": "صيغة هوك: اتهام لطيف (المشاهد مقصّر بدون ما يدري)، أول مرة كهوك رئيسي",
+    "facts_to_verify": [
+     "المسار بالحرف: Settings > System > Power & battery > Power mode (وفي المكتبي ممكن Power)، وأسماء الخيارات Best power efficiency / Balanced / Best performance",
+     "الافتراضي غالباً Balanced: الهوك ما يقول إن ويندوز حاطه على التوفير كحقيقة للكل",
+     "Best power efficiency يقلل الطاقة by limiting background activity (Microsoft Support)",
+     "Energy saver إذا شغّال يقفل Power mode (Microsoft)",
+     "خطة طاقة مخصصة تمنع التغيير، والحل Balanced من Control Panel > Power Options (Microsoft)",
+     "برامج الشركات (MyASUS و Armoury Crate) ممكن تغيّر الوضع (ASUS FAQ)",
+     "بدون أرقام فريمات ولا وعود تسريع، وتنبيه البطارية والحرارة في اللابتوب"
+    ],
+    "sources": [
+     "https://support.microsoft.com/en-us/windows/experience/power-battery/power-settings-in-windows-11",
+     "https://learn.microsoft.com/en-us/windows-hardware/design/component-guidelines/energy-saver",
+     "https://www.asus.com/us/support/faq/1044699/"
+    ]
+   },
+   "script": {
+    "hook": "جهازك قوي، بس ويندوز ماسكه؟",
+    "words": 67,
+    "est_seconds": 29.5
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: Microsoft Support و ASUS"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 33.17,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "pron_fixes": [
+     "line 9: يرجع لحاله؟ -> يرجع من نفسه؟ (attempt 1 heard as يرجع الحالة؟; same meaning, subs.txt and script.md updated)"
+    ],
+    "audio_trim": "1 ms click at the start silenced (first 60 samples) + noise burst after the last word cut at 32.80 (30 ms fade); voice peak -1.0 dBFS",
+    "subs_nbsp": "Latin names joined with NBSP in subs.txt (Power mode, Power and battery, Best performance, Plugged in, Energy saver)",
+    "engine_tweak": "same 2-line subtitle tweak as 2026-12-18 clip3, this page only: subWrap keeps NBSP-joined words together; a subtitle line with no Arabic letters (Best performance.) is drawn LTR",
+    "check": "pass (0 violations, off_center 0, danger_zone 0)",
+    "loudness": "-13.3 LUFS, true peak -1.0 dBFS"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797639216/torbo/2026-12-19/clip1-windows-power-mode.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "218124ef-40ef-425a-9abe-1531c49ca062",
+     "scheduledAt": "2026-12-19T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "dc2adea5-1c37-47c0-ba15-d300af0cdcdd",
+     "scheduledAt": "2026-12-19T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "scheduled",
+   "slug": "gpu-price-per-gb",
+   "title": "كرتك غلا 400 دولار… والسبب ذاكرته مو قوته",
+   "pillar": "أخبار مشروحة",
+   "idea": {
+    "score": 8.4,
+    "scores": {
+     "demand": 9,
+     "timing": 9,
+     "motion": 7
+    },
+    "why": "تحليل TechSpot/Hardware Unboxed (14/12/2026): الكروت أغلى من سعرها الرسمي بحوالي 50% في 10 مناطق، والزيادة تمشي مع حجم الذاكرة: 8GB حوالي +200$، و16GB حوالي +400$، يعني حوالي 25$ لكل GB. فيديو HUB (6/12) جاب حوالي 228 ألف مشاهدة (Playboard)، وتغطية هالأسبوع من Tom s Hardware (Sapphire اليابان 14/12) و Notebookcheck (7/12) و TechPowerUp (30/11). كانت #1 في البنك (تشتري الحين ولا تنتظر) ومسموحة من 19/12.",
+    "test": "صيغة هوك: رقم صادم في أول جملة (حكم/رقم)",
+    "facts_to_verify": [
+     "الكروت 50% فوق السعر الرسمي كمتوسط في 10 مناطق (TechSpot 14/12)",
+     "8GB حوالي +200$ و16GB حوالي +400$ و roughly $25 more per GB (TechSpot 14/12)، وهذي أسعار أمريكا وتنقال كذا",
+     "الاستثناءات: RTX 5070 Ti (+650$) و RTX 5080 (+1,200$)، فالصوت يقول أغلب الكروت",
+     "سبب غلاء الذاكرة: طلب مراكز البيانات والذكاء الاصطناعي",
+     "NVIDIA و AMD يبيعون الكرت والذاكرة كحزمة ويحطون الهامش على الاثنين (تحليل TechSpot)",
+     "توقع TrendForce لأسعار DRAM (+10-15% الربع الرابع، +3-8% الربع الأول 2027، استقرار النص الثاني 2027) يبقى توقع",
+     "Sapphire اليابان: رفع أسعار Radeon مرة ثانية قريب (Tom s Hardware 14/12) إذا انذكر",
+     "أقصى 4 أسعار، وبدون أمر شراء أو انتظار"
+    ],
+    "sources": [
+     "https://www.techspot.com/article/3207-how-much-more-expensive-gpu/",
+     "https://playboard.co/en/channel/UCI8iQa1hv7oV_Z8D35vVuSg",
+     "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
+     "https://www.notebookcheck.net/Memory-crunch-could-double-GPU-prices-while-AMD-and-Nvidia-show-no-sign-to-ease-the-pain.1470965.0.html",
+     "https://www.techpowerup.com/355336/gpu-prices-climbed-another-6-in-november-rtx-5090-got-cheaper"
+    ]
+   },
+   "script": {
+    "hook": "كرتك غلا خمسين بالمية، والسبب مو قوته.",
+    "words": 64,
+    "est_seconds": 28.3
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: TechSpot / Hardware Unboxed و TrendForce"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 27.17,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 3,
+    "voice_fixes": [
+     "first 60 samples zeroed (1 ms click) + 2 ms fade-in",
+     "TTS noise burst after the last word cut at 26.866 s with a 20 ms fade (kept the release of the final ت)"
+    ],
+    "end_s": 27.16,
+    "speech_end_s": 26.76,
+    "engine_tweaks": [
+     "subWrap keeps NBSP-joined words together (Hardware Unboxed)",
+     "subtitle line without Arabic is laid out LTR"
+    ],
+    "page_check": "pass",
+    "final": "pipeline/2026-12-19/clip2/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797640869/torbo/2026-12-19/clip2-gpu-price-per-gb.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "ed6fd9a4-86d0-41b8-baa0-993ed1f8aed2",
+     "scheduledAt": "2026-12-19T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "05f9993e-7286-46c3-9de7-f47209e2fa8c",
+     "scheduledAt": "2026-12-19T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "scheduled",
+   "slug": "rx9060xt-vs-rtx5060-old-cpu",
+   "title": "NVIDIA أسرع دايم؟ مع معالج قديم، RX 9060 XT يسبق RTX 5060",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.7,
+    "scores": {
+     "demand": 8,
+     "timing": 7,
+     "motion": 8
+    },
+    "why": "وصفة AMD على زوج جديد: اختبار TechSpot/Hardware Unboxed (6/11/2026، 10 ألعاب 1080p) يقول إن مع Ryzen 5 5600 الـ RX 9060 XT أسرع من RTX 5060 بـ 12% ويعادل RTX 5070 بسبب CPU overhead في تعريف NVIDIA، ومع معالج سريع الفرق 2% بس و RTX 5070 أسرع بـ 36-39%. noticias3d (4/11) غطّى الفيديو. ومقطع الوصفة الأصلي عندنا جاب 5,116 تيك توك و2,942 انستقرام.",
+    "recipe": {
+     "pair": "RTX 5060 ضد RX 9060 XT 8GB (RTX 5070 مرجع)",
+     "myth": "NVIDIA أسرع دايم",
+     "test_source": "https://www.techspot.com/review/3193-gpu-for-budget-pc-scaling-test/",
+     "test_date": "2026-11-06",
+     "twist": "مع Ryzen 5 5600: RX 9060 XT أسرع من RTX 5060 بـ 12% ويعادل RTX 5070 (متوسط 10 ألعاب 1080p)",
+     "fair_point": "مع 9800X3D الفرق 2% بس، و RTX 5070 أسرع بـ 36-39%، و DLSS 4.5 صورته أوضح من FSR 4 (TechSpot 4/2/2026)",
+     "verdict": "معالجك قديم مثل Ryzen 5 5600؟ RX 9060 XT. معالجك جديد وتبي DLSS؟ RTX 5060"
+    },
+    "facts_to_verify": [
+     "أرقام 10-Game Average: 9800X3D فرق 2%، Ryzen 5 7600 فرق 8%، Ryzen 5 5600 فرق 12% و able to match the RTX 5070، Ryzen 5 5500 فرق 24% و12% أسرع من RTX 5070",
+     "مع 9800X3D الـ RTX 5070 أسرع بـ 36-39%",
+     "جزء من فرق الـ 5500 من PCIe x8 في RTX 5060 و PCIe 3.0، والصوت يقول في متوسط 10 ألعاب",
+     "الكرت RX 9060 XT 8GB والدقة 1080p",
+     "السبب Nvidia CPU driver overhead ويصير مع Intel بعد (TechSpot)",
+     "DLSS 4.5 أوضح وأثبت من FSR 4 (TechSpot 4/2/2026): صورة أوضح مو أسرع",
+     "بدون أسعار، وبدون لغة تعصب، وبدون ذكر أدوات DLSS على Radeon"
+    ],
+    "sources": [
+     "https://www.techspot.com/review/3193-gpu-for-budget-pc-scaling-test/",
+     "https://www.noticias3d.com/noticia/101507/escalado-cpu-geforce-rtx-5070.html",
+     "https://www.techspot.com/article/3084-nvidia-dlss-45-vs-amd-fsr-4/"
+    ]
+   },
+   "script": {
+    "hook": "NVIDIA أسرع دايم؟ مو دقيق.",
+    "words": 74,
+    "est_seconds": 32.7
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 6,
+    "caption_source": "المصدر: TechSpot / Hardware Unboxed"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 34.9,
+    "tts_model": "gemini-2.5-flash-preview-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 3,
+    "pron_fixes": [
+     "line 7 (verdict): comma after RX -> \"خذ RX، تسعة آلاف وستين XT.\" (attempts 1-2 on gemini-3.8 rushed the number and whisper heard RX 960 XT; attempt 3 heard RX 9060 XT both times; subs.txt without the comma, meaning unchanged)"
+    ],
+    "voice_fixes": [
+     "attempt 3 fell back to gemini-2.5-flash-preview-tts and ran 37.13 s; time-stretched with ffmpeg atempo=1.07 (pitch kept) to 34.71 s, names re-checked with whisper after the stretch",
+     "no start click and no tail noise burst on this model (first 10 ms at -50 dB, clean decay after the last word)"
+    ],
+    "end_s": 34.9,
+    "speech_end_s": 34.5,
+    "twist_ends_s": 13.07,
+    "engine_tweaks": [
+     "subWrap keeps NBSP-joined words together (Ryzen 5 5600, RX 9060 XT, RTX 5060/5070)",
+     "subtitle line without Arabic is laid out LTR"
+    ],
+    "page_check": "pass (0 violations, off_center 0, danger_zone 0)",
+    "loudness": "-13.1 LUFS, true peak -1.2 dBFS",
+    "final": "pipeline/2026-12-19/clip3/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797643004/torbo/2026-12-19/clip3-rx9060xt-vs-rtx5060-old-cpu.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "53fcf331-5491-488b-b3e0-e4ffcc9adb31",
+     "scheduledAt": "2026-12-19T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "ff9412bf-0536-43c0-8b74-9e650eb99968",
+     "scheduledAt": "2026-12-19T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-18T20:04:28+03:00",
+   "agent": "idea-researcher",
+   "msg": "أول يوم وصفة AMD: clip1 Power mode (explore، اختبار هوك اتهام لطيف، 6.8)، clip2 غلاء الكروت مع حجم الذاكرة $25 لكل GB (explore، اختبار هوك رقم صادم، 8.4)، clip3 RX 9060 XT ضد RTX 5060 مع معالج قديم (amd-recipe، TechSpot 2026-11-06، 7.7). بدون Apify. TechPowerUp رجّع 403. البنك: 23 احتياط، واحتياط الوصفة 2 بس من 3 (ما لقيت اختبار ثالث بآخر 60 يوم من مصدر معروف)."
+  },
+  {
+   "at": "2026-12-18T20:06:31+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت سكربتات clip1 (Power mode, 62 كلمة) و clip2 (أسعار حسب الذاكرة, 63) و clip3 (وصفة AMD 9060 XT ضد 5060 مع 5600, 72)"
+  },
+  {
+   "at": "2026-12-18T20:13:13+03:00",
+   "agent": "fact-checker",
+   "msg": "الثلاثة معتمدة. clip1 (3 تعديلات: Plugged in، Energy saver بصياغة ممكن، برنامج الشركة يرجّع الوضع حسب ASUS، 67 كلمة). clip2 (تعديلين: سبب الغلاء صار طلب سيرفرات الذكاء الاصطناعي بمصدر TrendForce، والشاشة +50% فوق الرسمي، 64 كلمة). clip3 وصفة AMD (6 تعديلات: 12% صارت أسرع من RTX 5060 صراحة، و2% صارت متقاربين مع أسرع معالج، والحكم قوي بدل جديد لأن مع 7600 الفرق 8%، والرقم المقلوب ينتهي عند الكلمة 30، 74 كلمة). الاختبار TechSpot 2026-11-06 داخل 60 يوم. TechPowerUp 403 وما انعتمد."
+  },
+  {
+   "at": "2026-12-19T03:12:01+03:00",
+   "agent": "producer",
+   "msg": "clip1 (power-mode) produced: final.mp4 33.17s 1080x1920 30fps, -13.3 LUFS / -1.0 dBTP. Voice Puck gemini-3.8-flash-tts, attempt 3 of 3 (line 9 'يرجع لحاله؟' -> 'يرجع من نفسه؟' after whisper heard 'الحالة'; 'ماي أسوس' heard as My Asus in attempts 1 and 3, My Access in 2). Click at start + noise burst after last word trimmed. 8 shots, check pass (0 violations/off_center/danger_zone). subs: NBSP in Latin names + clip3's 2-line subWrap/LTR tweak in this page."
+  },
+  {
+   "at": "2026-12-19T03:13:54+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 power-mode: qa passed (جولة 1)، رُفع لـ Cloudinary، مجدول 17:00 على TikTok و Instagram. list_posts SCHEDULED كان فاضي قبل الإنشاء."
+  },
+  {
+   "at": "2026-12-19T03:39:23+03:00",
+   "agent": "producer",
+   "msg": "clip2 (GPU prices follow memory size, explore): produced final.mp4 at 27.17 s (END 27.16 = last word 26.76 + 0.4), 1080x1920, 30fps, -13.4 LUFS, true peak -1.5. Puck on gemini-3.8-flash-tts, 3 tries with the same text, kept the third (the first heard 'أغلب' as 'أغرب' and 'مناطق' as 'مناطب'; the second was too fast at 23.7 s and heard 'ذاكرتها'). No spelling changes; 'سيرفرات' and 'هاردوير أنبوكسد' came out right in all three. 1 ms click silenced and the tail noise burst cut at 26.866. 7 shots (flood/wipe/whip, none repeated back to back). Ember only on '+50%' (hook) and 'الذاكرة' (verdict); US prices labelled 'أسعار أمريكا'. Prices only, no performance numbers. Subtitles from subs.txt (NBSP + LTR line fix as in clip1). build_clip check pass (0 off_center, 0 danger_zone). qa_video pre-check pass."
+  },
+  {
+   "at": "2026-12-19T03:41:47+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 passed r1; scheduled TikTok ed6fd9a4 + IG 05f9993e at 20:00"
+  },
+  {
+   "at": "2026-12-19T04:14:39+03:00",
+   "agent": "producer",
+   "msg": "clip3 (amd-recipe, RX 9060 XT 8GB vs RTX 5060 with Ryzen 5 5600): final.mp4 34.90 s (END 34.90 = last word 34.50 + 0.4), 1080x1920 30fps, -13.1 LUFS / -1.2 dBTP. Puck, 3 attempts: 1-2 on gemini-3.8-flash-tts rushed 'RX تسعة آلاف وستين XT' (whisper unprompted: RX 960 XT, twice in attempt 1, in the verdict in attempt 2); attempt 3 with a comma after RX in the verdict ran on gemini-2.5-flash-preview-tts (3.8 did not answer), both RX 9060 XT right, Ryzen 5 5600 right in all three; it was 37.13 s so time-stretched x1.07 (atempo) to 34.71 s. +12% ends at 13.07 s. 8 shots: two fixed sides (RTX 5060 blue, RX 9060 XT 8GB violet, RTX 5070 cyan reference), bars old->new, ember only on the +12% overhang and badge (soft_hit + camera push at 12.14), CPU die flips to 9800X3D for the 2%, DLSS picture sharpens, verdict = two capsules on a scale that levels, ends after the last word. No prices, no logos/brand colours. Subs NBSP + LTR-line tweak in this page only. check pass (0 off_center/danger_zone), qa_video pre-check pass."
+  },
+  {
+   "at": "2026-12-19T04:17:03+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 passed r1; scheduled TikTok 53fcf331 and IG ff9412bf at 23:00"
+  }
+ ],
+ "updated_at": "2026-12-19T04:17:27+03:00"
+}

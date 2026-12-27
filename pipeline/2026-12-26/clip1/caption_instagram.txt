@@ -1,0 +1,14 @@
+لابتوبك المقفول؟ ممكن يكون صاحي 👀
+
+واحد قفل لابتوب القيمنق ونام، ويقول صحى ولقى أزراره ذايبة. السبب ما تأكد، والمشتبه الأول Modern Standby.
+الحل: Control Panel ← Power Options ← Choose what closing the lid does ← اختر Hibernate ← Save changes.
+ما تلقى Hibernate؟ من Terminal كمسؤول: powercfg /hibernate on
+(مو كل لابتوب فيه Modern Standby، و Hibernate ممكن ما يتوفر على كل الأجهزة.)
+
+المصدر: Microsoft و TechSpot
+التعليق الصوتي مولّد بالذكاء الاصطناعي، والمؤثرات الصوتية مولّدة بالكود.
+
+لابتوبك لما تقفله، Sleep ولا Hibernate؟ 👇
+تابع torbo_2026
+
+#تيربو #كمبيوتر #لابتوب #قيمنق #ويندوز #PC #Laptop #GamingLaptop #Windows11 #Hibernate

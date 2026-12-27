@@ -1,0 +1,271 @@
+{
+ "publish_date": "2026-12-18",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "done",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "scheduled",
+   "slug": "sticky-keys-gaming",
+   "title": "ضغطت Shift وسط اللعب وطلع لك مربع Sticky Keys؟ سكّره للأبد",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.0,
+    "demand": 7,
+    "timing": 6,
+    "motion": 8,
+    "why": "مشكلة تطلع اللاعب من اللعبة (Shift 5 مرات) ولها حل دائم بمسار أزرار واحد، والمسارات هي أعلى حفظ عندنا (45 و39 و27). مايكروسوفت تختبر خيار يسكّت المربع في Insider (Build 26320.9876، 6/11) وغطّاه Windows Central و TechPowerUp و TechSpot و TweakTown و Windows Report.",
+    "facts_to_verify": [
+     "ضغط Shift 5 مرات يطلع مربع Sticky Keys في Windows 11 (Windows Insider release notes أو Corsair أو Windows Central)",
+     "Win + U يفتح Accessibility، والمسار Keyboard ثم Sticky keys ثم مفتاح Keyboard shortcut for Sticky keys بالحرف",
+     "زر No يسكّر المربع بس وما يطفي الاختصار",
+     "خيار لا تسألني مرة ثانية في نسخ Insider بس وبدون موعد (الأفضل ما ينذكر)"
+    ]
+   },
+   "script": {
+    "hook": "مربع Sticky Keys طلعك من اللعبة؟",
+    "words": 61,
+    "est_seconds": 27.0
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: Microsoft Support و Windows Central"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 29.23,
+    "voice_s": 28.85,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "chosen_attempt": 1,
+    "pron_fixes": [],
+    "voice_tail_trimmed": "TTS noise burst after the last word (28.86-29.05 s, clipped) cut at 28.85 with a 40 ms fade",
+    "subs": 10,
+    "shots": 8,
+    "check": "pass",
+    "lufs": -13.5,
+    "true_peak_dbfs": -1.4,
+    "final": "pipeline/2026-12-18/clip1/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797552669/torbo/2026-12-18/clip1-sticky-keys.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "98795799-87d2-4df1-b52b-304a990efd0e",
+     "scheduledAt": "2026-12-18T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "449bb7d1-2126-43e7-9dc8-b023347c9727",
+     "scheduledAt": "2026-12-18T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "scheduled",
+   "slug": "steam-refund-sale-rebuy",
+   "title": "شريت لعبة قبل تخفيضات Steam بأيام؟ Valve تسمح لك ترجعها وتشتريها بالسعر الجديد",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 8.3,
+    "demand": 8,
+    "timing": 9,
+    "motion": 8,
+    "why": "تخفيضات Steam الشتوية بدأت 17/12 وتستمر لين 4/1 (Steamworks)، ويوم النشر ثاني يوم. صفحة Steam Refunds الرسمية تقول الاسترجاع خلال أسبوعين وأقل من ساعتين لعب، حتى لو جهازك ما يشغّلها، وإن ترجيع لعبة شريتها قبل التخفيض وشراها بسعر التخفيض مو استغلال. معلومة ما يعرفها أغلب الناس وتنحفظ.",
+    "facts_to_verify": [
+     "within two weeks of purchase and with less than two hours of playtime (store.steampowered.com/steam_refunds) و14 days في FAQ الرسمية",
+     "جملة We do not consider it abuse to request a refund on a title that was purchased just before a sale and then immediately rebuying that title for the sale price بالحرف، مع إن شرط 14 يوم وساعتين لازم ينطبق",
+     "مثال Maybe your PC does not meet the hardware requirements من نفس الصفحة",
+     "مسار الطلب من help.steampowered.com (Purchases ثم اللعبة ثم الاسترجاع) بالأسماء الحالية",
+     "المبلغ يرجع within a week of approval للمحفظة أو نفس طريقة الدفع",
+     "مواعيد التخفيضات 17/12/2026 لين 4/1/2027 الساعة 10am Pacific (Steamworks)",
+     "سياسات تيك توك: بدون ببلاش أو ألعاب مجانية أو استغلال أو اربح، وبدون أسعار ألعاب أو شعار Steam"
+    ]
+   },
+   "script": {
+    "hook": "شريت لعبة قبل تخفيضات Steam بأيام؟",
+    "words": 61,
+    "est_seconds": 27.0
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: Steam Refunds و Steamworks (Valve)"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 25.53,
+    "voice_s": 25.14,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 1,
+    "chosen_attempt": 1,
+    "pron_fixes": [],
+    "voice_tail_trimmed": "TTS noise burst after the last word (25.16-25.32 s, clipped) cut at 25.14 with a 40 ms fade",
+    "subs": 8,
+    "shots": 8,
+    "check": "pass",
+    "lufs": -13.4,
+    "true_peak_dbfs": -1.3,
+    "note": "no Refund button on screen (path Steam Support > Purchases > game), no logos, no game prices",
+    "final": "pipeline/2026-12-18/clip2/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797553601/torbo/2026-12-18/clip2-steam-refund-before-sale.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "11b7208c-e295-4a37-b4e6-62cc3a58a3d7",
+     "scheduledAt": "2026-12-18T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "fbaaf23b-265b-4d09-b6ff-6460aea61688",
+     "scheduledAt": "2026-12-18T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "scheduled",
+   "slug": "shader-compilation-asd",
+   "title": "ليش اللعبة الجديدة تقول Compiling shaders وتنتظر دقايق؟",
+   "pillar": "كيف يشتغل",
+   "idea": {
+    "score": 7.3,
+    "demand": 7,
+    "timing": 7,
+    "motion": 8,
+    "why": "كل لاعب شاف شاشة Compiling shaders وحسبها عطل. مايكروسوفت تشرح السبب (الـ shaders خاصة باللعبة والكرت والتعريف) وأعلنت 9/12 إن Advanced Shader Delivery يوصلها جاهزة مع التحميل: أول تشغيل أسرع لين 10 مرات، وثواني بدل دقايق. وتغطية PC Gamer و Tom s Hardware و PCWorld و TechSpot. كانت #6 في البنك (6.9) وتغيّرت زاويتها لشرح.",
+    "facts_to_verify": [
+     "تعريف مبسط للـ shader وجملة specific to the game, GPU, and driver (DirectX Blog 20/8/2025)",
+     "up to 10x faster on first launch مع Gears of War: E-Day و Forza Horizon 6 (Windows Experience Blog 9/12/2026)",
+     "a few seconds, compared to several minutes (DirectX Blog 21/10/2026)",
+     "متاح الحين من Microsoft Store و XBOX PC app، و Steam و Epic coming soon بدون موعد",
+     "الشروط Windows 11 24H2 أو أحدث والكروت المدعومة (للكابشن)",
+     "رقم Tom s Hardware 95% اختياري وبس إذا انفتحت الصفحة"
+    ]
+   },
+   "script": {
+    "hook": "ليش اللعبة تقول Compiling shaders وتنتظر دقايق؟",
+    "words": 70,
+    "est_seconds": 30.9
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: Microsoft (Windows Experience Blog و DirectX Developer Blog)"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 34.43,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 1,
+    "pron_fixes": [],
+    "audio_trim": "noise burst after last word cut at 34.04 (25ms fade) + 1ms click at start silenced",
+    "fix_round": 1,
+    "fixed": [
+     "subs line 5: colon after Delivery replaced by Arabic comma, name joined with NBSP (Advanced Shader Delivery) and on its own LTR line, comma now after the name; timing unchanged 16.4-19.72 / 19.72-22.36",
+     "subs line 1: Compiling+NBSP+shaders; wraps as ليش اللعبة تقول | Compiling shaders وتنتظر دقايق؟ (42px)",
+     "title Advanced Shader Delivery split into two stacked centred cards at 84px (Advanced / Shader Delivery), was auto-shrunk to 51px",
+     "engine (this clip only): subWrap keeps NBSP-joined words together; subtitle line without Arabic letters is drawn LTR"
+    ]
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 2,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797555603/torbo/2026-12-18/clip3-shader-compiling.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "9922ab2b-dd3e-4005-8c8b-1cfdb26a41cb",
+     "scheduledAt": "2026-12-18T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "b25b7eaf-752d-463b-bf8a-fa3f0a2e4f02",
+     "scheduledAt": "2026-12-18T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-17T15:52:19+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 Sticky Keys وسط اللعب (7.0)، clip2 استرجاع Steam وقت التخفيضات الشتوية (8.3)، clip3 ليش تنتظر Compiling shaders + Advanced Shader Delivery (7.3، من البنك #6). بدون Apify: Schedulin + WebSearch + صفحات رسمية (Steam و Steamworks و Microsoft). TechPowerUp و TechSpot رجّعوا 403. البنك 24 احتياط."
+  },
+  {
+   "at": "2026-12-17T15:53:52+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت 3 سكربتات: clip1 61 كلمة، clip2 61، clip3 70، كلها 27-31 ث بدون CTA"
+  },
+  {
+   "at": "2026-12-17T15:57:56+03:00",
+   "agent": "fact-checker",
+   "msg": "clip1 معتمد (0 تعديل). clip2 معتمد (1: رجوعها ← ترجيعها). clip3 معتمد (3: الظلال ← الخامات، ممكن يصير تقطيع، 10x في بعض الألعاب؛ 74 كلمة). المصادر في sources.md"
+  },
+  {
+   "at": "2026-12-18T03:09:10+03:00",
+   "agent": "producer",
+   "msg": "clip1 (Sticky Keys) produced: Puck gemini-3.8-flash-tts, 2 attempts, used attempt 1 (attempt 2 'ضغطت على Shift' broke طلعك/للأبد, reverted; voice.txt unchanged). Full-scale TTS noise burst after the last word trimmed (voice 28.85 s). END 29.22 = last line 28.82 + 0.4, no end card; final 29.23 s 1080x1920 30fps, -13.5 LUFS, true peak -1.4 dBFS. 8 shots centred (flood/wipe/whip alternating), 11 title cards, 10 subtitles; build_clip check pass (0 violations, 0 off_center, 0 danger_zone)."
+  },
+  {
+   "at": "2026-12-18T03:11:30+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 passed r1; scheduled TikTok 98795799 + IG 449bb7d1 at 17:00+03:00"
+  },
+  {
+   "at": "2026-12-18T03:24:58+03:00",
+   "agent": "producer",
+   "msg": "clip2 (استرجاع Steam قبل التخفيض) produced: Puck gemini-3.8-flash-tts attempt 1/1, all terms right (Steam, Valve, Purchases, أربعطعش), no pronunciation fixes; TTS noise burst after the last word trimmed at 25.14 s; END 25.52, final.mp4 25.53 s 1080x1920 30fps, 8 shots centred, check pass, peak -1.3 dB, -13.4 LUFS."
+  },
+  {
+   "at": "2026-12-18T03:27:03+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 passed r1; scheduled TikTok 11b7208c and IG fbaaf23b at 20:00"
+  },
+  {
+   "at": "2026-12-18T03:46:10+03:00",
+   "agent": "producer",
+   "msg": "clip3 (Compiling shaders + ASD): Puck gemini-3.8-flash-tts محاولة وحدة، كل المصطلحات صح بدون تعديل (الشيدرز، Compiling shaders، Advanced Shader Delivery، Xbox، Steam، Epic). قصّيت ضجة آخر الملف عند 34.04 وclick أول 1ms. END=34.42، final 34.43 ث، 9 لقطات (flood/wipe/whip بالتناوب)، اللقطة 2 خامة مو ظل وبدون 95%. check pass (0 off_center، 0 danger_zone)، ذروة -1.7 dB، بدون بطاقة نهاية."
+  },
+  {
+   "at": "2026-12-18T03:48:30+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 round1 needs_fix: subtitle bidi colon, Compiling/shaders wrap, small ASD title"
+  },
+  {
+   "at": "2026-12-18T03:58:01+03:00",
+   "agent": "producer",
+   "msg": "clip3 fix r1: subs line 1 (Compiling shaders unbroken via NBSP), subs line 5 (colon -> comma, Advanced Shader Delivery unbroken on its own line), title ASD split in two lines at 84px. Voice untouched. check pass (0 violations/off_center/danger_zone), final.mp4 34.43s 1080x1920 30fps, -13.7 LUFS. Note: NBSP needed a 2-line engine tweak in clip3 video.html (template subWrap splits on NBSP)."
+  },
+  {
+   "at": "2026-12-18T04:00:24+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 qa passed r2; scheduled TikTok+IG 23:00 (+03:00)"
+  }
+ ],
+ "updated_at": "2026-12-18T04:00:51+03:00"
+}

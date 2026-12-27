@@ -1,0 +1,370 @@
+{
+ "publish_date": "2026-12-23",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "done",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "scheduled",
+   "slug": "windows-update-99-percent-fix",
+   "title": "تحديث ويندوز يوقف عند 99% ويفشل؟ لا تفرمت جهازك",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.4,
+    "scores": {
+     "demand": 8,
+     "timing": 7,
+     "motion": 7
+    },
+    "why": "إعادة فكرة دفعة 12-20 (انعتمدت وما انشرت بسبب الفجوة). مايكروسوفت Release Health (انفتح 2026-12-22): خلل 0x800f081f في تحديث ديسمبر KB5135566 يوصل 99% ويفشل، الحالة Mitigated وآخر تحديث 2026-12-18، والحل إصلاح تلقائي ثم Reinstall now من Recovery مع بقاء البرامج والملفات. أكثر من 10 مواقع غطته. وأعلى حفظ عندنا مسارات ويندوز (UEFI 50، SSD 47).",
+    "test": "صيغة هوك نهي مباشر (يبدأ بـ لا): لا تفرمت جهازك عشان تحديث ويندوز. ما انعرضت قبل (اختبار 12-20 ما انشر)، والباقي ثابت: مشكلة وحل + مسار أزرار رسمي",
+    "reused_from": "2026-12-20/clip1 (معتمدة، ما انشرت). التحقق ينعاد كامل",
+    "sources": [
+     "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+     "https://www.techrepublic.com/article/news-windows-11-december-2026-security-update-failure/",
+     "https://www.windowslatest.com/2026/12/18/microsoft-warns-users-to-reinstall-windows-11-after-an-update-bug-accidentally-blocks-security-updates-since-december/"
+    ],
+    "facts_to_verify": [
+     "نص Release Health بالحرف: 0x800f081f و99% و KB5135566 والارتباط بـ KB5127936 (تحديث أكتوبر الاختياري)، والنسخ 24H2 و25H2 و26H2",
+     "الحالة وتاريخ آخر تحديث وقت التحقق (2026-12-22: Mitigated، 2026-12-18). إذا صارت Resolved قل للمنسق",
+     "الإصلاح التلقائي عن طريق Windows Update بصياغة يحاول",
+     "المسار Settings > System > Recovery > Fix problems using Windows Update > Reinstall now ويحافظ على apps, personal files, settings",
+     "تحذير Reset this PC من صفحة مايكروسوفت",
+     "0x800f081f على الشاشة بس",
+     "بدون ثغرات أو اختراق"
+    ]
+   },
+   "script": {
+    "hook": "لا تفرمت جهازك عشان تحديث ويندوز.",
+    "words": 63,
+    "est_seconds": 27.9
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: Microsoft (Windows Release Health ودعم مايكروسوفت)"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 30.07,
+    "end_s": 30.08,
+    "talk_end_s": 29.68,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "new_tts_calls": 0,
+    "reused_from": "2026-12-20/clip1",
+    "reused": [
+     "voice.wav",
+     "align (re-run on 12-23, identical)",
+     "subs.txt",
+     "video/video.html"
+    ],
+    "reverified_2026_12_23": [
+     "voice.txt identical to 12-20 (diff)",
+     "voice.wav: 48 kHz mono 16-bit, pitch matches the earlier Puck files, first 10 ms clean (first 60 samples zero), last 0.3 s speech tail with no noise burst, peak -1.1 dB, 0 clipped",
+     "align_voice.py re-run: lines.json and transcript.txt identical to 12-20; unprompted whisper has every term right",
+     "subs.txt: 7 lines, same sentence marks as voice.txt; make_subs ok (11 cues, same as 12-20)",
+     "video.html matches the 12-23 script.md shot table (only the facts section changed in script.md)",
+     "build_clip check pass (0 violations, 0 off_center, 0 danger_zone, fonts loaded)",
+     "stills sheet reviewed",
+     "final re-rendered on 12-23; qa_video pre-check pass (30.07 s, -12.9 LUFS, true peak -1.3, ends 0.39 s after the last word)"
+    ],
+    "notes": "Voice from the 12-20 run (attempt 1 of 3, start click and end noise burst already cleaned). Unprompted whisper hears التحديث at the start of line 2 as التقديث (short ح); meaning clear and subtitle shows التحديث, kept. Fix round 1: the 7.42-11.04 subtitle (was 3 lines at the smaller font) is split by hand in subs.json + window.SUBS into two cues at 10.24; do not re-run make_subs.py on this clip or the split is lost. No end card. Page keeps the subWrap NBSP and LTR-line engine tweaks (page only).",
+    "fix_round": 1,
+    "fixed": [
+     "7.42-11.04: الترجمة الطويلة انقسمت جزئين بخط 50: \"أول شي: Settings، Windows Update،\" (7.42-10.24، سطرين) ثم \"Check for updates.\" (10.24-11.44، سطر واحد). القطع عند بداية Check في align/words.json (10.24)، وNBSP باقي داخل Windows Update وCheck for updates. التعديل يدوي في video/subs.json وسطر window.SUBS في video.html (make_subs.py يمسحه لو انعاد)، وsubs.txt ما تغيّر (7 أسطر زي voice.txt)."
+    ],
+    "fix_verified": [
+     "قياس من الصفحة: كل الـ 12 جملة سطرين بالكثير وبخط 50 (ما فيه نزول لـ 42)",
+     "build_clip check: pass، 0 violations، 0 off_center، 0 danger_zone، الخطوط محمّلة، والتوسيط وكروت العناوين نفس تقرير الجولة الأولى بالضبط",
+     "cues.json نفسه بدون تغيير، والصوت نفسه (ما انعاد التوليد)",
+     "final.mp4 جديد: 1080x1920، 30fps، h264/aac، 30.07 ث، وإطارات 8.8 و10.6 و11.3 تأكد الترجمة الجديدة"
+    ]
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 2,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797984240/torbo/2026-12-23/clip1-windows-update-99-percent-fix.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "b232e128-36eb-4cf5-a65c-ecfbcd82392a",
+     "scheduledAt": "2026-12-23T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "0b20f3fc-be61-46e6-9202-f77189c5af2d",
+     "scheduledAt": "2026-12-23T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "scheduled",
+   "slug": "gpu-driver-before-after",
+   "title": "تعريف كرتك الجديد ما يسرّع كرتك… إلا إذا كان Intel Arc",
+   "pillar": "كسر خرافة",
+   "idea": {
+    "score": 7.9,
+    "scores": {
+     "demand": 7,
+     "timing": 9,
+     "motion": 8
+    },
+    "why": "إعادة فكرة دفعة 12-20 (انعتمدت وما انشرت) مع دليل جديد. ComputerBase 2026-12-18: RTX 5070 Ti بتعريف الإطلاق 572.47 نفس سرعة آخر تعريف 621.24 (126.2 ضد 126.4، 1440p بدون راي تريسنق)، و RX 9070 XT فرق 1% بالكثير (2026-12-14). والجديد ComputerBase 2026-12-22: Arc B580 أسرع 16% (Rasterizer) و29% (راي تريسنق) من تعريف الإطلاق، والمقال الأكثر قراءة في الموقع اليوم و57 تعليق. ومقاطع الكروت أعلى ظهور تيك توك عندنا.",
+    "test": "شكل قبل وبعد: نفس الكرت بتعريف أول يوم وآخر تعريف جنب بعض. ما انعرض قبل (اختبار 12-20 ما انشر). الهوك ادعاء يكسر معتقد والركيزة كسر خرافة، فالمتغير الوحيد هو الشكل",
+    "reused_from": "2026-12-20/clip2 (معتمدة، ما انشرت) + اختبار B580 الجديد. التحقق ينعاد كامل",
+    "not_recipe": "قبل وبعد لنفس الكرت، والحكم عن متى تحدّث مو وش تشتري. ممنوع صياغة NVIDIA ضد AMD ضد Intel",
+    "sources": [
+     "https://www.computerbase.de/artikel/grafikkarten/geforce-rtx-5070-ti-treiber-test.100677/",
+     "https://www.computerbase.de/artikel/grafikkarten/radeon-rx-9070-xt-fine-wine-treiber-test.100542/",
+     "https://www.computerbase.de/artikel/grafikkarten/arc-b580-treiber-test.100780/",
+     "https://www.thefpsreview.com/2026/12/05/nvidia-geforce-game-ready-driver-2026-performance-review/5/"
+    ],
+    "facts_to_verify": [
+     "ComputerBase RTX 5070 Ti seite-2: 126.2 (572.47) و126.4 (621.24) متوسط 1440p بدون راي تريسنق، بدون عبارة 20 لعبة",
+     "572.47 فبراير 2025 و621.24 نوفمبر 2026، وقرابة سنتين",
+     "جملة gleich schnell و generell schneller nicht geworden",
+     "Arc B580: +16% Rasterizer و+29% Raytracing على 1080p، والتعريفات 6257 (يناير 2025، تعريف إطلاق B570) ثم 9175 (نوفمبر 2026)",
+     "نصيحة ComputerBase: مع Intel Arc حدّث دايم، والسبب نقص التعريفات وقت الإطلاق",
+     "تعريف إطلاق 5070 Ti يطيح في الألعاب الجديدة إذا انذكر",
+     "Forza Horizon 6 +20.2% من TheFPSReview إذا انذكر",
+     "بدون ما يزيد أبداً، وبدون لا تحدّث، وبدون Intel أحسن"
+    ]
+   },
+   "script": {
+    "hook": "تعريف كرتك ما يسرّعه، إلا Intel Arc.",
+    "words": 69,
+    "est_seconds": 30.5
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 0,
+    "caption_source": "المصدر: ComputerBase"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 30.37,
+    "end_s": 30.38,
+    "talk_end_s": 29.98,
+    "speech_audio_end_s": 30.16,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "chosen_attempt": 1,
+    "new_tts_calls": 2,
+    "pronunciation_edits": [],
+    "voice_fixes": [
+     "tail noise burst from 30.19 s (clipped) cut at 30.18 s with a 20 ms fade (after the end of دايم)",
+     "start click (-0.8 dBFS on sample 0) zeroed: first 60 samples + 2 ms fade-in; first 10 ms of final audio -33.8 dB"
+    ],
+    "pronunciation_checked": [
+     "RX تسعة آلاف وسبعين XT -> RX 9070 XT (unprompted whisper, full file)",
+     "Arc B خمسمية وثمانين -> ARK B580",
+     "RTX خمسين سبعين تي آي -> RTX 5070 Ti",
+     "Intel Arc -> انت لارك in Arabic, Intel ARC in English (split by whisper, pronounced right)"
+    ],
+    "notes": [
+     "attempt 2 rejected: حدّث للألعاب heard حدث الألعاب (meaning change)",
+     "model says تعريفاتها for تعريفاته in both attempts (pronoun swap, same meaning); subtitles keep the script text"
+    ],
+    "subs": {
+     "cues": 7,
+     "max_lines": 2,
+     "nbsp_joined": [
+      "Intel Arc",
+      "RTX 5070 Ti",
+      "RX 9070 XT",
+      "Arc B580",
+      "راي تريسنق"
+     ]
+    },
+    "page_engine_tweaks": [
+     "subWrap keeps NBSP-joined words on one line",
+     "subtitle line with no Arabic letters laid out LTR"
+    ],
+    "check": {
+     "pass": true,
+     "violations": 0,
+     "off_center": 0,
+     "danger_zone": 0
+    },
+    "loudness_lufs": -14.2,
+    "true_peak_dbfs": -1.2,
+    "final": "pipeline/2026-12-23/clip2/final.mp4"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797985431/torbo/2026-12-23/clip2-gpu-driver-before-after.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "a9dce24d-9f0d-4ee2-8ff6-df60a0bc6f3d",
+     "scheduledAt": "2026-12-23T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "4300b950-38b2-408d-8429-47eaa080539c",
+     "scheduledAt": "2026-12-23T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "scheduled",
+   "slug": "am4-vs-am5-5800x3d-9800x3d",
+   "title": "AM4 انتهى؟ 5800X3D ضد 9800X3D",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.7,
+    "scores": {
+     "demand": 8,
+     "timing": 8,
+     "motion": 7
+    },
+    "why": "إعادة فكرة وصفة دفعة 12-20 (انعتمدت وما انشرت). اختبار TechSpot / Hardware Unboxed 2026-12-09 (14 لعبة، 1080p، RTX 5090): في CoD MW4 على Extreme نفس متوسط الفريمات، و5800X3D شغّل RTX 5090 لآخره على 4K في 007 First Light، والـ 9800X3D أسرع بحوالي 40% في الألعاب اللي تعتمد على المعالج. فيديو HUB كان حوالي 346 ألف مشاهدة (Playboard، رصد 12-19). والتوقيت: DDR5 في أعلى سعر (PCGH ديسمبر 2026). أعلى درجة من 4 مرشحات وصفة.",
+    "reused_from": "2026-12-20/clip3 (معتمدة، ما انشرت). التحقق ينعاد كامل",
+    "recipe": {
+     "pair": "Ryzen 7 5800X3D (AM4) ضد Ryzen 7 9800X3D (AM5)",
+     "myth": "AM4 انتهى، لازم تنقل AM5",
+     "test_source": "https://www.techspot.com/review/3206-amd-am4-vs-am5-upgrade/",
+     "test_date": "2026-12-09",
+     "twist": "في CoD Modern Warfare 4 على Extreme نفس متوسط الفريمات حتى مع RTX 5090، وعلى 4K الـ 5800X3D شغّل RTX 5090 لآخره في 007 First Light (Ultra)",
+     "fair_point": "لما اللعبة تعتمد على المعالج الـ 9800X3D أسرع بحوالي 40%: متوسط 14 لعبة +33-35% و1% lows +43-48%",
+     "verdict": "تلعب بإعدادات عالية على 1440p أو 4K؟ خلك على AM4. تبي أعلى فريمات لشاشة سريعة؟ خذ AM5",
+     "companies": "AMD ضد AMD (أول مرة منشورة هالأسبوع)، و NVIDIA ضد AMD باقية 1 من 3",
+     "candidates": [
+      "5800X3D ضد 9800X3D 7.7 (اختيرت)",
+      "RX 9070 XT ضد RTX 5070 Ti 7.4",
+      "7900 XTX ضد RX 9070 XT 5.9",
+      "Windows 11 ضد Linux 5.5"
+     ]
+    },
+    "facts_to_verify": [
+     "CoD MW4 Extreme: neutralized the margins for the average frame rate، و1% lows لسا +18%، فالصوت يقول نفس متوسط الفريمات بس",
+     "كول أوف ديوتي في الصوت و CoD MW4 على الشاشة",
+     "007 First Light: max out the RTX 5090 at 4K, Ultra",
+     "متوسط 14 لعبة: Medium +35% (1% lows +43%) و Ultra +33% (1% lows +48%)، والصياغة بالثلث تقريباً، و around 40% faster in CPU-bound gaming",
+     "تاريخ الاختبار 2026-12-09 (datePublished)",
+     "بدون أسعار وبدون اشتر AM5 الحين وبدون GTA"
+    ]
+   },
+   "script": {
+    "hook": "AM4 انتهى؟ مو دقيق.",
+    "words": 67,
+    "est_seconds": 29.6
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: TechSpot / Hardware Unboxed"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 28.83,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "kept_attempt": 2,
+    "talk_end_s": 28.42,
+    "end_s": 28.82,
+    "edits": "start click zeroed (60 samples + 2 ms fade-in), tail burst cut at 28.58 s (20 ms fade)",
+    "pronunciation_fixes": [],
+    "loudness_lufs": -13.1,
+    "true_peak_dbfs": -1.5,
+    "check": "pass (0 violations, 0 off_center, 0 danger_zone)"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797986580/torbo/2026-12-23/clip3-am4-vs-am5-5800x3d-9800x3d.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "6b904309-5625-4f67-bea7-4d4c790d21fb",
+     "scheduledAt": "2026-12-23T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "47e6c71a-0db0-4318-baf0-f863c9d46aed",
+     "scheduledAt": "2026-12-23T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-22T20:02:40+03:00",
+   "agent": "idea-researcher",
+   "msg": "بعد الفجوة رجعت أفكار دفعة 12-20 الثلاث (ما انشرت) وكلها تحتاج تحقق من جديد: clip1 تحديث ويندوز 99% (7.4، هوك نهي مباشر، Release Health لسا Mitigated 12-18)، clip2 تعريف الكرت قبل/بعد + اختبار ComputerBase الجديد لـ Arc B580 يوم 12-22 (7.9)، clip3 وصفة 5800X3D ضد 9800X3D (7.7، TechSpot 12-09، AMD ضد AMD). Playboard طلب تسجيل دخول و WebFetch رجّع 403 لـ TechSpot (انفتح بـ fetch_page). البنك: 25 احتياط و3 وصفة (فكرة i3 انشالت لأن اختبارها كمّل 60 يوم)."
+  },
+  {
+   "at": "2026-12-22T20:04:13+03:00",
+   "agent": "script-writer",
+   "msg": "سكربتات الثلاث جاهزة: clip1 (63 كلمة، 27.9 ث) وclip3 (67، 29.6 ث) من نسخ 12-20 المعتمدة، وclip2 (69، 30.5 ث) مكتوب من جديد بزاوية Arc B580. كلها تحتاج تحقق من الصفر."
+  },
+  {
+   "at": "2026-12-22T20:08:24+03:00",
+   "agent": "fact-checker",
+   "msg": "التحقق انعاد من الصفر (2026-12-22). clip1 معتمد بدون تعديل: Release Health لسا Mitigated (آخر تحديث 12-18) وما نزل حل نهائي، والمسار وتحذير Reset this PC من صفحات مايكروسوفت، وKB5127936 للكابشن. clip2 معتمد بدون تعديل: ComputerBase B580 (12-22) +16%/+29% على 1080p، و5070 Ti 126.2←126.4، وRX 9070 XT فرق 1% بالكثير (السطر باقي)، ونصيحة Arc حدّث دايم من Fazit. clip3 (وصفة) معتمد بتعديل واحد في نص الشاشة (0% ← ≈ 0%): TechSpot 12-09، 14 لعبة، 1080p، RTX 5090، كل الأرقام ثابتة."
+  },
+  {
+   "at": "2026-12-23T02:57:29+03:00",
+   "agent": "producer",
+   "msg": "clip1 produced from the unpublished 2026-12-20/clip1 run (same voice.txt; voice.wav, align, subs.txt and video.html copied, then everything re-checked: Puck voice, clean start/tail, alignment identical, subs ok, page check pass, stills reviewed). Final re-rendered: 30.07 s, END 30.08 (talk 29.68 + 0.4), no end card, no new TTS call. pipeline/2026-12-23/clip1/final.mp4"
+  },
+  {
+   "at": "2026-12-23T02:59:15+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 round 1: needs_fix (3-line subtitle 7.42-11.04). no upload, no scheduling"
+  },
+  {
+   "at": "2026-12-23T03:02:33+03:00",
+   "agent": "producer",
+   "msg": "clip1 إصلاح الجولة 1: ترجمة 7.42-11.04 انقسمت جزئين بخط 50 (أول شي: Settings، Windows Update، 7.42-10.24 سطرين، ثم Check for updates. 10.24-11.44 سطر واحد، القطع على بداية Check). كل الجمل سطرين بالكثير. الصوت نفسه، check pass (0 violations/off_center/danger_zone)، final.mp4 جديد 30.07 ث."
+  },
+  {
+   "at": "2026-12-23T03:04:23+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 round 2: passed. uploaded to Cloudinary and scheduled TikTok b232e128 + Instagram 0b20f3fc at 2026-12-23 17:00 Riyadh"
+  },
+  {
+   "at": "2026-12-23T03:21:59+03:00",
+   "agent": "producer",
+   "msg": "clip2 produced: Puck gemini-3.8-flash-tts, 2 attempts (kept #1; #2 dropped the lam in حدّث للألعاب). 30.37 s (talk ends 29.98, END 30.38). RX 9070 XT, Arc B580, RTX 5070 Ti all heard right without edits. Tail burst cut at 30.18, start click zeroed. 7 shots before/after per card (no brand comparison, neutral colours), ember only on Arc +16%. check pass (0 violations), -14.2 LUFS, -1.2 dBTP."
+  },
+  {
+   "at": "2026-12-23T03:24:16+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2: qa passed (الجولة 1)، مجدول TikTok a9dce24d و Instagram 4300b950 الساعة 20:00"
+  },
+  {
+   "at": "2026-12-23T03:40:45+03:00",
+   "agent": "producer",
+   "msg": "clip3 (amd-recipe) produced: Puck gemini-3.8-flash-tts, 2 attempts same text (kept #2: #1 heard TechSpot/CoD/خذ less clearly). RTX خمسين تسعين heard RTX 5090 in both (no RX mix-up). 28.83 s (talk ends 28.42, END 28.82); twist 'نفس متوسط الفريمات' 13.07-14.29. Start click zeroed, tail burst cut at 28.58. AM4 violet / AM5 blue fixed panes, bars old (+33-35%) -> new (CoD MW4 Extreme ≈ 0%, only ember) -> GPU ceiling -> CPU-bound +40% -> verdict capsules on a scale. Subs max 2 lines at 50 (no subs.json split), NBSP + LTR-line tweak in page. check pass, -13.1 LUFS, -1.5 dBTP."
+  },
+  {
+   "at": "2026-12-23T03:43:23+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 (amd-recipe): الفحص passed (جولة 1)، انرفع لـ Cloudinary وانجدول 23:00 على TikTok 6b904309 و Instagram 47e6c71a"
+  }
+ ],
+ "updated_at": "2026-12-23T03:43:43+03:00"
+}

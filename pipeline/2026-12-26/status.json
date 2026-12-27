@@ -1,0 +1,256 @@
+{
+ "publish_date": "2026-12-26",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "done",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "scheduled",
+   "slug": "laptop-lid-hibernate-not-sleep",
+   "title": "تقفل لابتوبك وتنام؟ هو ما ينام (Hibernate بدل Sleep)",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 8.3,
+    "why": "خبر هالأسبوع لف مواقع كثيرة (TechSpot و Wccftech و TweakTown): لابتوب قيمنق ذابت أزراره وهو مقفول على إنه نايم، والمشتبه الأول Modern Standby. ومايكروسوفت غيّرت القاعدة فصار اللابتوب يبقى نص صاحي أكثر إذا بطاريته عالية. الحل إعداد رسمي واحد: قفل الغطا = Hibernate",
+    "test": "مجال جديد: لابتوبات",
+    "facts_to_verify": [
+     "السبب ما تأكد: Modern Standby مشتبه أول بس، والقصة رواية صاحب الجهاز، وما نذكر اسم الشركة",
+     "وصف الضرر: warped, bubbled, and melted، وبدون أي درجة حرارة",
+     "المسار من Microsoft Support: Control Panel ثم Power Options ثم Choose what closing the lid does ثم When I close the lid ثم Hibernate، وهل لازم تفعيل Hibernate أول",
+     "رقم 80%: في Windows Latest و TechSpot، ومدونة Microsoft تقول high charge بدون رقم",
+     "Hibernate يستهلك طاقة شبه معدومة ويفتح أبطأ (مدونة Microsoft 2026-11-11)",
+     "مو كل لابتوب فيه Modern Standby (powercfg /a)"
+    ]
+   },
+   "script": {
+    "hook": "لابتوبك المقفول؟ ممكن يكون صاحي.",
+    "words": 73,
+    "est_seconds": 32.2
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: Microsoft و TechSpot"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 34.87,
+    "tts_model": "gemini-2.5-flash-preview-tts",
+    "voice": "Puck",
+    "attempts": 1,
+    "note": "قاعدة 11: الشخص اللي نام مرسوم بالأشياء (لابتوب ينقفل، هلال، شمس) بدون رأس. الأمر powercfg /hibernate on كامل من 27.17 إلى نهاية السطر 7"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798243584/torbo/2026-12-26/clip1-laptop-lid-hibernate-not-sleep.mp4",
+   "captions": {
+    "tiktok": "caption_tiktok.txt",
+    "instagram": "caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "b829390b-bad7-4a3c-b736-4d2c8e765165",
+     "scheduledAt": "2026-12-26T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "7c38b72e-21c3-4c5a-90c3-9597fd4eae9a",
+     "scheduledAt": "2026-12-26T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "scheduled",
+   "slug": "gpu-warranty-denied-scratch-bent-pcb",
+   "title": "كرته بـ 1,700 دولار… والضمان رفضه",
+   "pillar": "أخبار هاردوير مشروحة",
+   "idea": {
+    "score": 8.0,
+    "why": "الكروت أقوى موضوع عندنا (7,550 و3,313 تيك توك)، وحالتين رفض ضمان منشورة 2026-12-18 (TheFPSReview)، وشروط ASUS و ASRock الرسمية تقول إن خدش الأطراف الذهبية أو ضرر اللوحة برا الضمان",
+    "test": "شكل جديد: قصة حقيقية (شخص ومشكلة ورد الشركة والدرس)",
+    "facts_to_verify": [
+     "القصتين رواية مستخدمين: قل حسب صاحب الكرت، وما نذكر اسم الشركة ولا نتهمها",
+     "RTX 4090 انشرى قبل سنتين بـ 1,700 دولار، والرفض بسبب PCB deformation",
+     "صفحة ASUS: Cracks or damage للوحة و damaged gold plating للأطراف الذهبية، وما كتبت bent",
+     "وثيقة ASRock (نوفمبر 2023، لأمريكا بس): خدش الأطراف الذهبية واللوحة المعوجة = Out of Warranty",
+     "الصور تقوي موقفك وما تضمن حقك (صاحب الـ 4090 صوّر قبل الإرسال وانرفض)",
+     "فك الكرت قبل شحن الجهاز: نصيحة منا إلا إذا لقينا مصدر رسمي"
+    ]
+   },
+   "script": {
+    "hook": "كرته بـ 1,700 دولار، والضمان رفضه.",
+    "words": 70,
+    "est_seconds": 30.8
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: VideoCardz، وشروط ASUS و ASRock (أمريكا)"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 31.97,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798244930/torbo/2026-12-26/clip2-rtx-4090-warranty-rejected.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "e6f67481-ab32-4153-a5cd-8a09c093539c",
+     "scheduledAt": "2026-12-26T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "adc6b112-0337-4959-8044-e306f7695d09",
+     "scheduledAt": "2026-12-26T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "scheduled",
+   "slug": "rx-7900-xtx-vs-rx-9070-xt",
+   "title": "الكرت الجديد أسرع دايم؟ RX 7900 XTX ضد RX 9070 XT",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.0,
+    "why": "اختبار TechSpot لـ 51 لعبة: تعادل بالمتوسط، والكرت القديم أسرع بـ 32% في Counter-Strike 2 على 4K. و12-26 آخر يوم للاختبار داخل نافذة الـ 60 يوم. ومقطع كرت قديم (RTX 3070 Ti) جاب 3,313 تيك توك في يوم",
+    "facts_to_verify": [
+     "32% = Counter-Strike 2 على 4K بإعدادات Very High، و25% على Medium",
+     "nearly identical في متوسط 51 لعبة، و5 ألعاب بس فرقها فوق 10%",
+     "Forza Horizon 6: الجديد أسرع بـ 23% (تأكد من إعداد الراي تريسنق)",
+     "مع FSR 4.1 الجديد أسرع 9% على 1440p و11% على 4K، متوسط 15 لعبة مو 51",
+     "تاريخ الاختبارين 2026-10-28 و2026-12-02",
+     "ما نذكر GTA أبداً ولا أسعار"
+    ],
+    "recipe": {
+     "pair": "RX 7900 XTX ضد RX 9070 XT",
+     "myth": "الكرت الجديد أسرع دايم",
+     "test_source": "https://www.techspot.com/review/3191-radeon-9070-xt-vs-radeon-7900-xtx/",
+     "test_date": "2026-10-28",
+     "twist": "الكرت القديم أسرع بـ 32% في Counter-Strike 2 على 4K، والمتوسط في 51 لعبة تعادل"
+    }
+   },
+   "script": {
+    "hook": "الكرت الجديد أسرع دايم؟ مو دقيق.",
+    "words": 73,
+    "est_seconds": 32.2
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: TechSpot (أكتوبر وديسمبر 2026)"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 29.23,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "note": "المعتمد المحاولة الأولى. 32% ينقال من 12.64 إلى 13.86 ث. الرقم الأخير 9070 XT مبطّأ 20% بدون تغيير الطبقة. قاعدة 11: بدون أي عين أو وجه أو رأس"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798246108/torbo/2026-12-26/clip3-rx-7900-xtx-vs-rx-9070-xt.mp4",
+   "captions": {
+    "tiktok": "caption_tiktok.txt",
+    "instagram": "caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "33b19ec2-fda6-4b8b-adb4-38efdde46537",
+     "scheduledAt": "2026-12-26T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "008c1d89-61de-45f9-b9c7-6f9aeffdbfee",
+     "scheduledAt": "2026-12-26T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-25T20:00:00+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 لابتوب مقفول ويسخن/Hibernate (8.3، اختبار مجال لابتوبات)، clip2 ضمان الكرت المرفوض (8.0، اختبار شكل قصة حقيقية)، clip3 وصفة 7900 XTX ضد 9070 XT (7.0). البنك 34 + 4 للوصفة. زوج 12-28: RTX 5080 ضد 9070 XT (اختباره المباشر قديم، يحتاج تأكيد) أو RTX 5060 Ti 16GB ضد 9060 XT 16GB (PCGH 2026-11-04). تعطل: TechPowerUp و MSI و Gigabyte و Pureinfotech 403، و Reddit فاضي"
+  },
+  {
+   "at": "2026-12-25T20:01:51+03:00",
+   "agent": "script-writer",
+   "msg": "3 سكربتات جاهزة: clip1 73 كلمة (~32 ث)، clip2 67 كلمة (~30 ث)، clip3 amd-recipe 69 كلمة (~30 ث)"
+  },
+  {
+   "at": "2026-12-25T20:06:48+03:00",
+   "agent": "fact-checker",
+   "msg": "اعتماد الثلاثة: clip1 معتمد (3 تعديلات، Hibernate متوفر على Modern Standby والتفعيل صار بالأمر powercfg /hibernate on)، clip2 معتمد (تعديل واحد، فك الكرت صار الأسلم مو نهي مطلق)، clip3 معتمد (تعديلين، 11% من اختبار ثاني بـ 15 لعبة، والرقم 32% يخلص حوالي 14 ث)"
+  },
+  {
+   "at": "2026-12-26T02:50:09+03:00",
+   "agent": "qa-publisher",
+   "msg": "تعبئة روابط 2026-12-25: 3 مقاطع (6 منشورات) حالتها منشور على TikTok و Instagram"
+  },
+  {
+   "at": "2026-12-26T03:03:39+03:00",
+   "agent": "producer",
+   "msg": "clip1: 34.87 ث، Puck (gemini-2.5-flash-preview-tts) من أول محاولة بدون تعديل نطق، check pass (صفر مخالفات)، بدايات الأسطر مصححة على الموجة، وبدون أي شخص أو رأس"
+  },
+  {
+   "at": "2026-12-26T03:06:55+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1: passed (جولة 1)، مجدول 17:00 على TikTok b829390b و Instagram 7c38b72e"
+  },
+  {
+   "at": "2026-12-26T03:26:34+03:00",
+   "agent": "producer",
+   "msg": "clip2 جاهز: 31.97 ث، Puck (gemini-3.8-flash-tts، المحاولة 2 مع السطر الأخير من 3 لأن 'تقوّي' انسمعت 'تقول')، check نجح، والقصة بالأشياء بدون أي شخص، والشارتين موجودين"
+  },
+  {
+   "at": "2026-12-26T03:29:19+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2: passed (الجولة 1) وانجدول 20:00 على TikTok (e6f67481) وInstagram (adc6b112). ملاحظة: السطر الأخير أعلى طبقة من باقي الصوت."
+  },
+  {
+   "at": "2026-12-26T03:43:48+03:00",
+   "agent": "producer",
+   "msg": "clip3 جاهز: 29.23 ث، Puck (gemini-3.8-flash-tts، المحاولة 1 مع تبطيء الرقم الأخير 9070)، 32% ينقال 12.64-13.86 ث، check نجح (صفر مخالفات)، بدايات الأسطر مصححة على الموجة، وبدون أي عين أو وجه أو رأس"
+  },
+  {
+   "at": "2026-12-26T03:48:59+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3: passed (جولة 1)، مجدول 23:00 على TikTok 33b19ec2 و Instagram 008c1d89. ملاحظة: اسم 9070 في الحكم يُسمع صح على السطر الكامل، والقصاصات القصيرة تعطي قراءات مختلفة"
+  },
+  {
+   "at": "2026-12-27T02:49:47+03:00",
+   "agent": "qa-publisher",
+   "msg": "تعبئة روابط 2026-12-26: 3 مقاطع (6 منشورات) حالتها منشور على TikTok و Instagram"
+  }
+ ],
+ "updated_at": "2026-12-27T02:49:47+03:00"
+}

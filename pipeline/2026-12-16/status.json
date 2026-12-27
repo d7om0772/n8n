@@ -1,0 +1,296 @@
+{
+ "publish_date": "2026-12-16",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "done",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "scheduled",
+   "slug": "ssd-health-windows-check",
+   "title": "SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 7.6,
+    "demand": 7,
+    "timing": 8,
+    "motion": 8,
+    "replaces": "bluetooth-handsfree-december-update-fix (رُفضت في التحقق: clip1/factcheck-rejected-1.md)",
+    "why": "بديل من بنك الاحتياط (#6). ويندوز 11 يعرض صحة الـ SSD (NVMe) من Settings > System > Storage > Advanced storage settings > Disks & volumes > Properties: Estimated remaining life و Available spare و Temperature (Microsoft Support). توقيت: Tom's Hardware: أداة Antigravity من Google كتبت 287GB في حوالي 3.5 ساعة حسب أول بلاغ، وانصلحت في 14 و15 ديسمبر. طلب: مقطعنا من نفس المسار (Storage) ثاني أعلى حفظ في انستقرام (27). زاوية جديدة: الفحص، مو قصة الكتابة الزايدة (مقطع 25/11) ولا تنظيف المساحة (7/12).",
+    "facts_to_verify": [
+     "المسار بالحرف في ويندوز 11: Settings > System > Storage > Advanced storage settings > Disks & volumes > Properties، واسم القسم (Drive health أو disk health attributes)",
+     "تعريف Estimated remaining life و Available spare و Temperature من جدول Microsoft، وإن 0% ما يعني تلقائياً إن القرص خرب",
+     "أنواع التحذير الثلاثة (Spare capacity is low و Reliability is degraded و Drive is set to read-only) ونصيحة النسخة الاحتياطية",
+     "Windows only monitors NVM SSD and not SATA SSD or HDD",
+     "Antigravity: 287GB في حوالي 3.5 ساعة (أول بلاغ على GitHub) و20% من عمر SSD (ادعاء مستخدم ثاني) بلاغين منفصلين، والإصلاح App v2.40.1 (14/12) و CLI v1.5.31 (15/12)",
+     "TBW (اختياري) من صفحة رسمية لشركة SSD",
+     "سياسات تيك توك: خلل برمجي انصلح، بدون أي صياغة فيروس أو برنامج خبيث أو اختراق"
+    ],
+    "sources": [
+     "https://support.microsoft.com/en-us/windows/258e0042-e091-277d-5fa6-3c710fba70d7",
+     "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking"
+    ]
+   },
+   "script": {
+    "hook": "SSD حقك كم باقي من عمره؟",
+    "words": 118,
+    "est_seconds": 53.6
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: Microsoft Support و Tom's Hardware"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 54.2,
+    "voice_s": 51.47,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "take_used": 2,
+    "pron_fixes": [
+     "ويندوز 11 -> ويندوز إحدعش",
+     "وانصلحت -> وانْصَلْحَت (بدون تشكيل انسمعت وانقفلت)"
+    ],
+    "subs": 20,
+    "loudness_lufs": -13.4,
+    "check": "pass"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797379950/torbo/2026-12-16/clip1-ssd-health.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "018c3730-90de-43d9-91b2-19b1e546693e",
+     "scheduledAt": "2026-12-16T17:00:00+03:00",
+     "status": "scheduled",
+     "note": "جدولها المدير بعد ما فكّ تيك توك القيد صباح 12-16"
+    },
+    "instagram": {
+     "id": "2687a9a9-076a-4c3b-bc88-4982a574a4ac",
+     "scheduledAt": "2026-12-16T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "scheduled",
+   "slug": "legacy-bios-uefi-check",
+   "title": "ويندوز 11 الجاي ما بيشتغل على Legacy BIOS: شيّك جهازك في 10 ثواني",
+   "pillar": "أخبار مشروحة",
+   "idea": {
+    "score": 8.6,
+    "demand": 8,
+    "timing": 10,
+    "motion": 8,
+    "why": "مايكروسوفت أعلنت (Microsoft Support KB5142933 بتاريخ 12/12، ومدونة Insider 14/12) إن نسخة ويندوز 11 الجاية تشتغل على UEFI بس، والأجهزة على Legacy BIOS/CSM ما تقدر تنزّلها، والبداية نسخ Insider في يناير 2027. 8 مواقع غطّته في 3 أيام (Tom's Hardware وVideoCardz وPC Guide وClub386 وHotHardware وPureinfotech وWindows Report)، وما لقيت أي تغطية عربية. والفحص msinfo32 عملي ويتحفظ.",
+    "facts_to_verify": [
+     "تاريخ الإعلان 12/12/2026 (صفحة الدعم) و14/12/2026 (مدونة Insider)، ويناير 2027 لنسخ Insider، والنسخة العامة: the next version of Windows 11 (رقم 27H2 توقع Tom's Hardware بس)",
+     "Existing Windows releases are not affected و No data is removed",
+     "خطوات الفحص: Win + R ← msinfo32 ← System Summary ← BIOS Mode (Legacy متأثر، UEFI لا)",
+     "الأجهزة اللي تدعم UEFI وعلى CSM can likely run the new releases after conversion، ومايكروسوفت بتنشر أداة وطريقة",
+     "تحذير: تغيير BIOS لـ UEFI بدون تحويل القرص (MBR إلى GPT) ممكن يمنع الإقلاع، من صفحة MBR2GPT في Microsoft Learn، وإلا نكتفي بـ انتظر الطريقة الرسمية",
+     "ممنوع أي ذكر لطرق تجاوز متطلبات ويندوز 11"
+    ],
+    "sources": [
+     "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
+     "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
+     "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections",
+     "https://videocardz.com/newz/microsoft-to-remove-legacy-bios-boot-support-from-windows-11-in-2027",
+     "https://www.pcguide.com/news/microsoft-is-dropping-legacy-bios-boot-support-starting-with-windows-insider-builds-in-january-2027/"
+    ]
+   },
+   "script": {
+    "hook": "ويندوزك الجاي ممكن ما يشتغل عندك؟",
+    "words": 106,
+    "est_seconds": 48.2
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: Microsoft Support و Windows Insider Blog"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 48.67,
+    "voice_s": 45.97,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "pronunciation_fixes": [
+     "البايوس -> BIOS (line 8)"
+    ],
+    "subs": 17,
+    "loudness_lufs": -13.2,
+    "true_peak_db": -1.4,
+    "check": "pass"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797381118/torbo/2026-12-16/clip2-windows11-uefi-only.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "7109ba1a-9243-4e51-92fc-26409927e26c",
+     "scheduledAt": "2026-12-16T20:00:00+03:00",
+     "status": "scheduled",
+     "note": "جدولها المدير بعد ما فكّ تيك توك القيد صباح 12-16"
+    },
+    "instagram": {
+     "id": "e9133b38-4806-438f-b3d8-398efa3b9289",
+     "scheduledAt": "2026-12-16T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "scheduled",
+   "slug": "rtx5070-vs-rx9070-ray-tracing-2026",
+   "title": "RTX 5070 ولا RX 9070؟ حجة AMD ضعيف بالراي تريسنق صارت قديمة",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.3,
+    "demand": 7,
+    "timing": 7,
+    "motion": 8,
+    "why": "اختبارات PCGH الجديدة (نوفمبر 2026، 15 لعبة) وتحليل 3DCenter (7/12) تقول RX 9070 تعادل مع RTX 5070 في الراي تريسنق بعد 21 شهر: NVIDIA متقدمة 1.1% على 1080p، و AMD أسرع 1.4% على 1440p وفازت في 8 من 15. تغطية VideoCardz وClub386 (9/12) وNoobFeed (10/12) وHardware.com.br، ومقارنات يوتيوب كثيرة بين الكرتين في 2026. مقطع DLSS و FSR عندنا جاب 1,320 في انستقرام.",
+    "facts_to_verify": [
+     "أرقام الإطلاق (مارس 2025): RTX 5070 أسرع 9.9% على 1080p و8.7% على 1440p (PCGH)",
+     "أرقام نوفمبر 2026: 1.1% لـ NVIDIA على 1080p، و1.4% لـ AMD على 1440p، و8 من 15 لعبة (المصدر الأصلي 3DCenter أو PCGH)",
+     "إن مجموعة الألعاب تغيّرت فالمقارنة مو 100% نفس الاختبار",
+     "تفوّق NVIDIA في الـ path tracing من مراجعة معروفة",
+     "VRAM الرسمي: RTX 5070 12GB و RX 9070 16GB",
+     "السعر الرسمي وقت الإطلاق $549 للاثنين (اختياري، سعرين بالكثير)",
+     "الحكم مشروط بالسعر ومبني على الأرقام"
+    ],
+    "sources": [
+     "https://videocardz.com/newz/radeon-rx-9070-catches-up-with-rtx-5070-in-ray-tracing-after-21-months",
+     "https://www.club386.com/new-data-suggests-amd-rx-9070-matches-nvidia-rtx-5070-ray-tracing-performance/",
+     "https://www.noobfeed.com/hardware/amd-radeon-rx-9070-closes-rtx-5070-ray-tracing-gap",
+     "https://www.3dcenter.org/news/news-des-7-dezember-2026"
+    ]
+   },
+   "script": {
+    "hook": "AMD ضعيف بالراي تريسنق؟ هذا كلام قديم.",
+    "words": 116,
+    "est_seconds": 52.7
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: PCGH و 3DCenter (عبر VideoCardz)، و NVIDIA و AMD"
+   },
+   "production": {
+    "status": "done",
+    "duration_s": 58.27,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "chosen_attempt": 2,
+    "voice_s": 55.61,
+    "subs": true,
+    "pron_note": "والسعر متقارب انسمعت والسان (الترجمة تكتبها صح)"
+   },
+   "qa": {
+    "status": "passed",
+    "rounds": 1,
+    "issues": []
+   },
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1797382841/torbo/2026-12-16/clip3-rtx5070-vs-rx9070.mp4",
+   "captions": {},
+   "posts": {
+    "tiktok": {
+     "id": "b811eb3f-6ca7-4b18-97d2-81bd78063047",
+     "scheduledAt": "2026-12-16T23:00:00+03:00",
+     "status": "scheduled",
+     "note": "جدولها المدير بعد ما فكّ تيك توك القيد صباح 12-16"
+    },
+    "instagram": {
+     "id": "0bcd0686-f978-4e11-969d-a866d4f84ee2",
+     "scheduledAt": "2026-12-16T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-15T20:43:09+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 بلوتوث Hands-Free بعد تحديث ديسمبر وحله KB5143899 (7.9)، clip2 ويندوز 11 الجاي UEFI بس وفحص msinfo32 (8.6)، clip3 RTX 5070 ولا RX 9070 بعد تعادل الراي تريسنق (7.3). بدون Apify: Schedulin + WebSearch + fetch_page (3DCenter وPureinfotech وWindows Report وHotHardware رجّعت 403). استبعدت أخبار GTA VI وثغرات RX 7000 (سياسات تيك توك)، وشلت فكرتين من البنك لنفس السبب. البنك 23 فكرة احتياط."
+  },
+  {
+   "at": "2026-12-15T20:45:12+03:00",
+   "agent": "script-writer",
+   "msg": "كتبت سكربت وvoice لـ clip1 (95 كلمة) و clip2 (106) و clip3 (116)"
+  },
+  {
+   "at": "2026-12-15T20:49:39+03:00",
+   "agent": "fact-checker",
+   "msg": "clip1 مرفوض: مايكروسوفت تقول الخلل في مكالمات الجوال عبر Phone Link (HFP-HF) والسماعات ما تتأثر، والفكرة مبنية على السماعة. clip2 معتمد (تعديل واحد: msinfo32 كامل في سطر الحفظ). clip3 معتمد (تعديلين: سبب التغير يشمل تغيّر قائمة الألعاب، وpath tracing منسوب للمراجعات). 3DCenter رجّع 403 والأرقام من VideoCardz وNoobFeed وClub386."
+  },
+  {
+   "at": "2026-12-15T20:54:24+03:00",
+   "agent": "idea-researcher",
+   "msg": "بديل clip1 (17:00) بعد رفض فكرة البلوتوث: 'SSD حقك كم باقي من عمره؟ ويندوز يقولك من الإعدادات' (7.6، ط7 ت8 م8) من البنك #6 بدون بحث موسّع. فتحت Microsoft Support (مسار Disks & volumes وخصائص صحة القرص، NVMe بس) ومقال Tom's Hardware (Antigravity: 287GB في 3.5 ساعة و20% بلاغين منفصلين، انصلح 14-15/12). فحص التكرار من كابشنات Schedulin: فكرة منفذ الشاشة مكررة (4/12) والفريمات تتداخل مع مقاطع الحرارة. البنك 22 فكرة احتياط."
+  },
+  {
+   "at": "2026-12-15T20:55:36+03:00",
+   "agent": "script-writer",
+   "msg": "clip1 (بديل SSD health) مكتوب: هوك A، 118 كلمة، حوالي 54 ث"
+  },
+  {
+   "at": "2026-12-15T20:58:49+03:00",
+   "agent": "fact-checker",
+   "msg": "clip1 البديل (SSD health) معتمد بـ 3 تعديلات: سطر 2 'مو بالسنين' صار 'عمره يخلص بالكتابة عليه، كل خلية لها حد' (Microsoft Tech Community + SanDisk)، والنص على الشاشة 'الكتابة تستهلكه'، وأضفنا 'حوالي' قبل 3.5 ساعة (Tom's Hardware). المسار والخصائص الثلاث وNVMe بس والنسخة الاحتياطية من Microsoft Support، و'Drive health' من Windows Central. ما فيه موضوع خطر على سياسات تيك توك."
+  },
+  {
+   "at": "2026-12-16T03:10:29+03:00",
+   "agent": "producer",
+   "msg": "clip1 (SSD health) انتج: صوت Puck (gemini-3.8-flash-tts) 51.47 ث، 3 محاولات واعتمدنا الثانية: \"وانصلحت\" بدون تشكيل انسمعت \"وانقفلت\" فصارت \"وانْصَلْحَت\" (انسمعت \"وانصلخت\" قريبة)، والثالثة خرّبت SSD بالهوك فرجعنا للثانية. \"ويندوز 11\" صارت \"ويندوز إحدعش\". subs.txt + make_subs (20 جملة، ok). صلّحنا نهاية السطر 6 في align/lines.json يدوياً (34.18 -> 34.72، المطابقة ربطت وTemperature بحرف الواو). 10 لقطات (flood/wipe/whip بالتناوب)، check pass، final.mp4 54.2 ث 1080x1920 30fps، -13.4 LUFS."
+  },
+  {
+   "at": "2026-12-16T03:12:42+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 qa passed r1; IG scheduled 17:00 id 2687a9a9; TikTok held"
+  },
+  {
+   "at": "2026-12-16T03:30:07+03:00",
+   "agent": "producer",
+   "msg": "clip2 produced: final.mp4 48.67s (voice 45.97s, Puck, gemini-3.8-flash-tts, attempt 2 of 2). voice.txt line 8: 'إعدادات البايوس' -> 'إعدادات BIOS' (heard 'البيس' in attempt 1). subs.txt 17 cues (Win+R without spaces so it doesn't wrap). 10 shots (flood/wipe/whip alternating), 15 title cards, page check pass, -13.2 LUFS."
+  },
+  {
+   "at": "2026-12-16T03:32:22+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2 qa passed r1; IG scheduled 20:00 (e9133b38); TikTok held"
+  },
+  {
+   "at": "2026-12-16T03:58:00+03:00",
+   "agent": "producer",
+   "msg": "clip3 (RTX 5070 ولا RX 9070): صوت Puck على gemini-3.8-flash-tts، 3 محاولات بنفس النص واعتمدنا الثانية (الأولى ضاع فيها حرف الباء من تيربو وRX 9070 انسمعت 1970، والثالثة RTX 5070 انسمعت RX 5070). المشكلة الوحيدة في الثانية إن كلمة والسعر انسمعت والسان، والترجمة تكتبها صح. 1080p صارت ألف وثمانين بي في voice.txt. subs.txt فيه 17 ترجمة، وفحص الصفحة pass. final.mp4 مدته 58.27 ث وعلوّه -13.5 LUFS، بدون موسيقى ولا شعارات."
+  },
+  {
+   "at": "2026-12-16T04:00:54+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 qa passed r1; IG scheduled 23:00 (0bcd0686); TikTok held"
+  },
+  {
+   "at": "2026-12-16T10:12:25+03:00",
+   "agent": "manager",
+   "msg": "تيك توك فكّ القيد صباح 12-16. انشال account_hold، وانجدولت المقاطع الثلاثة على تيك توك 17:00 و20:00 و23:00. منشور الرام (12-15 23:00) على تيك توك فشل وقت القيد."
+  }
+ ],
+ "updated_at": "2026-12-16T10:12:25+03:00"
+}

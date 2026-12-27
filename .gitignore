@@ -1,0 +1,18 @@
+# heavy media stays out of git (final videos live on Cloudinary + Schedulin)
+*.mp4
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+pipeline/**/video/fonts/
+pipeline/**/video/stills/
+pipeline/**/qa/frames/
+# signed upload params (one-time, but never commit them)
+**/upload_sign*.json
+__pycache__/
+*.tmp
+node_modules/
+.env
+# comment ids -> account cache for comment_guard.py (local only)
+logs/comment_cache.json

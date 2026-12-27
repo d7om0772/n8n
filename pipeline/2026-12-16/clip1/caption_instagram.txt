@@ -1,0 +1,9 @@
+SSD حقك كم باقي من عمره؟ 👀
+ويندوز 11 يوريك صحة القرص من الإعدادات: Settings ← System ← Storage ← Advanced storage settings ← Disks & volumes ← Properties.
+تحت Drive health تلقى Estimated remaining life وAvailable spare وTemperature. ولو طلع تحذير، خذ نسخة احتياطية على طول.
+الفحص يشتغل على NVMe بس، وSATA وهارديسك ما يطلع لهم القسم.
+المصدر: Microsoft Support و Tom's Hardware
+التعليق الصوتي مولّد بالذكاء الاصطناعي، والمؤثرات الصوتية مولّدة بالكود.
+كم باقي من عمر قرصك؟ اكتبه بالتعليقات 👇 وتابع torbo_2026 عشان ما يفوتك الجاي.
+
+#تيربو #كمبيوتر #ويندوز #تقنية #ويندوز11 #PC #Windows11 #SSD #NVMe #Tech

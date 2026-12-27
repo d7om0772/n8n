@@ -65,7 +65,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "750hz-monitor-only-at-720p",
    "title": "شاشة 750 هرتز؟ بس على دقة 720",
    "pillar": "أخبار هاردوير مشروحة",
@@ -93,16 +93,32 @@
     "caption_source": "المصدر: ASUS ROG و TFTCentral و Notebookcheck"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 28.53,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798331779/torbo/2026-12-27/clip2-750hz-monitor-720p-only.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "20427523-93ef-4517-819d-ff8c93d7b234",
+     "scheduledAt": "2026-12-27T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "6ccc3d7e-b8be-4702-8533-156be071d820",
+     "scheduledAt": "2026-12-27T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -185,7 +201,17 @@
    "at": "2026-12-27T03:13:08+03:00",
    "agent": "qa-publisher",
    "msg": "clip1: QA passed (round 1)، جدولة TikTok 1438f14b وInstagram 132d52a0 على 17:00"
+  },
+  {
+   "at": "2026-12-27T03:33:16+03:00",
+   "agent": "producer",
+   "msg": "clip2: 28.53 ث، Puck (gemini-3.8-flash-tts، محاولتين: الأولى مع عبارة 'مقابلها صورة، تتجدد أسرع' من الثانية). التوقيت مصحح على الموجة، وفحص الصفحة pass. العدسة في اللقطة الأخيرة صارت إطار تحديد (قاعدة 11)"
+  },
+  {
+   "at": "2026-12-27T03:36:49+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2: qa passed (r1) وتجدول 20:00 على تيك توك (20427523) وانستقرام (6ccc3d7e)"
   }
  ],
- "updated_at": "2026-12-27T03:13:08+03:00"
+ "updated_at": "2026-12-27T03:36:49+03:00"
 }

@@ -1,0 +1,173 @@
+{
+ "publish_date": "2026-12-28",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "checked",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "checked",
+   "slug": "secure-boot-2023-certificate",
+   "title": "عندك UEFI؟ ويندوز الجاي يبي شي ثاني: شهادة 2023",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 8.3,
+    "why": "ط8 ت9 م8. مايكروسوفت (KB5132953) تقول إصدارات ويندوز الكبيرة الجاية ما تتثبّت بدون شهادة Windows UEFI CA 2023، والقديمة انتهت 2026-10-19. ومقطعنا عن UEFI جاب 5,321 تيك توك، وقلنا فيه UEFI يعني سليم، فهذا يكمّله ويصححه.",
+    "test": "تكملة لمقطع ناجح (جزء ثاني لمقطع UEFI يوم 12-16)",
+    "facts_to_verify": [
+     "نص KB5132953: الإصدارات الكبيرة الجاية تحتاج Windows UEFI CA 2023 عشان يكمل التثبيت، بدون رقم إصدار (27H2 تخمين ولا ينقال)",
+     "المسار: Windows Security ثم Device security ثم Secure Boot، والعلامة الخضرا لحالها ما تكفي (KB5087130)",
+     "الجملة الإنجليزية بالحرف: all required certificate updates have been applied",
+     "الشهادة القديمة 2011 انتهت 19 أكتوبر 2026، والأجهزة تكمل تشتغل عادي",
+     "الأجهزة المنزلية تتحدث تلقائي عن طريق Windows Update، وبعضها يحتاج تحديث firmware من الشركة",
+     "لو Secure Boot مطفي ما تنزل الشهادة، والنصيحة مراجعة موقع الشركة المصنّعة بدون تغيير BIOS"
+    ]
+   },
+   "script": {
+    "hook": "عندك UEFI؟ ويندوز الجاي يبي شي ثاني.",
+    "words": 72,
+    "est_seconds": 31.8
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: Microsoft Support"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "checked",
+   "slug": "rtx-60-ces-2027-wait",
+   "title": "تنتظر RTX 60 في CES؟ وش المؤكد ووش الإشاعة",
+   "pillar": "أخبار هاردوير مشروحة",
+   "idea": {
+    "score": 8.6,
+    "why": "ط8 ت10 م8. ASUS شالت next-generation graphics cards من بيانها عن CES 2027 (VideoCardz 2026-12-27، والنص الحالي في ASUS Pressroom)، و NVIDIA ما أعلنت RTX 60. والكروت أقوى موضوع عندنا (وسيط 971).",
+    "test": "شكل ثلاث خانات: مؤكد / إشاعة / ما ندري",
+    "facts_to_verify": [
+     "النص الحالي في صفحة ASUS: innovative graphics card and power solutions، والنص القديم next-generation graphics cards من Yahoo Tech أو VideoCardz",
+     "ما يُعرف سبب التعديل: خطة تغيّرت أو تصحيح صياغة (VideoCardz)",
+     "NVIDIA ما أعلنت RTX 60 للحين، وصفحتها في CES ما فيها ذكر له",
+     "2028 إشاعة ولازم كلمة إشاعة تنقال، وفيه إشاعات تقول 2027",
+     "CES من 6 إلى 9 يناير 2027، وحدث ASUS 5 يناير 7 مساءً PST",
+     "نصيحة TechSpot: كرتك ماشي؟ خله (2026-11-29)"
+    ]
+   },
+   "script": {
+    "hook": "تنتظر RTX ستين في سي إي إس؟ لا تنتظر.",
+    "words": 66,
+    "est_seconds": 29.2
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: ASUS و NVIDIA، والإشاعة من VideoCardz"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "checked",
+   "slug": "rtx-5080-vs-rtx-5070-ti",
+   "title": "RTX 5080 فئة ثانية؟ ضد RTX 5070 Ti",
+   "pillar": "قرار شراء (وصفة AMD)",
+   "idea": {
+    "score": 7.7,
+    "why": "ط8 ت7 م8. الـ 5080 أغلى بحوالي 43% في أمريكا (متتبع Tom's Hardware، 2026-12-27) وأسرع بحوالي 10% بس على 1440p، واختبارين جدد من ComputerBase يأكدون 8 إلى 12%. ووصفات الكروت عندنا أعلى بكثير من المعالجات (1,834 مقابل 230).",
+    "facts_to_verify": [
+     "128.3 ضد 116.8 فريم على 1440p بدون راي تريسنق (متوسط 11 لعبة، Tom's Hardware، الصفحة محدّثة 2026-11-18 بس أرقام الكرتين يمكن من تحديث يونيو، فلا تقول اختبار جديد)",
+     "ComputerBase 2026-12-04 (Cronos): 111.2 ضد 103.2 على 1440p",
+     "ComputerBase 2026-11-30 (Dawn of War IV): 102.1 ضد 91.0 على 1440p",
+     "4K مع راي تريسنق: 42.1 ضد 36.7 (حوالي 15%، Tom's Hardware)",
+     "نسبة السعر 43% من أمريكا يوم 2026-12-27 (1,999 ضد 1,399 دولار)، بدون تحويل للريال",
+     "الاثنين 16GB ويدعمون DLSS و Multi Frame Generation من صفحات NVIDIA الرسمية"
+    ],
+    "recipe": {
+     "pair": "RTX 5080 ضد RTX 5070 Ti",
+     "companies": "NVIDIA ضد NVIDIA (1)",
+     "myth": "الـ 80 فئة ثانية",
+     "test_source": "https://www.computerbase.de/artikel/gaming/cronos-lazarus-benchmark-test.100627/seite-2",
+     "test_date": "2026-12-04",
+     "twist": "تدفع حوالي 43% زيادة وتاخذ حوالي 10% بس على 1440p",
+     "fair_point": "الـ 5080 أسرع في كل الاختبارات، والفرق يوصل حوالي 15% على 4K مع الراي تريسنق",
+     "verdict": "بتختار بينهم وتلعب 2K؟ الـ 5070 Ti. تلعب 4K بالراي تريسنق وميزانيتك مفتوحة؟ الـ 5080",
+     "candidates": [
+      "RTX 5080 ضد RTX 5070 Ti (7.7)",
+      "Ryzen 5 3600 ضد Ryzen 7 5800X3D (6.5)",
+      "Windows 11 ضد Linux (6.2)"
+     ]
+    }
+   },
+   "script": {
+    "hook": "RTX خمسين ثمانين فئة ثانية؟ مو دقيق.",
+    "words": 64,
+    "est_seconds": 28.2
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 5,
+    "caption_source": "المصدر: ComputerBase (نوفمبر وديسمبر 2026)، والأسعار من Tom's Hardware في أمريكا"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-27T20:01:23+03:00",
+   "agent": "idea-researcher",
+   "msg": "اختيار 3 أفكار: clip1 شهادة Secure Boot 2023 (8.3، اختبار: تكملة مقطع UEFI)، clip2 تنتظر RTX 60 في CES (8.6، اختبار: ثلاث خانات مؤكد/إشاعة/ما ندري)، clip3 وصفة RTX 5080 ضد RTX 5070 Ti (7.7، ComputerBase 2026-12-04). البنك 38 احتياط + 3 وصفة. تعطل: TechPowerUp ودعم NVIDIA 403، وما ظهرت أرقام مشاهدات يوتيوب ولا Reddit"
+  },
+  {
+   "at": "2026-12-27T20:03:18+03:00",
+   "agent": "script-writer",
+   "msg": "سكربتات clip1-3 وvoice.txt جاهزة (Secure Boot 2023، RTX 60 ثلاث خانات، وصفة 5080 ضد 5070 Ti)"
+  },
+  {
+   "at": "2026-12-27T20:03:29+03:00",
+   "agent": "script-writer",
+   "msg": "ضبط مدد السكربتات الثلاثة وتسمية الطرف الثاني مبكراً في clip3"
+  },
+  {
+   "at": "2026-12-27T20:07:03+03:00",
+   "agent": "fact-checker",
+   "msg": "اعتماد الثلاثة: clip1 (تعديلين)، clip2 (تعديل، ويوقف لو انعلن RTX 60 قبل النشر)، clip3 (5 تعديلات: 4K صار 14% من ComputerBase بدل 15% مع الراي تريسنق)"
+  }
+ ],
+ "updated_at": "2026-12-27T20:07:30+03:00"
+}

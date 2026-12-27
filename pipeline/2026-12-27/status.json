@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "cooler-plastic-film-left-on",
    "title": "مبردك جديد والمعالج حار؟ شيّك على البلاستيك",
    "pillar": "مشكلة وحل",
@@ -34,16 +34,32 @@
     "caption_source": "المصدر: NZXT و XPG و Tom's Hardware"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 29.93,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798330359/torbo/2026-12-27/clip1-new-cooler-still-hot.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "1438f14b-5aa3-4994-aa3a-67cbc43b1ec5",
+     "scheduledAt": "2026-12-27T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "132d52a0-5cce-4276-9cc9-fab4f9bef563",
+     "scheduledAt": "2026-12-27T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -159,7 +175,17 @@
    "at": "2026-12-26T20:04:17+03:00",
    "agent": "fact-checker",
    "msg": "3 معتمدة: clip1 (تعديلين: ممكن تنساه، ولو لقيته)، clip2 (بدون تعديل، 750 متفق عليها في ASUS و4 نواقل لبيان MSI)، clip3 (4 تعديلات: مؤشر PCGH 2026-12-12 على 20 لعبة، وغالباً، وشرط الأرخص، و+11% RT على الشاشة). msi.com رجّع 403"
+  },
+  {
+   "at": "2026-12-27T03:09:34+03:00",
+   "agent": "producer",
+   "msg": "clip1: 29.93 ث، Puck (gemini-3.8-flash-tts، المحاولة 3 كاملة بدون تركيب). تعديل نطق: لسا حار (فواصل). التوقيت مصحح على الموجة، وفحص الصفحة pass"
+  },
+  {
+   "at": "2026-12-27T03:13:08+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1: QA passed (round 1)، جدولة TikTok 1438f14b وInstagram 132d52a0 على 17:00"
   }
  ],
- "updated_at": "2026-12-26T20:04:39+03:00"
+ "updated_at": "2026-12-27T03:13:08+03:00"
 }

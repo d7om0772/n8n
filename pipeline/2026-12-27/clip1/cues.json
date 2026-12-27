@@ -1,0 +1,341 @@
+[
+ {
+  "at": 0.27,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1
+ },
+ {
+  "at": 0.4,
+  "sfx": "soft_hit",
+  "db": -16,
+  "pitch": 1
+ },
+ {
+  "at": 0.78,
+  "sfx": "chime",
+  "db": -22,
+  "pitch": 1.2
+ },
+ {
+  "at": 1.95,
+  "sfx": "riser",
+  "db": -25,
+  "pitch": 1
+ },
+ {
+  "at": 2.6,
+  "sfx": "soft_hit",
+  "db": -15,
+  "pitch": 0.85
+ },
+ {
+  "at": 3.08,
+  "sfx": "whip",
+  "db": -17
+ },
+ {
+  "at": 3.4499999999999997,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1.06
+ },
+ {
+  "at": 3.52,
+  "sfx": "tick",
+  "db": -18,
+  "pitch": 1
+ },
+ {
+  "at": 4.22,
+  "sfx": "tick",
+  "db": -18,
+  "pitch": 1.12
+ },
+ {
+  "at": 4.88,
+  "sfx": "chime",
+  "db": -23,
+  "pitch": 0.85
+ },
+ {
+  "at": 5.42,
+  "sfx": "whoosh",
+  "db": -19,
+  "pitch": 1.1
+ },
+ {
+  "at": 5.72,
+  "sfx": "soft_hit",
+  "db": -14,
+  "pitch": 1
+ },
+ {
+  "at": 6.46,
+  "sfx": "tick",
+  "db": -18,
+  "pitch": 0.9
+ },
+ {
+  "at": 7.38,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1.12
+ },
+ {
+  "at": 8.32,
+  "sfx": "crack",
+  "db": -18,
+  "pitch": 0.85
+ },
+ {
+  "at": 8.95,
+  "sfx": "tick",
+  "db": -19,
+  "pitch": 1.15
+ },
+ {
+  "at": 10.12,
+  "sfx": "whoosh",
+  "db": -18,
+  "pitch": 0.85
+ },
+ {
+  "at": 10.74,
+  "sfx": "whoosh",
+  "db": -22,
+  "pitch": 1.2
+ },
+ {
+  "at": 11.16,
+  "sfx": "soft_hit",
+  "db": -16,
+  "pitch": 1
+ },
+ {
+  "at": 11.17,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1.18
+ },
+ {
+  "at": 12,
+  "sfx": "tick",
+  "db": -19,
+  "pitch": 0.85
+ },
+ {
+  "at": 12.86,
+  "sfx": "whip",
+  "db": -17
+ },
+ {
+  "at": 13.450000000000001,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1
+ },
+ {
+  "at": 13.95,
+  "sfx": "tick",
+  "db": -18,
+  "pitch": 1
+ },
+ {
+  "at": 14.2,
+  "sfx": "chime",
+  "db": -21,
+  "pitch": 1.1
+ },
+ {
+  "at": 14.7,
+  "sfx": "whoosh",
+  "db": -19,
+  "pitch": 1.1
+ },
+ {
+  "at": 15.34,
+  "sfx": "soft_hit",
+  "db": -16,
+  "pitch": 1
+ },
+ {
+  "at": 15.350000000000001,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1.06
+ },
+ {
+  "at": 17.05,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1.12
+ },
+ {
+  "at": 17.05,
+  "sfx": "tick",
+  "db": -21,
+  "pitch": 1
+ },
+ {
+  "at": 17.17,
+  "sfx": "tick",
+  "db": -21,
+  "pitch": 1.04
+ },
+ {
+  "at": 17.29,
+  "sfx": "tick",
+  "db": -21,
+  "pitch": 1.08
+ },
+ {
+  "at": 17.41,
+  "sfx": "tick",
+  "db": -20,
+  "pitch": 1.12
+ },
+ {
+  "at": 17.53,
+  "sfx": "tick",
+  "db": -20,
+  "pitch": 1.16
+ },
+ {
+  "at": 17.65,
+  "sfx": "tick",
+  "db": -20,
+  "pitch": 1.2
+ },
+ {
+  "at": 17.77,
+  "sfx": "tick",
+  "db": -18,
+  "pitch": 1.26
+ },
+ {
+  "at": 18.46,
+  "sfx": "whoosh",
+  "db": -18,
+  "pitch": 0.85
+ },
+ {
+  "at": 19.55,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1.18
+ },
+ {
+  "at": 19.8,
+  "sfx": "soft_hit",
+  "db": -16,
+  "pitch": 1.1
+ },
+ {
+  "at": 20.42,
+  "sfx": "pop",
+  "db": -19,
+  "pitch": 1.1
+ },
+ {
+  "at": 20.8,
+  "sfx": "pop",
+  "db": -20,
+  "pitch": 1.25
+ },
+ {
+  "at": 21.46,
+  "sfx": "whip",
+  "db": -17
+ },
+ {
+  "at": 22.62,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1
+ },
+ {
+  "at": 22.62,
+  "sfx": "tick",
+  "db": -15,
+  "pitch": 0.8
+ },
+ {
+  "at": 23.14,
+  "sfx": "soft_hit",
+  "db": -16,
+  "pitch": 0.9
+ },
+ {
+  "at": 23.64,
+  "sfx": "whoosh",
+  "db": -19,
+  "pitch": 1.1
+ },
+ {
+  "at": 23.95,
+  "sfx": "whoosh",
+  "db": -22,
+  "pitch": 1.1
+ },
+ {
+  "at": 24.650000000000002,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1.06
+ },
+ {
+  "at": 24.95,
+  "sfx": "whoosh",
+  "db": -20,
+  "pitch": 1.35
+ },
+ {
+  "at": 25.72,
+  "sfx": "chime",
+  "db": -20,
+  "pitch": 1.1
+ },
+ {
+  "at": 26.4,
+  "sfx": "whoosh",
+  "db": -18,
+  "pitch": 0.85
+ },
+ {
+  "at": 26.8,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1.12
+ },
+ {
+  "at": 26.85,
+  "sfx": "whoosh",
+  "db": -23,
+  "pitch": 1.4
+ },
+ {
+  "at": 28.05,
+  "sfx": "pop",
+  "db": -21,
+  "pitch": 1.18
+ },
+ {
+  "at": 28.28,
+  "sfx": "pop",
+  "db": -19,
+  "pitch": 0.9
+ },
+ {
+  "at": 29.24,
+  "sfx": "soft_hit",
+  "db": -15,
+  "pitch": 1
+ },
+ {
+  "at": 29.42,
+  "sfx": "chime",
+  "db": -20,
+  "pitch": 1.25
+ }
+]

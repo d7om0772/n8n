@@ -69,7 +69,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "rtx-60-ces-2027-wait",
    "title": "تنتظر RTX 60 في CES؟ وش المؤكد ووش الإشاعة",
    "pillar": "أخبار هاردوير مشروحة",
@@ -97,16 +97,36 @@
     "caption_source": "المصدر: ASUS و NVIDIA، والإشاعة من VideoCardz"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 27.87,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "note": "take 2 + جملة (ولا متى الموعد الصحيح) من take 1 عشان النطق"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {},
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798417715/torbo/2026-12-28/clip2-rtx-60-ces-2027-wait.mp4",
+   "captions": {
+    "tiktok": "clip2/caption_tiktok.txt",
+    "instagram": "clip2/caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "d6d5f414-27bb-408a-89cb-009ee668bcc7",
+     "scheduledAt": "2026-12-28T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "0af06e03-7662-4fc2-911b-65c8c49cb0a0",
+     "scheduledAt": "2026-12-28T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -197,7 +217,17 @@
    "at": "2026-12-28T03:06:11+03:00",
    "agent": "qa-publisher",
    "msg": "clip1 passed (جولة 1، بدون عيون/وجوه/رؤوس). جدولة 17:00 على TikTok a434f263 و Instagram 63e9a0a8 (SCHEDULED)."
+  },
+  {
+   "at": "2026-12-28T03:26:23+03:00",
+   "agent": "producer",
+   "msg": "clip2 جاهز: 27.87 ث، Puck من gemini-3.8-flash-tts (محاولتين، تركيب جملة وحدة من الأولى)، تشكيل نَدْرِي عشان النطق، check pass بدون مخالفات"
+  },
+  {
+   "at": "2026-12-28T03:29:02+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2: qa passed (جولة 1)، إعادة تحقق ASUS وNVIDIA 03:27 الرياض بدون تغيير، جدولة TikTok وInstagram الساعة 20:00"
   }
  ],
- "updated_at": "2026-12-28T03:06:11+03:00"
+ "updated_at": "2026-12-28T03:29:02+03:00"
 }

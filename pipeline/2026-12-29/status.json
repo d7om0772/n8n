@@ -1,0 +1,169 @@
+{
+ "publish_date": "2026-12-29",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "checked",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "checked",
+   "slug": "16pin-gpu-cable-check",
+   "title": "كيبل كرتك داخل كله؟ فحص بثلاث خطوات",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 8.1,
+    "why": "PCGH وVideoCardz (28/12 وقبلها بيوم): قطعة إنذار جديدة لكيبل الكرت، وVideoCardz جمعت أكثر من 10 بلاغات عن وصلات ذايبة في أول أسبوعين من نوفمبر حتى على RTX 5070، ودليل NVIDIA الرسمي لـ RTX 5090 يقول لازم الراس يدخل للآخر وينصح بتوصيله قبل تركيب الكرت. والكروت أقوى موضوع عندنا.",
+    "test": "مجال جديد: الباور والكيابل",
+    "facts_to_verify": [
+     "نص دليل NVIDIA: fully inserted and seated flush، ونصيحة توصيل الكيبل قبل تركيب الكرت (مكتوبة عن محوّل نسخة Founders من 5090)",
+     "أكثر من 10 بلاغات في أول أسبوعين من نوفمبر 2026 (VideoCardz 2026-11-14)، وهي بلاغات مستخدمين مو نسبة رسمية",
+     "أي كروت RTX فيها كيبل 16 سن (5070 نعم، و5060 تاخذ 8 أسنان)",
+     "مصدر لنصيحة: لو لون الوصلة تغيّر لا تشغّل الجهاز وكلم الضمان",
+     "تاريخ خبر PCCooler RP200 في VideoCardz، وبدون ذكر رقم 6A"
+    ]
+   },
+   "script": {
+    "hook": "كيبل كرتك داخل كله؟ شيّك عليه.",
+    "words": 71,
+    "est_seconds": 31.4
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: NVIDIA و VideoCardz و Tom's Hardware"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "checked",
+   "slug": "rtx-5090-price-two-gaming-pcs",
+   "title": "بسعر RTX 5090 تجيب جهازين كاملين",
+   "pillar": "أخبار هاردوير مشروحة",
+   "idea": {
+    "score": 8.9,
+    "why": "PCGH اليوم (2026-12-28): نسخ من RTX 5090 وصلت حوالي 11,200 يورو في كوريا وبين 7,500 و8,500 في ألمانيا. وأرخص واحد 7,139 يورو (ComputerBase 12-11) يعادل جهازين كاملين بـ 9800X3D و RX 9070 XT (‏2,810 للواحد، PCGH 12-27) ويبقى حوالي 1,500. كرت معروف والحكم في أول جملة (strategy قسم 8).",
+    "test": "شكل \"وش يجيب لك نفس المبلغ\": رقم مجرد يتحول لأشياء ملموسة",
+    "facts_to_verify": [
+     "أرخص RTX 5090 في ألمانيا 7,139 يورو (ComputerBase 2026-12-11) وما زال فوق 7,000",
+     "جهاز PCGH-Enthusiast-PC RX9070XT-Edition بـ 2,810 يورو (PCGH 2026-12-27)، وهل يشمل ويندوز والشاشة",
+     "الحسبة: 7,139 ناقص 5,620 = حوالي 1,500 يورو",
+     "RTX 5090 أسرع من RX 9070 XT بحوالي 68% على 4K بدون راي تريسنق (110.8 ضد 65.8، Tom's Hardware)",
+     "السعر الرسمي لسا 1,999 دولار، ولا نقول السعر يرتفع الحين (wccftech: نزل لين 14.9% في أمريكا)",
+     "32GB وطلب الذكاء الاصطناعي سبب للسعر (ComputerBase)"
+    ]
+   },
+   "script": {
+    "hook": "بسعر RTX خمسين تسعين تجيب جهازين كاملين.",
+    "words": 75,
+    "est_seconds": 33.1
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: PCGH و Krotus و ComputerBase و Tom's Hardware"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "checked",
+   "slug": "rx-9070-gre-12gb-vs-rtx-5060-ti-16gb",
+   "title": "16 قيقا أقوى من 12؟ RX 9070 GRE ضد RTX 5060 Ti 16GB",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 8.0,
+    "why": "خرافة جديدة وواضحة (الذاكرة الأكبر أقوى)، والرقم يقلبها: على 1440p كرت الـ 12GB أسرع بـ 18% (متوسط 11 لعبة، Tom's Hardware) واختبار ComputerBase 2026-12-04 يأكده، وهو الأرخص في أمريكا وألمانيا. و NVIDIA ضد AMD نوع الزوج اللي جاب 8,057.",
+    "recipe": {
+     "pair": "RX 9070 GRE 12GB ضد RTX 5060 Ti 16GB",
+     "companies": "AMD ضد NVIDIA (العدّاد الجديد من 12-29: 1 من 3)",
+     "myth": "16 قيقا أقوى من 12 / خذ اللي ذاكرته أكبر",
+     "test_source": "https://www.computerbase.de/artikel/gaming/cronos-lazarus-benchmark-test.100627/seite-2",
+     "test_date": "2026-12-04",
+     "test_source_2": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+     "test_date_2": "2026-11-18",
+     "twist": "على 1440p الكرت اللي ذاكرته أقل أسرع بـ 18% (86.6 ضد 73.4 فريم، متوسط 11 لعبة)، ومع الراي تريسنق في Cronos أسرع بـ 23% (47.3 ضد 38.6)",
+     "fair_point": "الـ 5060 Ti 16GB: على 4K بالراي تريسنق الذاكرة تفرق ويصير أسرع (20.6 ضد 15.5)، ومعه DLSS و Multi Frame Generation بدعم أوسع",
+     "verdict": "تلعب 2K وتبي فريمات؟ خذ الـ GRE. تبي DLSS وذاكرة أكبر؟ خذ الـ 5060 Ti أبو 16."
+    },
+    "facts_to_verify": [
+     "أرقام Tom's Hardware ‏86.6 ضد 73.4 على 1440p، بدون وصفها كاختبار جديد",
+     "Cronos (ComputerBase 2026-12-04): 73.6 ضد 66.2، ومع الراي تريسنق 47.3 ضد 38.6",
+     "4K بالراي تريسنق 20.6 ضد 15.5 (Tom's Hardware) كدليل على فايدة الذاكرة",
+     "المواصفات الرسمية: 12GB و16GB من صفحات AMD و NVIDIA",
+     "الـ GRE أرخص في أمريكا (729 ضد 829) وألمانيا (725 ضد 772)، بدون ذكر أرقام في الكلام",
+     "لا تعميم إنه أسرع بالراي تريسنق: متوسط Tom's Hardware متقارب (37.3 ضد 38.9)"
+    ]
+   },
+   "script": {
+    "hook": "ستة عشر قيقا أقوى؟ مو دقيق.",
+    "words": 75,
+    "est_seconds": 33.1
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 4,
+    "caption_source": "المصدر: Tom's Hardware و ComputerBase"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-28T20:00:26+03:00",
+   "agent": "idea-researcher",
+   "msg": "اختيار 3 أفكار: clip1 كيبل كرتك داخل كله؟ (8.1، اختبار: مجال الباور والكيابل)، clip2 بسعر RTX 5090 تجيب جهازين كاملين (8.9، اختبار: شكل وش يجيب لك نفس المبلغ)، clip3 وصفة RX 9070 GRE 12GB ضد RTX 5060 Ti 16GB (8.0). عدّاد الشركات بدأ من جديد من 12-29 (NVIDIA ضد AMD = 1 من 3). البنك 41 + 5 لاحتياط الوصفة. تعطل TechPowerUp (403) وZOTAC (468)، وما طلعت أرقام يوتيوب"
+  },
+  {
+   "at": "2026-12-28T20:02:27+03:00",
+   "agent": "script-writer",
+   "msg": "سكربتات clip1-3 جاهزة: clip1 65 كلمة 28.8 ث، clip2 74 كلمة 32.7 ث، clip3 73 كلمة 32.2 ث"
+  },
+  {
+   "at": "2026-12-28T20:02:38+03:00",
+   "agent": "script-writer",
+   "msg": "تعديل طول clip2 و clip3 بعد المراجعة (الأعداد النهائية في script.md)"
+  },
+  {
+   "at": "2026-12-28T20:08:12+03:00",
+   "agent": "fact-checker",
+   "msg": "clip1 معتمد (2 تعديل)، clip2 معتمد (3 تعديلات، السعرين تحدّثوا: +7,500 و2,875 يورو والباقي +1,700)، clip3 معتمد (4 تعديلات، الوصفة تتحقق)"
+  }
+ ],
+ "updated_at": "2026-12-28T20:08:30+03:00"
+}

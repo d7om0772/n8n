@@ -52,12 +52,14 @@
     "tiktok": {
      "id": "1438f14b-5aa3-4994-aa3a-67cbc43b1ec5",
      "scheduledAt": "2026-12-27T17:00:00+03:00",
-     "status": "scheduled"
+     "status": "published",
+     "url": "https://www.tiktok.com/@.torbo/video/7723983283981143316"
     },
     "instagram": {
      "id": "132d52a0-5cce-4276-9cc9-fab4f9bef563",
      "scheduledAt": "2026-12-27T17:00:00+03:00",
-     "status": "scheduled"
+     "status": "published",
+     "url": "https://www.instagram.com/reel/DhdF_Ngtpg-/"
     }
    },
    "experiment": "explore"
@@ -111,12 +113,14 @@
     "tiktok": {
      "id": "20427523-93ef-4517-819d-ff8c93d7b234",
      "scheduledAt": "2026-12-27T20:00:00+03:00",
-     "status": "scheduled"
+     "status": "failed",
+     "reason": "This post wasn't published because this workspace's Schedulin subscription is no longer active. Renew the plan, then retry the post."
     },
     "instagram": {
      "id": "6ccc3d7e-b8be-4702-8533-156be071d820",
      "scheduledAt": "2026-12-27T20:00:00+03:00",
-     "status": "scheduled"
+     "status": "failed",
+     "reason": "This post wasn't published because this workspace's Schedulin subscription is no longer active. Renew the plan, then retry the post."
     }
    },
    "experiment": "explore"
@@ -181,12 +185,14 @@
     "tiktok": {
      "id": "79f1d2ea-f996-4bba-a1d7-7c2b033129fd",
      "scheduledAt": "2026-12-27T23:00:00+03:00",
-     "status": "scheduled"
+     "status": "published",
+     "url": "https://www.tiktok.com/@.torbo/video/7724076006746705159"
     },
     "instagram": {
      "id": "ff2b80ac-f0e5-47c6-a8f0-0a9e2cee4bca",
      "scheduledAt": "2026-12-27T23:00:00+03:00",
-     "status": "scheduled"
+     "status": "published",
+     "url": "https://www.instagram.com/reel/DhdvFEsyiFD/"
     }
    },
    "experiment": "amd-recipe"
@@ -242,7 +248,12 @@
    "at": "2026-12-27T03:55:12+03:00",
    "agent": "qa-publisher",
    "msg": "clip3 passed r1، مجدول 23:00 على TikTok (79f1d2ea) و Instagram (ff2b80ac)"
+  },
+  {
+   "at": "2026-12-28T02:50:06+03:00",
+   "agent": "qa-publisher",
+   "msg": "تعبئة الروابط: clip1 و clip3 منشورين على المنصتين، clip2 فشل على المنصتين (اشتراك Schedulin غير فعّال)، بدون إعادة نشر"
   }
  ],
- "updated_at": "2026-12-27T03:55:34+03:00"
+ "updated_at": "2026-12-28T02:50:06+03:00"
 }

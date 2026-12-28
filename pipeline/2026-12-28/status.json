@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "secure-boot-2023-certificate",
    "title": "عندك UEFI؟ ويندوز الجاي يبي شي ثاني: شهادة 2023",
    "pillar": "مشكلة وحل",
@@ -34,16 +34,36 @@
     "caption_source": "المصدر: Microsoft Support"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 34.87,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2,
+    "note": "take 1 + آخر سطر من take 2؛ العلة صارت المشكلة عشان النطق"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {},
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798416339/torbo/2026-12-28/clip1-secure-boot-2023-certificate.mp4",
+   "captions": {
+    "tiktok": "clip1/caption_tiktok.txt",
+    "instagram": "clip1/caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "a434f263-d819-4ef8-a193-8d79de091da6",
+     "scheduledAt": "2026-12-28T17:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "63e9a0a8-fa18-4d37-9d6a-552b470b03e3",
+     "scheduledAt": "2026-12-28T17:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -167,7 +187,17 @@
    "at": "2026-12-27T20:07:03+03:00",
    "agent": "fact-checker",
    "msg": "اعتماد الثلاثة: clip1 (تعديلين)، clip2 (تعديل، ويوقف لو انعلن RTX 60 قبل النشر)، clip3 (5 تعديلات: 4K صار 14% من ComputerBase بدل 15% مع الراي تريسنق)"
+  },
+  {
+   "at": "2026-12-28T03:03:51+03:00",
+   "agent": "producer",
+   "msg": "clip1 جاهز: 34.87 ث، Puck من gemini-3.8-flash-tts (محاولتين، تركيب السطر الأخير من الثانية)، كلمة العلة صارت المشكلة عشان النطق، check pass بدون مخالفات"
+  },
+  {
+   "at": "2026-12-28T03:06:11+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 passed (جولة 1، بدون عيون/وجوه/رؤوس). جدولة 17:00 على TikTok a434f263 و Instagram 63e9a0a8 (SCHEDULED)."
   }
  ],
- "updated_at": "2026-12-27T20:07:30+03:00"
+ "updated_at": "2026-12-28T03:06:11+03:00"
 }

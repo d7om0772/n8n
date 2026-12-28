@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-28",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -132,7 +132,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "rtx-5080-vs-rtx-5070-ti",
    "title": "RTX 5080 فئة ثانية؟ ضد RTX 5070 Ti",
    "pillar": "قرار شراء (وصفة AMD)",
@@ -174,16 +174,37 @@
     "caption_source": "المصدر: ComputerBase (نوفمبر وديسمبر 2026)، والأسعار من Tom's Hardware في أمريكا"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 27.57,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 1,
+    "surprise_number_s": [
+     12.62,
+     14.02
+    ],
+    "note": "8 لين 12% تنقال 12.62-14.02 على موجة voice.wav. بدون قص سكتات ولا تبطيء. 43% تنقال 9.14 و14% تنقال 20.88"
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798418789/torbo/2026-12-28/clip3-rtx5080-vs-5070ti.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "68b385e2-ab8b-425a-8010-4c87b5382b9d",
+     "scheduledAt": "2026-12-28T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "1a8fd80e-0a8f-4f31-8645-34606685c3e6",
+     "scheduledAt": "2026-12-28T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "amd-recipe"
   }
  ],
@@ -227,7 +248,17 @@
    "at": "2026-12-28T03:29:02+03:00",
    "agent": "qa-publisher",
    "msg": "clip2: qa passed (جولة 1)، إعادة تحقق ASUS وNVIDIA 03:27 الرياض بدون تغيير، جدولة TikTok وInstagram الساعة 20:00"
+  },
+  {
+   "at": "2026-12-28T03:44:15+03:00",
+   "agent": "producer",
+   "msg": "clip3: صوت Puck (3.8-flash-tts، محاولة وحدة، بدون تعديل نطق)، 27.57 ث، فحص الصفحة pass وصفر مخالفات، 8 لين 12% عند 12.62-14.02 ث"
+  },
+  {
+   "at": "2026-12-28T03:47:06+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3: QA passed (round 1)، مجدول TikTok 68b385e2 و Instagram 1a8fd80e الساعة 23:00"
   }
  ],
- "updated_at": "2026-12-28T03:29:02+03:00"
+ "updated_at": "2026-12-28T03:47:44+03:00"
 }

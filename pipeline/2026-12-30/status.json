@@ -1,0 +1,168 @@
+{
+ "publish_date": "2026-12-30",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "checked",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "17:00",
+   "stage": "checked",
+   "slug": "16pin-gpu-cable-check",
+   "title": "كيبل كرتك داخل كله؟ فحص بثلاث خطوات",
+   "pillar": "مشكلة وحل",
+   "idea": {
+    "score": 8.1,
+    "carried_from": "pipeline/2026-12-29/clip1 (معتمد وما انتج، وردية الليل تأخرت)",
+    "why": "دليل NVIDIA الرسمي لـ RTX 5090 يقول لازم الراس يدخل للآخر، وVideoCardz جمعت أكثر من 10 بلاغات مستخدمين في أول أسبوعين من نوفمبر، وبلاغ جديد في GameGPU ‏2026-12-18. وما فيه مشكلة ويندوز رسمية جديدة اليوم، والكروت أقوى موضوع عندنا.",
+    "test": "مجال جديد: الباور والكيابل",
+    "facts_to_verify": [
+     "نص دليل NVIDIA: fully inserted and seated flush، ونصيحة توصيل الكيبل قبل تركيب الكرت (مكتوبة عن محوّل الـ 5090)",
+     "أكثر من 10 بلاغات في أول أسبوعين من نوفمبر 2026 (VideoCardz 2026-11-14)، ومعها \"بلاغات مستخدمين\" على الشاشة",
+     "لا يقول إن الفحص يمنع المشكلة (بلاغ GameGPU كان بكيبل فيه علامة تبيّن إنه داخل)",
+     "لا وعد إن الضمان يغطي، ولا نصيحة بفك الكيبل كثير"
+    ]
+   },
+   "script": {
+    "hook": "كيبل كرتك داخل كله؟ شيّك عليه.",
+    "words": 71,
+    "est_seconds": 31.4
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 1,
+    "caption_source": "المصدر: NVIDIA و VideoCardz و Tom's Hardware"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip2",
+   "slot": "20:00",
+   "stage": "checked",
+   "slug": "rtx-5090-price-two-gaming-pcs",
+   "title": "بسعر RTX 5090 تجيب جهازين كاملين",
+   "pillar": "أخبار هاردوير مشروحة",
+   "idea": {
+    "score": 8.6,
+    "carried_from": "pipeline/2026-12-29/clip2 (معتمد وما انتج، وردية الليل تأخرت)",
+    "why": "PCGH 2026-12-28 (انفتح مرة ثانية 12-29): كثير من نسخ RTX 5090 في ألمانيا بين 7,500 و8,500 يورو، وجهاز كامل بـ RX 9070 XT بـ 2,875. يعني جهازين ويبقى 1,750 على الأقل. كرت معروف والحكم في أول جملة (strategy قسم 8).",
+    "test": "شكل \"وش يجيب لك نفس المبلغ\": رقم مجرد يتحول لأشياء ملموسة",
+    "facts_to_verify": [
+     "راجع سعر RTX 5090 في ألمانيا (فوق 7,500 يورو، PCGH) من جديد",
+     "راجع سعر الجهاز (2,875 يورو يوم 12-29) وإنه بدون شاشة ولا مفتاح ويندوز",
+     "الحسبة: 7,500 ناقص 5,750 = 1,750 يورو",
+     "+68% على 4K بدون راي تريسنق (110.8 ضد 65.8، Tom's Hardware)",
+     "لا نقول السعر يرتفع الحين ولا رقم قياسي"
+    ]
+   },
+   "script": {
+    "hook": "بسعر RTX خمسين تسعين تجيب جهازين كاملين.",
+    "words": 75,
+    "est_seconds": 33.1
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 2,
+    "caption_source": "المصدر: PCGH و Krotus و ComputerBase و Tom's Hardware"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "explore"
+  },
+  {
+   "id": "clip3",
+   "slot": "23:00",
+   "stage": "checked",
+   "slug": "ssd-gen5-vs-gen4-gaming",
+   "title": "SSD Gen5 يسرّع ألعابك؟ Gen5 ضد Gen4",
+   "pillar": "قرار شراء",
+   "idea": {
+    "score": 7.5,
+    "why": "اختبار ComputerBase من 2026-12-28 يقلب المتوقع: في نسخ 5 ألعاب (195GB) الـ Gen4 أسرع بـ 32%، وفي مقياس الألعاب Gen5 سبق بـ 4.5% بس. وزوج مو كروت شاشة، لأن clip1 و clip2 كروت.",
+    "recipe": {
+     "pair": "Lexar Thor Ultra 1TB (Gen5) ضد WD_Black SN7100 1TB (Gen4)",
+     "companies": "تخزين (Lexar ضد WD)، وعدّاد NVIDIA ضد AMD يبقى 1 من 3",
+     "myth": "خذ Gen5، ألعابك بتصير أسرع",
+     "test_source": "https://www.computerbase.de/artikel/storage/lexar-thor-ultra-ssd-test.100713/",
+     "test_date": "2026-12-28",
+     "twist": "نسخ 5 ألعاب (195GB): الـ Gen4 أسرع بـ 32% (2,572.6 ضد 1,948.6 MB/s)",
+     "fair_point": "Gen5 سبق بمقياس الألعاب بـ 4.5% (3,379 ضد 3,233)، وبالقراءة المتتابعة بـ 60% (11,761 ضد 7,339)، وأقراص Gen5 العليا مثل SN8100 أسرع بوضوح",
+     "verdict": "تلعب وبس؟ Gen4 قوي يكفيك. تنقل ملفات كبيرة كل يوم؟ خذ Gen5، بس من الفئة العليا."
+    },
+    "fallback": "RTX 5070 ضد RX 9070 XT (7.6، رقم 2 في احتياط وصفة AMD)",
+    "facts_to_verify": [
+     "أرقام ComputerBase للقرصين بالحرف: النسخ، و 3DMark Storage، و CrystalDiskMark SEQ1M Q8T1",
+     "النسخ على قرص مفرمت، ونتيجة 80% امتلاء غير موجودة للقرصين",
+     "نتائج SN7100 من نفس جهاز الاختبار",
+     "النسخ مو وقت تحميل لعبة، و 3DMark Storage مقياس",
+     "ما ينقال على كل Gen5: الـ Thor Ultra قريب من أبطأ أقراص Gen5",
+     "لا نقول Gen4 أرخص إلا إذا ثبت السعر"
+    ]
+   },
+   "script": {
+    "hook": "SSD Gen فايف يسرّع ألعابك؟ مو شرط.",
+    "words": 68,
+    "est_seconds": 30.0
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: ComputerBase"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {},
+   "experiment": "amd-recipe"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-29T19:57:56+03:00",
+   "agent": "idea-researcher",
+   "msg": "3 أفكار: clip1 كيبل الكرت (8.1، مرحّل من 12-29)، clip2 سعر RTX 5090 (8.6، مرحّل من 12-29)، clip3 SSD Gen5 ضد Gen4 (7.5، ComputerBase 12-28، زوج جديد مو كروت؛ البديل RTX 5070 ضد 9070 XT). البنك 45 + 5 وصفة. صفحة VideoCardz الرئيسية انحجبت، وما طلعت أرقام يوتيوب ولا مواضيع Reddit."
+  },
+  {
+   "at": "2026-12-29T19:59:15+03:00",
+   "agent": "script-writer",
+   "msg": "سكربتات الدفعة جاهزة: clip1 و clip2 مرحّلين من 12-29 بدون تغيير الكلام (71 و75 كلمة)، و clip3 وصفة SSD Gen5 ضد Gen4 جديد (68 كلمة، حوالي 30 ث)"
+  },
+  {
+   "at": "2026-12-29T19:59:20+03:00",
+   "agent": "script-writer",
+   "msg": "تصحيح العد: clip3 = 66 كلمة وحوالي 29.2 ث"
+  },
+  {
+   "at": "2026-12-29T20:03:04+03:00",
+   "agent": "fact-checker",
+   "msg": "اعتماد 3 من 3. clip1: تعديل شاشة (فحص أول، مو ضمان). clip2: انشالت \"أرخص واحد\" بسبب عرض ماركت بليس 6,299، والسعرين والحسبة ثابتين. clip3: 32% و4.5% مؤكدين، و\"المتحكم يفرق\" صارت \"والباقي على القرص نفسه\" (68 كلمة)."
+  }
+ ],
+ "updated_at": "2026-12-29T20:03:30+03:00"
+}

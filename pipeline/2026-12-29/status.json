@@ -1,12 +1,12 @@
 {
  "publish_date": "2026-12-29",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "not_published",
    "slug": "16pin-gpu-cable-check",
    "title": "كيبل كرتك داخل كله؟ فحص بثلاث خطوات",
    "pillar": "مشكلة وحل",
@@ -43,12 +43,15 @@
    "media_url": null,
    "captions": {},
    "posts": {},
-   "experiment": "explore"
+   "experiment": "explore",
+   "publish": {
+    "reason": "وردية الليل تأخرت: إشعارها انحط في الطابور 02:49 ووصل الجلسة 19:48 الرياض، ففات موعد المقطع. السكربت معتمد وما انتج."
+   }
   },
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "not_published",
    "slug": "rtx-5090-price-two-gaming-pcs",
    "title": "بسعر RTX 5090 تجيب جهازين كاملين",
    "pillar": "أخبار هاردوير مشروحة",
@@ -86,12 +89,15 @@
    "media_url": null,
    "captions": {},
    "posts": {},
-   "experiment": "explore"
+   "experiment": "explore",
+   "publish": {
+    "reason": "وردية الليل تأخرت: إشعارها انحط في الطابور 02:49 ووصل الجلسة 19:48 الرياض، ففات موعد المقطع. السكربت معتمد وما انتج."
+   }
   },
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "rx-9070-gre-12gb-vs-rtx-5060-ti-16gb",
    "title": "16 قيقا أقوى من 12؟ RX 9070 GRE ضد RTX 5060 Ti 16GB",
    "pillar": "قرار شراء",
@@ -130,16 +136,40 @@
     "caption_source": "المصدر: Tom's Hardware و ComputerBase"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 30.0,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3,
+    "surprise_number_s": [
+     7.9,
+     8.82
+    ],
+    "note": "voice.wav مركّب داخل السكوت من 3 محاولات بنفس الموديل والصوت (GRE و9070 من الثالثة، والسطرين 5 و6 من الثانية، والباقي من الأولى). ما تغيّر أي كلام. توقيت الأسطر مقاس على الموجة. +18% تنقال 7.90-8.82."
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {},
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798564558/torbo/2026-12-29/clip3-rx-9070-gre-12gb-vs-rtx-5060-ti-16gb.mp4",
+   "captions": {
+    "tiktok": "clip3/caption_tiktok.txt",
+    "instagram": "clip3/caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "5088cf1a-feda-4a51-864e-4a50ed43a380",
+     "scheduledAt": "2026-12-29T23:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "2b489ba1-a8d6-4677-b115-162c3f2e151f",
+     "scheduledAt": "2026-12-29T23:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "amd-recipe"
   }
  ],
@@ -163,7 +193,17 @@
    "at": "2026-12-28T20:08:12+03:00",
    "agent": "fact-checker",
    "msg": "clip1 معتمد (2 تعديل)، clip2 معتمد (3 تعديلات، السعرين تحدّثوا: +7,500 و2,875 يورو والباقي +1,700)، clip3 معتمد (4 تعديلات، الوصفة تتحقق)"
+  },
+  {
+   "at": "2026-12-29T20:13:53+03:00",
+   "agent": "producer",
+   "msg": "clip3: final.mp4 جاهز (30.0 ث، Puck من gemini-3.8-flash-tts، 3 محاولات). GRE في الحكم كانت تنسمع الجاري فركّبنا النطق الواضح من نفس الصوت. +18% عند 7.90-8.82. check pass"
+  },
+  {
+   "at": "2026-12-29T20:16:19+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip3 فحص passed (الجولة 1) وانجدل TikTok و Instagram على 23:00 الرياض"
   }
  ],
- "updated_at": "2026-12-28T20:08:30+03:00"
+ "updated_at": "2026-12-29T20:16:41+03:00"
 }

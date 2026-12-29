@@ -5,8 +5,8 @@
   * no publish_post, no delete_post, no update_post (nothing published can be changed or removed by the team)
   * create_post only with action "schedule" or "draft" (never "now"/"queue")
   * "schedule" only if: no PAUSE file in the project root, auto_publish is on, the account is not on hold
-    (settings.publishing.account_holds, e.g. a TikTok posting restriction), the time is one of the publish slots
-    (17:00/20:00/23:00 Riyadh) in the future, that account has fewer than the hard cap (3) for that Riyadh date, the slot
+    (settings.publishing.account_holds, e.g. a TikTok posting restriction), the time is one of settings.publish_times
+    (Riyadh) in the future, that account has fewer than settings.max_videos_per_day_hard_cap for that Riyadh date, the slot
     is not taken yet, the AI-generated label is on, and every media URL belongs to a clip that the fact-checker
     approved AND QA passed (pipeline/<date>/status.json, same publish date)
   * from settings.video.no_faces_or_heads.enforced_from on: QA must also have certified qa.no_faces_or_heads = true

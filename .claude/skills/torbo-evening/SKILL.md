@@ -18,17 +18,17 @@ argument-hint: "[trial]"
    - إذا فشل الدمج، سجّل في `logs/` وكمّل على النسخة الحالية.
 3. حدد التاريخ:
    - **عادي:** `DATE=$(python3 scripts/status.py date tomorrow)`.
-   - **تجربة** (المعطيات فيها trial أو تجربة): `DATE=trial-$(python3 scripts/status.py date tomorrow)`. وبعد `init` خلّ مقطع واحد بس: احذف clip2 و clip3 من `clips` في status.json بسكربت Python صغير.
+   - **تجربة** (المعطيات فيها trial أو تجربة): `DATE=trial-$(python3 scripts/status.py date tomorrow)`. المقطع واحد أصلاً.
 4. شغّل `python3 scripts/status.py init $DATE`.
    - إذا طلع "exists"، اقرأ `status.py show $DATE` وكمّل من المرحلة اللي وقفت عندها. لا تعيد مرحلة خلصت لمقطع.
-5. **أسبوع وصفة AMD (مو وضع trial):** `status.py show $DATE` يطلع الوسم جنب كل مقطع (`[amd-recipe]` أو `[explore]`)، وهو يجي من `config/settings.json` → `experiment` (strategy.md قسم 9). مرّر الوسوم للوكلاء في الطلب. إذا ما فيه وسوم، الدفعة عادية.
+5. **مقطع واحد يومياً (قرار صاحب الحساب 2026-12-30):** `status.json` فيه clip1 بس، الساعة 20:00. لا تضيف مقاطع. ما فيه وسم تلقائي: موظف الفكرة يحط `amd-recipe` بنفسه إذا اختار فكرة وصفة، وساعتها مرّر الوسم لموظف السكربت والتحقق.
 
 ## 1) الوكلاء
 استدعِهم بالتسلسل. كل واحد ينتظر اللي قبله:
 
 | المرحلة | subagent_type | الطلب |
 |---|---|---|
-| الفكرة | `idea-researcher` | "DATE=$DATE. اختر الأفكار لمقاطع الدفعة (clip1..clipN حسب status.json) وحدّث البنك. الوسوم: <clipN=وسم، أو: بدون>. اتبع تعليماتك." |
+| الفكرة | `idea-researcher` | "DATE=$DATE. اختر أقوى فكرة لمقطع بكرة (مقطع واحد: clip1، 20:00) وحدّث البنك. الوسوم: <clipN=وسم، أو: بدون>. اتبع تعليماتك." |
 | السكربت | `script-writer` | "DATE=$DATE. اكتب script.md و voice.txt لكل مقطع في الدفعة. الوسوم: <…>." |
 | التحقق | `fact-checker` | "DATE=$DATE. تحقق من كل سكربتات الدفعة واعتمد أو ارفض. الوسوم: <…>." |
 

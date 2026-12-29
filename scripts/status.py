@@ -2,7 +2,7 @@
 """Batch state for one publish date: pipeline/<YYYY-MM-DD>/status.json. Every agent reads it first and updates it.
 
   python3 scripts/status.py date tomorrow|today          Riyadh date (YYYY-MM-DD) – evening batch = tomorrow, night batch = today
-  python3 scripts/status.py init <date>                  create the batch folder + status.json with 3 slots (17:00, 20:00, 23:00)
+  python3 scripts/status.py init <date>                  create the batch folder + status.json (settings: videos_per_day, publish_times)
   python3 scripts/status.py show <date>                  compact summary of every clip
   python3 scripts/status.py get  <date> <clip> [path]    print a clip (or one dotted field)
   python3 scripts/status.py set  <date> <clip> <path> <json-value>   e.g. set 2026-12-14 clip1 factcheck.status '"approved"'
@@ -11,7 +11,7 @@
 
 Experiment (config/settings.json -> experiment): init tags every clip with "experiment": the experiment slot gets the
 experiment name (e.g. "amd-recipe"), the other slots get "explore". No tag before start, for trial batches, or for batches
-dated after decided_on when decision == "revert". Until a decision is written the split keeps going.
+dated after split_end (one clip a day from 2026-12-31: the idea-researcher sets the tag itself when it picks a recipe idea).
 
 Clip stages: idea -> scripted -> checked (factcheck approved|rejected) -> produced -> qa (passed|needs_fix|failed) -> scheduled|draft|not_published
 """
@@ -42,6 +42,8 @@ def experiment_role(date, slot):
     """Experiment tag for a new clip in batch `date` at `slot`, or None (see docstring)."""
     e = S.get("experiment") or {}
     if not e.get("name") or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date) or date < e.get("start", "9999"):
+        return None
+    if e.get("split_end") and date > e["split_end"]:
         return None
     if e.get("decision") == "revert" and date > (e.get("decided_on") or e.get("end", "")):
         return None

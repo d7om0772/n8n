@@ -1,6 +1,6 @@
 ---
 name: script-writer
-description: موظف السكربت لحساب تيربو. يحوّل الأفكار الثلاث في pipeline/DATE/ideas.md إلى سكربتات بلهجة سعودية بيضاء (هوك أقل من 3 ثواني + محتوى ينتهي بالخلاصة، بدون CTA، 25–35 ث) ونص منطوق voice.txt. يُستدعى بعد موظف الفكرة.
+description: موظف السكربت لحساب تيربو. يحوّل الفكرة المختارة في pipeline/DATE/ideas.md إلى سكربت بلهجة سعودية بيضاء (هوك أقل من 3 ثواني + محتوى ينتهي بالخلاصة، بدون CTA، 25–35 ث) ونص منطوق voice.txt. يُستدعى بعد موظف الفكرة.
 model: sonnet
 effort: medium
 tools: Read, Write, Edit, Bash, Glob, Grep
@@ -14,7 +14,9 @@ disallowedTools: Agent, mcp__schedulin__create_post, mcp__3965ffd3-c19a-49df-839
 - `docs/pronunciation.md`.
 - `pipeline/DATE/ideas.md`.
 
-## لكل مقطع (clip1 و clip2 و clip3 أو المقاطع اللي يحددها لك المنسق)
+## لكل مقطع في status.json (من 2026-12-30 مقطع واحد يومياً: clip1)
+إذا الفكرة مرحّلة، انسخ سكربتها المعتمد من الدفعة المذكورة في ideas.md لمجلد هالدفعة، ولا تعدّل المجلد القديم.
+
 اكتب `pipeline/DATE/clipN/script.md` بهالترتيب:
 1. **الهوكات الثلاثة:**
    - اكتب 3 هوكات بديلة، كل واحد جملة وحدة ≤ 7 كلمات (أقل من 3 ثواني).

@@ -6,7 +6,7 @@
   {
    "id": "clip1",
    "slot": "17:00",
-   "stage": "checked",
+   "stage": "not_published",
    "slug": "16pin-gpu-cable-check",
    "title": "كيبل كرتك داخل كله؟ فحص بثلاث خطوات",
    "pillar": "مشكلة وحل",
@@ -43,12 +43,15 @@
    "media_url": null,
    "captions": {},
    "posts": {},
-   "experiment": "explore"
+   "experiment": "explore",
+   "publish": {
+    "reason": "قرار صاحب الحساب: مقطع واحد يومياً"
+   }
   },
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "produced",
    "slug": "rtx-5090-price-two-gaming-pcs",
    "title": "بسعر RTX 5090 تجيب جهازين كاملين",
    "pillar": "أخبار هاردوير مشروحة",
@@ -76,7 +79,11 @@
     "caption_source": "المصدر: PCGH و Krotus و ComputerBase و Tom's Hardware"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 32.87,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3
    },
    "qa": {
     "status": "pending",
@@ -91,7 +98,7 @@
   {
    "id": "clip3",
    "slot": "23:00",
-   "stage": "checked",
+   "stage": "not_published",
    "slug": "ssd-gen5-vs-gen4-gaming",
    "title": "SSD Gen5 يسرّع ألعابك؟ Gen5 ضد Gen4",
    "pillar": "قرار شراء",
@@ -139,7 +146,10 @@
    "media_url": null,
    "captions": {},
    "posts": {},
-   "experiment": "amd-recipe"
+   "experiment": "amd-recipe",
+   "publish": {
+    "reason": "قرار صاحب الحساب: مقطع واحد يومياً"
+   }
   }
  ],
  "log": [
@@ -162,7 +172,17 @@
    "at": "2026-12-29T20:03:04+03:00",
    "agent": "fact-checker",
    "msg": "اعتماد 3 من 3. clip1: تعديل شاشة (فحص أول، مو ضمان). clip2: انشالت \"أرخص واحد\" بسبب عرض ماركت بليس 6,299، والسعرين والحسبة ثابتين. clip3: 32% و4.5% مؤكدين، و\"المتحكم يفرق\" صارت \"والباقي على القرص نفسه\" (68 كلمة)."
+  },
+  {
+   "at": "2026-12-30T02:55:10+03:00",
+   "agent": "coordinator",
+   "msg": "قرار صاحب الحساب (2026-12-30): مقطع واحد يومياً. ننتج clip2 بس. توقف إنتاج clip1 وما بدأ clip3، وسكربتاتهم المعتمدة مرشحة للأيام الجاية."
+  },
+  {
+   "at": "2026-12-30T03:14:29+03:00",
+   "agent": "producer",
+   "msg": "clip2 جاهز: 32.87 ث، صوت Puck (gemini-3.8-flash-tts، 3 محاولات، تركيب داخل السكوت: الأسطر 1-5 من الثانية و6 من الثالثة و7 من الأولى). فحص الصفحة pass (0 مخالفات). بدايات الأسطر مصححة على الموجة."
   }
  ],
- "updated_at": "2026-12-29T20:03:30+03:00"
+ "updated_at": "2026-12-30T03:14:29+03:00"
 }

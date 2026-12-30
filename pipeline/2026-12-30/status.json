@@ -1,7 +1,7 @@
 {
  "publish_date": "2026-12-30",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
@@ -51,7 +51,7 @@
   {
    "id": "clip2",
    "slot": "20:00",
-   "stage": "produced",
+   "stage": "scheduled",
    "slug": "rtx-5090-price-two-gaming-pcs",
    "title": "بسعر RTX 5090 تجيب جهازين كاملين",
    "pillar": "أخبار هاردوير مشروحة",
@@ -86,13 +86,25 @@
     "attempts": 3
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798589801/torbo/2026-12-30/clip2-rtx-5090-price-two-gaming-pcs.mp4",
    "captions": {},
-   "posts": {},
+   "posts": {
+    "tiktok": {
+     "id": "ee65293b-d4f2-4c8f-89a8-5f03e869b3c1",
+     "scheduledAt": "2026-12-30T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "120a6d95-64d0-4f76-a71f-2e671d586ee3",
+     "scheduledAt": "2026-12-30T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   },
    "experiment": "explore"
   },
   {
@@ -182,7 +194,12 @@
    "at": "2026-12-30T03:14:29+03:00",
    "agent": "producer",
    "msg": "clip2 جاهز: 32.87 ث، صوت Puck (gemini-3.8-flash-tts، 3 محاولات، تركيب داخل السكوت: الأسطر 1-5 من الثانية و6 من الثالثة و7 من الأولى). فحص الصفحة pass (0 مخالفات). بدايات الأسطر مصححة على الموجة."
+  },
+  {
+   "at": "2026-12-30T03:17:05+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip2: الفحص passed (الجولة 1)، وانجدول على TikTok و Instagram الساعة 20:00 (+03:00)."
   }
  ],
- "updated_at": "2026-12-30T03:14:29+03:00"
+ "updated_at": "2026-12-30T03:17:29+03:00"
 }

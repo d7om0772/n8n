@@ -52,7 +52,6 @@
 | 2026-12-10 | وش يصير داخل البي سي من تضغط زر التشغيل؟ | 390 | 6 | https://www.tiktok.com/@.torbo/video/7717682565129309448 |
 | 2026-12-11 | أغلى بي سي ممكن يكون اختيارك الأسوأ 👀 القوة في توازن القطع، مو في سعرها. | 1567 | 14 | https://www.tiktok.com/@.torbo/video/7718055342826851604 |
 | 2026-12-12 | جهازك صار بطيء؟ | 336 | 1 | https://www.tiktok.com/@.torbo/video/7718487497038236980 |
-| 2026-12-30 | 20:00 | rtx-5090-price-two-gaming-pcs | بسعر RTX 5090 تجيب جهازين: أسعار ألمانيا آخر ديسمبر 2026 | بسعر RTX 5090 تجيب جهازين كاملين. | ee65293b-d4f2-4c8f-89a8-5f03e869b3c1 | 120a6d95-64d0-4f76-a71f-2e671d586ee3 | - | مجدول |
 
 ## منشورات الفريق
 
@@ -94,3 +93,5 @@
 | 2026-12-28 | 20:00 | rtx-60-ces-2027-wait | RTX 60 في CES: المؤكد والإشاعة وما ندري (ASUS / NVIDIA / VideoCardz، explore) | تنتظر RTX 60 في CES؟ لا تنتظر. | d6d5f414-27bb-408a-89cb-009ee668bcc7 | 0af06e03-7662-4fc2-911b-65c8c49cb0a0 | TikTok: https://www.tiktok.com/@.torbo/video/7724400766630235413 ، Instagram: https://www.instagram.com/reel/Dhf_RwyCDl-/ | منشور |
 | 2026-12-28 | 23:00 | rtx-5080-vs-5070ti | RTX 5080 ضد RTX 5070 Ti (ComputerBase، amd-recipe) | RTX 5080 فئة ثانية؟ مو دقيق. | 68b385e2-ab8b-425a-8010-4c87b5382b9d | 1a8fd80e-0a8f-4f31-8645-34606685c3e6 | TikTok: https://www.tiktok.com/@.torbo/video/7724447107926543617 ، Instagram: https://www.instagram.com/reel/DhgT4Wjyul1/ | منشور |
 | 2026-12-29 | 23:00 | rx-9070-gre-12gb-vs-rtx-5060-ti-16gb | RX 9070 GRE 12GB ضد RTX 5060 Ti 16GB (Tom's Hardware / ComputerBase، amd-recipe) | 16GB أقوى؟ مو دقيق. | 5088cf1a-feda-4a51-864e-4a50ed43a380 | 2b489ba1-a8d6-4677-b115-162c3f2e151f | TikTok: https://www.tiktok.com/@.torbo/video/7724818185513438471 ، Instagram: https://www.instagram.com/reel/Dhi4qvGtDLL/ | منشور |
+| 2026-12-30 | 20:00 | rtx-5090-price-two-gaming-pcs | بسعر RTX 5090 تجيب جهازين: أسعار ألمانيا آخر ديسمبر 2026 | بسعر RTX 5090 تجيب جهازين كاملين. | ee65293b-d4f2-4c8f-89a8-5f03e869b3c1 | 120a6d95-64d0-4f76-a71f-2e671d586ee3 | TikTok: https://www.tiktok.com/@.torbo/video/7725142945216662804 ، Instagram: https://www.instagram.com/reel/DhlI9UiItDp/ | منشور |
+| 2026-12-31 | 20:00 | gpu-disabled-cores-factory-explained | أنوية مطفية من المصنع: RTX 5080 و5070 Ti على نفس الشريحة (NVIDIA / TechSpot) | كرتك ممكن فيه أنوية مطفية من المصنع. | dcf5b170-b342-42e8-8708-23e3bf563b49 | 931b619b-4b30-4959-adb7-73c5635eb7a5 | — | مجدول |

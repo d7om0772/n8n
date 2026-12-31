@@ -1,12 +1,12 @@
 {
  "publish_date": "2026-12-31",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "gpu-disabled-cores-factory-explained",
    "title": "كرتك ممكن فيه أنوية مطفية من المصنع… وهذا عادي",
    "pillar": "كيف يشتغل",
@@ -40,16 +40,32 @@
     "caption_source": "المصدر: NVIDIA (الأرقام) و TechSpot (السبب)"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 29.37,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 2
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798675872/torbo/2026-12-31/clip1-gpu-cores-disabled-from-factory.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "dcf5b170-b342-42e8-8708-23e3bf563b49",
+     "scheduledAt": "2026-12-31T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "931b619b-4b30-4959-adb7-73c5635eb7a5",
+     "scheduledAt": "2026-12-31T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   }
  ],
  "log": [
@@ -67,7 +83,17 @@
    "at": "2026-12-30T19:58:15+03:00",
    "agent": "fact-checker",
    "msg": "clip1 معتمد بـ 3 تعديلات: سدس الأنوية بدل سدس الشريحة، و(ما يعني إن كرتك ناقص) بدل (كرتك مو ناقص)، وسطر (كروت الديسكتوب) على الشاشة. 69 كلمة، حوالي 30.5 ث."
+  },
+  {
+   "at": "2026-12-31T03:09:17+03:00",
+   "agent": "producer",
+   "msg": "clip1: إنتاج كامل 29.37 ث (Puck، محاولتين، تركيب داخل السكوت لتنرمي وإن كرتك). check pass=true وqa_video pass. الجزء المطفي رمادي، والبرتقالي للمربع المعيوب بس (لقطة 4 و5)."
+  },
+  {
+   "at": "2026-12-31T03:11:47+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1: فحص الجولة 1 passed (بدون عيون ووجوه ورؤوس)، وجدولة 20:00 على TikTok .torbo (dcf5b170) و Instagram torbo_2026 (931b619b)"
   }
  ],
- "updated_at": "2026-12-30T19:58:29+03:00"
+ "updated_at": "2026-12-31T03:12:05+03:00"
 }

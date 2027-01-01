@@ -1,0 +1,72 @@
+{
+ "publish_date": "2027-01-02",
+ "timezone": "Asia/Riyadh",
+ "batch_state": "checked",
+ "clips": [
+  {
+   "id": "clip1",
+   "slot": "20:00",
+   "stage": "checked",
+   "slug": "psu-cable-vs-gpu-adapter-warranty",
+   "title": "كيبل الباور ممكن يضيّع ضمان كرتك",
+   "pillar": "أخبار هاردوير مشروحة",
+   "idea": {
+    "score": 8.8,
+    "scores": {
+     "demand": 8,
+     "timing": 9.5,
+     "motion": 9
+    },
+    "why": "خبر اليوم (VideoCardz 2027-01-01، Wccftech 2026-12-31): Sapphire ردت على عميل إن ضمان كرته ممكن ينرفض لو استخدم كيبل Corsair الرسمي، مع إنها قالت قبل سنة إن الاثنين يمشون. قصة الضمان السابقة عندنا جابت 1,597 مشاهدة تيك توك، والمشاهد عنده قرار يسويه قبل التركيب.",
+    "facts_to_verify": [
+     "نص رد دعم Sapphire حسب VideoCardz و Wccftech، وإنه رواية عميل واحد وما فيه كرت انرفض",
+     "هل نزل توضيح من Sapphire لين وقت التحقق",
+     "اقتباس Sapphire في ديسمبر 2025 (Both will work) ومواقف ASUS و MSI و GIGABYTE و ZOTAC من Pokde و TheFPSReview",
+     "صفحة NITRO+ RX 9070 XT الرسمية: المحوّل للي الباور حقه ما فيه 12V-2x6",
+     "سياسة ضمان Sapphire لأوروبا: ترفض إذا الملحق هو السبب المباشر للعطل",
+     "الموضوع يخص كروت وصلة 16 سن بس"
+    ],
+    "test": "إعادة شكل قصة ضمان حقيقية (انجرب مرة وحدة 12-26)، مع قرار يسويه المشاهد قبل التركيب"
+   },
+   "script": {
+    "hook": "كيبل الباور ممكن يضيّع ضمان كرتك.",
+    "words": 74,
+    "est_seconds": 32.8
+   },
+   "factcheck": {
+    "status": "approved",
+    "changes": 3,
+    "caption_source": "المصدر: VideoCardz و Wccftech (حسب رواية عميل) و Pokde"
+   },
+   "production": {
+    "status": "pending"
+   },
+   "qa": {
+    "status": "pending",
+    "rounds": 0,
+    "issues": []
+   },
+   "media_url": null,
+   "captions": {},
+   "posts": {}
+  }
+ ],
+ "log": [
+  {
+   "at": "2027-01-01T19:55:47+03:00",
+   "agent": "idea-researcher",
+   "msg": "اختار clip1 (20:00): كيبل الباور ممكن يضيّع ضمان كرتك (8.8، خبر 2027-01-01)، بدون وسم. البديل الجاهز: كيبل كرتك داخل كله؟ من 2026-12-30/clip1. ما انفتح: TechPowerUp و Reddit و Corsair، وما طلعت أرقام يوتيوب."
+  },
+  {
+   "at": "2027-01-01T19:56:58+03:00",
+   "agent": "script-writer",
+   "msg": "كتب سكربت clip1: الهوك (كيبل الباور ممكن يضيّع ضمان كرتك)، 68 كلمة، 30.1 ث متوقعة، 8 لقطات."
+  },
+  {
+   "at": "2027-01-01T19:59:20+03:00",
+   "agent": "fact-checker",
+   "msg": "اعتمد clip1 بعد 3 تعديلات: رد Sapphire صار منسوب للعميل بالصوت، ورد ديسمبر 2025 توضّح إنه عن التشغيل مو الضمان. ما لقينا توضيح من Sapphire لين 2027-01-01، ويتشيّك مرة ثانية قبل الجدولة. ما انفتح: Reddit و TechPowerUp."
+  }
+ ],
+ "updated_at": "2027-01-01T19:59:35+03:00"
+}

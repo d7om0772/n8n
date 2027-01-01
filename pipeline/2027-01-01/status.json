@@ -1,12 +1,12 @@
 {
  "publish_date": "2027-01-01",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "2027-price-outlook-ssd-vs-ram",
    "title": "الرام ولا الـ SSD؟ وحدة بس متوقع ترخص بداية 2027",
    "pillar": "قرار شراء",
@@ -34,16 +34,32 @@
     "caption_source": "المصدر: TrendForce (توقعات أسعار الجملة) و Tom's Hardware"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 33.0,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 3
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798762944/torbo/2027-01-01/clip1-ssd-ram-wait-or-buy.mp4",
    "captions": {},
-   "posts": {}
+   "posts": {
+    "tiktok": {
+     "id": "c385ccb3-278a-41aa-812c-1db7febafb74",
+     "scheduledAt": "2027-01-01T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "6bf7cff9-3525-43fe-bffe-e6227306e656",
+     "scheduledAt": "2027-01-01T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   }
  ],
  "log": [
@@ -66,7 +82,17 @@
    "at": "2026-12-31T20:00:28+03:00",
    "agent": "fact-checker",
    "msg": "clip1 معتمد بعد 6 تعديلات: الرقم للشرائح عموماً، ورام الكمبيوتر زيادته بسيطة، ونزول الرام بين آخر 2027 و2028، والنصيحة مفصولة عن توقع TrendForce. 74 كلمة، حوالي 32.7 ث"
+  },
+  {
+   "at": "2027-01-01T03:17:24+03:00",
+   "agent": "producer",
+   "msg": "clip1: إنتاج 33.0 ث (الكلام ينتهي 32.61)، Puck من gemini-3.8-flash-tts، المحاولة الثالثة مع جملة 'اصبر وراقب سعره' من الأولى داخل السكوت (الطبقة 122 بين 133 و117، والمستوى متساوي). فحص الصفحة pass، والفحص التقني pass (-13.6 LUFS، الذروة -1.1)"
+  },
+  {
+   "at": "2027-01-01T03:22:57+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1 اجتاز الفحص (الجولة 1) وانجدول 20:00 على tiktok .torbo و instagram torbo_2026"
   }
  ],
- "updated_at": "2026-12-31T20:00:42+03:00"
+ "updated_at": "2027-01-01T03:23:16+03:00"
 }

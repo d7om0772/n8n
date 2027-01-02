@@ -1,12 +1,12 @@
 {
  "publish_date": "2027-01-02",
  "timezone": "Asia/Riyadh",
- "batch_state": "checked",
+ "batch_state": "done",
  "clips": [
   {
    "id": "clip1",
    "slot": "20:00",
-   "stage": "checked",
+   "stage": "scheduled",
    "slug": "psu-cable-vs-gpu-adapter-warranty",
    "title": "كيبل الباور ممكن يضيّع ضمان كرتك",
    "pillar": "أخبار هاردوير مشروحة",
@@ -39,16 +39,35 @@
     "caption_source": "المصدر: VideoCardz و Wccftech (حسب رواية عميل) و Pokde"
    },
    "production": {
-    "status": "pending"
+    "status": "done",
+    "duration_s": 32.47,
+    "tts_model": "gemini-3.8-flash-tts",
+    "voice": "Puck",
+    "attempts": 1
    },
    "qa": {
-    "status": "pending",
-    "rounds": 0,
-    "issues": []
+    "status": "passed",
+    "rounds": 1,
+    "issues": [],
+    "no_faces_or_heads": true
    },
-   "media_url": null,
-   "captions": {},
-   "posts": {}
+   "media_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798848960/torbo/2027-01-02/clip1-psu-cable-vs-gpu-adapter-warranty.mp4",
+   "captions": {
+    "tiktok": "clip1/caption_tiktok.txt",
+    "instagram": "clip1/caption_instagram.txt"
+   },
+   "posts": {
+    "tiktok": {
+     "id": "f8a7060d-36ba-469e-ac5a-97955897fb9c",
+     "scheduledAt": "2027-01-02T20:00:00+03:00",
+     "status": "scheduled"
+    },
+    "instagram": {
+     "id": "074dd960-ba9b-4205-915c-52f92173395f",
+     "scheduledAt": "2027-01-02T20:00:00+03:00",
+     "status": "scheduled"
+    }
+   }
   }
  ],
  "log": [
@@ -66,7 +85,17 @@
    "at": "2027-01-01T19:59:20+03:00",
    "agent": "fact-checker",
    "msg": "اعتمد clip1 بعد 3 تعديلات: رد Sapphire صار منسوب للعميل بالصوت، ورد ديسمبر 2025 توضّح إنه عن التشغيل مو الضمان. ما لقينا توضيح من Sapphire لين 2027-01-01، ويتشيّك مرة ثانية قبل الجدولة. ما انفتح: Reddit و TechPowerUp."
+  },
+  {
+   "at": "2027-01-02T03:12:50+03:00",
+   "agent": "producer",
+   "msg": "clip1: إنتاج 32.47 ث (الكلام ينتهي 32.07)، Puck من gemini-3.8-flash-tts، محاولة وحدة بدون تعديل نطق ولا تركيب. فحص الصفحة pass، والفحص التقني pass (-13.3 LUFS، الذروة -1.7). حسب العميل باينة طول لقطة الرد وجنب الرد في لقطة ديسمبر، وبدون ختم مرفوض"
+  },
+  {
+   "at": "2027-01-02T03:16:30+03:00",
+   "agent": "qa-publisher",
+   "msg": "clip1: الفحص passed (الجولة 1) وانجدول على TikTok .torbo و Instagram torbo_2026 الساعة 20:00 الرياض. صفحة VideoCardz انفتحت بـ fetch_page.py بدون توضيح من Sapphire."
   }
  ],
- "updated_at": "2027-01-01T19:59:35+03:00"
+ "updated_at": "2027-01-02T03:16:58+03:00"
 }
